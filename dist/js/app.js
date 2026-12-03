@@ -705,7 +705,7 @@ const tripCalendarData = {
     flag: '🇳🇱',
     city: 'Zaanse Schans & Museumplein',
     title: 'Zaanse Schans Windmills, De Gooyer & Museumplein',
-    summary: 'Morning Sprinter to Zaanse Schans windmills, midday stop at De Gooyer Windmill, timed afternoon entries at Rijksmuseum (12:30 PM) & Van Gogh Museum (14:45 PM), Vondelpark & Jordaan canals (Night 2 of 3).',
+    summary: 'Morning Sprinter to Zaanse Schans windmills, midday stop at De Gooyer Windmill, Museumplein grounds (Rijksmuseum & Van Gogh exterior walks), daylight Vondelpark Pavilion & Tram 7/19 to Jordaan canals (Night 2 of 3).',
     destIndex: 1,
     tableDayId: 'Day-3'
   },
@@ -735,7 +735,7 @@ const tripCalendarData = {
     flag: '🇩🇪',
     city: 'Cologne (Airbnb Base)',
     title: 'DB ICE Train to Cologne, Kölner Dom & Rheinauhafen',
-    summary: 'DB ICE 123 train to Cologne, check into Airbnb (Brucknerstraße 3, 50931 Lindenthal · Night 1 of 2), Kölner Dom, Hohenzollern Bridge, KölnTriangle sunset deck, and Christmas markets.',
+    summary: 'DB ICE 123 train to Cologne, check into Airbnb (Brucknerstraße 3, 50931 Lindenthal · Night 1 of 2), booked Kölner Dom (Ref: DZBKKWSTJ2CR), Hohenzollern Bridge, KölnTriangle sunset deck, KVB Tram 1/7/9 Rhine return & Christmas markets.',
     destIndex: 2,
     tableDayId: 'Day-5'
   },
@@ -750,7 +750,7 @@ const tripCalendarData = {
     flag: '🇩🇪',
     city: 'Cologne & Düsseldorf',
     title: 'Sunday Worship, Flora Glasshouses & Düsseldorf Little Tokyo',
-    summary: 'Cologne Sunday worship, free Flora tropical botanical glasshouses, 20-min RE train to Düsseldorf (Classic Remise, Schlosspark Benrath, Rheinuferpromenade Christmas markets & Little Tokyo ramen), return to Cologne Airbnb (Night 2 of 2).',
+    summary: 'Cologne Sunday worship, free Flora tropical botanical glasshouses, direct RE 1/5 train to Düsseldorf-Benrath (Schlosspark Benrath first, optional Classic Remise, Altstadt Christmas markets & U78/U79 to Little Tokyo ramen), return to Cologne Airbnb (Night 2 of 2).',
     destIndex: 2,
     tableDayId: 'Day-6'
   },
@@ -765,7 +765,7 @@ const tripCalendarData = {
     flag: '🇩🇪',
     city: 'Cologne ➔ Frankfurt',
     title: 'ICE Train to Frankfurt Base & Historic Römerberg',
-    summary: 'Check out Cologne Airbnb, ICE train to Frankfurt, check into Premier Inn Frankfurt City Centre (Night 1 of 2), Römerberg market, and Main Tower.',
+    summary: 'Check out Cologne Airbnb, ICE train to Frankfurt, check into Premier Inn Frankfurt City Centre (Night 1 of 2), Palmengarten tropical glasshouses, U-Bahn U6/U7 to Eiserner Steg, Kaiserdom & Römerberg Christmas market.',
     destIndex: 3,
     tableDayId: 'Day-7'
   },
@@ -946,8 +946,8 @@ const tripCalendarData = {
     countryClass: 'country-fr',
     flag: '🇫🇷',
     city: 'Paris (Louvre & Arc)',
-    title: 'Musée du Louvre Masterpieces, Champs-Élysées, Arc de Triomphe Sunset & Farewell Dinner',
-    summary: 'Morning timed entry to Musée du Louvre (Cour Napoléon pyramid, Mona Lisa, Samothrace), stroll Tuileries Garden & Place de la Concorde, cross Pont Alexandre III, festive Champs-Élysées, Arc de Triomphe panoramic sunset rooftop (16:15), Galeries Lafayette rooftop, and celebratory farewell dinner.',
+    title: 'Musée du Louvre Masterpieces (Booked 09:30), Historic Axis, Arc de Triomphe Vista & Farewell Dinner',
+    summary: 'Confirmed 09:30 AM entry to Musée du Louvre (Carrousel entrance, focused 2.5h loop), flat walk through Tuileries & Place de la Concorde, Metro Line 1 uphill to Arc de Triomphe vista & eternal flame, 1-stop RER A to Galeries Lafayette rooftop, and celebratory farewell dinner.',
     destIndex: 10,
     tableDayId: 'Day-19'
   },
@@ -1924,6 +1924,7 @@ const itineraryData = [
     "stayTitle": "Transit: FlixBus Route N824 Sleeper (Confirmed)",
     "stayDesc": "164 Buckingham Palace Rd, London ➔ De Ruijterkade 153, Amsterdam Centraal (Seats 11C & 11D · Ref: 338 890 0447)",
     "transitInfo": "🚌 FlixBus N824 (22:00–10:25+1d) · AUD $135.96 Paid · Seats 11C & 11D",
+    "walkInfo": "~1.2 km · Light (Coach boarding & station transfers)",
     "keyTip": "Arrive by 21:00 (1h before departure). Keep passports in daypack ready for French border police (PAF) entry stamps at Dover/Eurotunnel.",
     "costs": {
       "sightseeing": "Free ($0 AUD)",
@@ -1992,20 +1993,20 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Amsterdam Centraal</u> (waterfront drop-off De Ruijterkade 153) at 10:25 AM.",
-      "• <u>Amsterdam Hostel Leidseplein</u> via GVB Tram Line 2/12 at 11:30 AM (official room check-in opens 14:00).",
-      "• <u>Leidsestraat</u> & UNESCO <u>Herengracht</u> 'Gentlemen's Canal'.",
-      "• <u>Dam Square</u>, <u>Royal Palace (Koninklijk Paleis)</u> exterior and <u>Nieuwe Kerk</u>.",
-      "• <u>Kalverstraat</u>; arched wooden gateway at Spui, <u>Begijnhof</u> courtyard, <u>English Reformed Church</u>.",
-      "• <u>Amsterdam Light Festival</u> at <u>Leidseplein</u>."
+      "• <u>Amsterdam Centraal</u> (waterfront drop-off <u>De Ruijterkade 153</u>) at 10:25 AM.",
+      "• <u>Amsterdam Hostel Leidseplein</u> via <u>GVB Tram Line 2/12</u> at 11:30 AM (early luggage drop; return at 14:00 PM for room check-in & post-sleeper foot rest).",
+      "• Ride <u>GVB Tram Line 2/12</u> north to <u>Dam Square</u> (15:15 PM), then walk one-way south past <u>Royal Palace (Koninklijk Paleis)</u> exterior & <u>Nieuwe Kerk</u>.",
+      "• <u>Kalverstraat</u> & arched wooden gateway at <u>Spui</u> into quiet <u>Begijnhof</u> courtyard & <u>English Reformed Church</u>.",
+      "• Flat stroll along UNESCO <u>Herengracht</u> ('Gentlemen's Canal') & <u>Leidsestraat</u> back to <u>Leidseplein</u> for <u>Amsterdam Light Festival</u>."
     ],
     "stayTitle": "Amsterdam Hostel Leidseplein (Confirmed: 5969.499.141)",
     "stayDesc": "Korte Leidsedwarsstraat 79, Amsterdam · Check-in 14:00 / Early luggage drop 11:30 AM · Night 1 of 3",
-    "transitInfo": "🚇 GVB Tram Line 2/12 (€3.40 / ride or GVB Multi-Day Pass)",
+    "transitInfo": "🚇 GVB Tram Line 2/12 (€3.40 / ride · take tram north to Dam Square & walk one-way back)",
+    "walkInfo": "~4.5 km · Easy-Moderate (Tram 2/12 north, flat one-way walk south + 14:00 rest)",
     "keyTip": "Pay tourist taxes at front desk (€137.69 total for 3 nights for 2). Keep valuables in hostel lockers.",
     "costs": {
       "sightseeing": "Free ($0 AUD)",
-      "transit": "€3.40 (GVB Tram)",
+      "transit": "€6.80 (2 × GVB Tram rides)",
       "stay": "€45.90 / night (€137.69 total 3N)",
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
@@ -2055,10 +2056,10 @@ const itineraryData = [
         ]
       },
       {
-        "name": "Rosarium Vondelpark",
+        "name": "Vondelpark Pavilion & Entrance",
         "coords": [
-          52.35763,
-          4.86357
+          52.3585,
+          4.8735
         ]
       },
       {
@@ -2071,16 +2072,17 @@ const itineraryData = [
     ],
     "activities": [
       "• <u>NS Sprinter Train</u> from <u>Amsterdam Centraal</u> (08:15 AM) to <u>Zaandijk Zaanse Schans</u> (17 min, €3.60).",
-      "• <u>Zaanse Schans</u> historic windmills, clog workshop & <u>Catharina Hoeve cheese farm</u> (08:50 AM – 11:00 AM).",
-      "• Return Sprinter to <u>Amsterdam Centraal</u> + GVB Bus 22 to <u>De Gooyer Windmill</u> & <u>Brouwerij 't IJ</u> (11:45 AM daylight stop).",
-      "• <u>Rijksmuseum</u> via Tram 7/19 (12:30 PM); monumental neo-Renaissance facade, Cuypers passage & garden grounds stroll.",
-      "• <u>Museumplein</u> green lawns, iconic photo stops & <u>Van Gogh Museum</u> exterior pavilion (14:00 PM).",
-      "• Adjacent <u>Vondelpark</u> paths & <u>Rosarium</u> pavilion (16:45 PM), then evening canal walk through <u>Jordaan</u>."
+      "• <u>Zaanse Schans</u> historic windmills, clog workshop & <u>Catharina Hoeve cheese farm</u> (08:50 AM – 11:00 AM; flat 1.1 km approach over <u>Julianabrug</u>).",
+      "• Return Sprinter to <u>Amsterdam Centraal</u> + <u>GVB Bus 22 / Tram 14</u> to <u>De Gooyer Windmill</u> & <u>Brouwerij 't IJ</u> (11:45 AM daylight stop).",
+      "• <u>GVB Tram 7</u> to <u>Rijksmuseum</u> (12:30 PM); neo-Renaissance facade, Cuypers passage & garden grounds, then adjacent <u>Museumplein</u> & <u>Van Gogh Museum</u> exterior pavilion (14:00 PM).",
+      "• <u>Vondelpark Pavilion & Entrance</u> (15:00 PM in full daylight, well before 16:28 winter sunset; avoids hiking deep into winter-bare Rosarium).",
+      "• Hop on <u>GVB Tram 7/19</u> (8 min, covered by GVB 24h Pass) straight to <u>Jordaan</u> (16:00 PM) for relaxed twilight canal lanes, cutting 2.7 km of pavement walking."
     ],
     "stayTitle": "Amsterdam Hostel Leidseplein (Night 2 of 3)",
     "stayDesc": "Korte Leidsedwarsstraat 79, Amsterdam (Hostel base near Leidseplein)",
-    "transitInfo": "🚆 NS Train to Zaandijk (€7.20 return) + 🚇 GVB Day Pass",
-    "keyTip": "Visiting De Gooyer Windmill on the way down from Centraal keeps the loop clockwise in daylight, allowing a relaxed afternoon exploring the Museumplein grounds, Vondelpark, and Jordaan with zero museum queue stress.",
+    "transitInfo": "🚆 NS Train to Zaandijk (€7.20 return) + 🚇 GVB 24h Day Pass (Tram 14/7/19)",
+    "walkInfo": "~7.2 km · Moderate (Zaanse Schans flat + Tram 14/7/19 hops; cut from ~13.6 km)",
+    "keyTip": "Visiting De Gooyer clockwise and riding GVB Tram 7/19 from Vondelpark to Jordaan cuts nearly 6.4 km of winter walking. Visit Vondelpark Pavilion by 15:00 PM before the 16:28 sunset.",
     "costs": {
       "sightseeing": "Free ($0 AUD · Exterior walks & park grounds)",
       "transit": "€7.20 (NS Return) + €9.00 (GVB 24h Pass)",
@@ -2138,18 +2140,19 @@ const itineraryData = [
     "activities": [
       "• <u>NS Intercity Train</u> to <u>Den Haag Centraal</u> + <u>RandstadRail Tram 3/4</u> to <u>Zoetermeer, Dorp</u>.",
       "• <u>The Hague Netherlands Temple</u> arrival by 09:10 AM; Sacred Endowment Session (09:30 AM – 11:30 AM).",
-      "• <u>Binnenhof</u>, <u>Mauritshuis</u>, and <u>Peace Palace (Vredespaleis)</u> exterior via Tram Line 1.",
-      "• <u>International Criminal Court (ICC)</u> judicial campus.",
-      "• <u>Albert Cuyp Markt</u> via NS Intercity to Amsterdam Zuid & Metro 52 to De Pijp.",
-      "• <u>Anne Frank House</u> exterior along <u>Prinsengracht</u> & Westerkerk docks."
+      "• <u>RandstadRail</u> + <u>HTM Tram Line 1</u> to <u>Binnenhof</u>, <u>Mauritshuis</u> & <u>Peace Palace (Vredespaleis)</u> exterior.",
+      "• Hop on <u>HTM Bus 20/28</u> (10 min; replaces 3.3 km walk) to the <u>International Criminal Court (ICC)</u> judicial campus, then <u>HTM Bus 20</u> back to <u>Den Haag Centraal</u>.",
+      "• <u>NS Intercity</u> to <u>Amsterdam Zuid</u> + <u>Metro Line 52</u> to <u>De Pijp</u> for <u>Albert Cuyp Markt</u>.",
+      "• <u>Metro Line 52</u> (to <u>Rokin</u>) + <u>GVB Tram 13/17</u> (replaces 3.0 km cross-town walk) to <u>Anne Frank House</u> exterior along <u>Prinsengracht</u> & <u>Westerkerk</u> docks."
     ],
     "stayTitle": "Amsterdam Hostel Leidseplein (Night 3 of 3)",
     "stayDesc": "Korte Leidsedwarsstraat 79, Amsterdam (Final night in Netherlands)",
-    "transitInfo": "🚆 NS Intercity + RandstadRail Day Return (Contactless OVpay ~€13.20)",
+    "transitInfo": "🚆 NS Intercity + RandstadRail + HTM Bus 20/28 + Metro 52 & GVB Tram (OVpay ~€18.50)",
+    "walkInfo": "~5.5 km · Moderate (HTM Bus 20/28 & Metro 52 + Tram 13/17 bridge two 3+ km gaps)",
     "keyTip": "Arrive at temple entrance 20 minutes prior to session. Pack Temple recommend & white attire in daypack.",
     "costs": {
       "sightseeing": "Temple, Peace Palace, ICC: Free ($0 AUD)",
-      "transit": "€13.20 (NS Train OVpay)",
+      "transit": "€18.50 (NS + HTM Bus/Tram + Metro OVpay)",
       "stay": "€45.90 / night (Night 3 of 3)",
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
@@ -2229,22 +2232,22 @@ const itineraryData = [
     ],
     "activities": [
       "• <u>DB ICE 123</u> from <u>Amsterdam Centraal</u> (08:38 AM) direct to <u>Köln Hbf</u> (11:15 AM).",
-      "• <u>Room in Cologne</u> (Brucknerstraße 3, Lindenthal) check-in at 13:00 via KVB Stadtbahn 1/7.",
-      "• <u>Cologne Cathedral (Kölner Dom)</u> Gothic vaults & Shrine of the Three Kings.",
-      "• <u>Hohenzollern Bridge</u> love locks & <u>Museum Ludwig</u> modern art.",
-      "• <u>Cologne Triangle (KölnTriangle)</u> 103m observation deck for skyline views.",
-      "• <u>Rheinauhafen Waterfront Promenade</u>, historic harbor cranes & <u>Chocolate Museum peninsula</u> exterior.",
-      "• <u>Old Town Cologne (Altstadt)</u> & <u>Heinzels Wintermärchen Christmas Market</u> at Alter Markt."
+      "• <u>Room in Cologne</u> (<u>Brucknerstraße 3</u>, Lindenthal) check-in at 13:00 via <u>KVB Stadtbahn 1/7</u>.",
+      "• <u>Cologne Cathedral (Kölner Dom)</u> (14:00 PM · <b>Booked Ticket Ref: DZBKKWSTJ2CR</b>, valid 10:00–17:45, last tourist entry 17:30): Gothic vaults & Shrine of the Three Kings.",
+      "• Adjacent <u>Museum Ludwig</u> exterior & flat walk across <u>Hohenzollern Bridge</u> love locks (0.8 km) to <u>Cologne Triangle (KölnTriangle)</u> 103m sunset deck.",
+      "• Ride <u>KVB Tram 1/7/9</u> (1 stop from <u>Bf Deutz/Messe</u> to <u>Heumarkt</u>; saves 2.0 km Rhine return walk) to <u>Rheinauhafen Waterfront Promenade</u> & <u>Chocolate Museum peninsula</u> exterior.",
+      "• Short stroll (400m) to <u>Old Town Cologne (Altstadt)</u> & <u>Heinzels Wintermärchen Christmas Market</u> at <u>Alter Markt</u>, then <u>KVB Stadtbahn 1/7</u> back to Lindenthal."
     ],
     "stayTitle": "Airbnb: Room in Cologne (Hosted by Ina)",
     "stayDesc": "Brucknerstraße 3, 50931 Cologne (Lindenthal) · Check-in 1:00 PM (13:00) / Checkout 1:00 PM · Night 1 of 2",
-    "transitInfo": "🚆 DB ICE 123 High-Speed Train (2h 38m · Amsterdam Centraal ➔ Köln Hbf · Confirmed/Booked)",
-    "keyTip": "Quiet residential location in Lindenthal near Hiroshima-Nagasaki-Park and Aachener Straße, with convenient KVB Stadtbahn connections to central Cologne.",
+    "transitInfo": "🚆 DB ICE 123 (2h 38m · Booked) + 🚋 KVB 24h Ticket (€9.00 · Stadtbahn 1/7/9)",
+    "walkInfo": "~5.5 km · Moderate (KVB Tram 1/7/9 Rhine return saves 2.0 km after KölnTriangle)",
+    "keyTip": "Cologne Cathedral ticket (Ref: DZBKKWSTJ2CR · €12.00) is valid 10:00–17:45 on 19.12.2026 (last tourist entry 17:30). Skip climbing the 533 cathedral spiral stairs since KölnTriangle has a fast elevator to 103m.",
     "costs": {
-      "sightseeing": "Cologne Triangle: €5.00 · Cathedral & Rheinauhafen: Free",
-      "transit": "Booked · DB ICE 123 High-Speed Train",
+      "sightseeing": "Cologne Cathedral: €12.00 (Booked · DZBKKWSTJ2CR) · KölnTriangle: €5.00 · Rheinauhafen: Free",
+      "transit": "Booked · DB ICE 123 + €9.00 (KVB 24h Ticket)",
       "stay": "€85.00 / night (€170.00 total 2N)",
-      "totalHighlight": "Paid Sightseeing: ~A$8 AUD (€5)"
+      "totalHighlight": "Paid Sightseeing: ~A$29 AUD (€17 · €12 Prepaid)"
     }
   },
   {
@@ -2271,17 +2274,10 @@ const itineraryData = [
         ]
       },
       {
-        "name": "DB Regional Express (Köln Hbf ➔ Düsseldorf Hbf)",
+        "name": "DB Regional Express (Köln Hbf ➔ Düsseldorf-Benrath)",
         "coords": [
-          51.2198,
-          6.7944
-        ]
-      },
-      {
-        "name": "Classic Remise Düsseldorf",
-        "coords": [
-          51.19503,
-          6.82381
+          51.1614,
+          6.8794
         ]
       },
       {
@@ -2289,6 +2285,13 @@ const itineraryData = [
         "coords": [
           51.1581,
           6.86687
+        ]
+      },
+      {
+        "name": "Classic Remise Düsseldorf (Optional)",
+        "coords": [
+          51.19503,
+          6.82381
         ]
       },
       {
@@ -2308,17 +2311,18 @@ const itineraryData = [
     ],
     "activities": [
       "• Morning church worship services in central <u>Cologne</u> (09:30 AM).",
-      "• <u>Flora und Botanischer Garten Köln</u> year-round tropical glasshouses & camellia house (10:45 AM; free).",
-      "• <u>DB Regional Express</u> from <u>Köln Hbf</u> (12:15 PM) direct to <u>Düsseldorf Hbf</u> (20 min).",
-      "• <u>Classic Remise Düsseldorf</u> historic locomotive roundhouse & vintage cars (13:00 PM).",
-      "• <u>Schlosspark Benrath</u> pink baroque palace & mirror pond in afternoon daylight (14:15 PM).",
-      "• <u>Königsallee</u> canal & <u>Rheinuferpromenade</u> / <u>Altstadt Christmas Markets</u> at twilight (16:00 PM).",
-      "• <u>Little Tokyo Düsseldorf</u> along <u>Immermannstraße</u> for authentic ramen & Japanese bakeries (18:00 PM)."
+      "• <u>KVB Stadtbahn 18</u> to <u>Flora und Botanischer Garten Köln</u> year-round heated tropical glasshouses & camellia house (10:45 AM; free).",
+      "• <u>DB Regional Express (RE 1 / RE 5)</u> from <u>Köln Hbf</u> (12:15 PM) direct to <u>Düsseldorf-Benrath</u> (21 min; eliminates 15 km backtracking from Düsseldorf Hbf).",
+      "• <u>Schlosspark Benrath</u> pink baroque palace & mirror pond (12:45 PM; flat 200m walk from station in peak daylight).",
+      "• Optional stop via <u>S-Bahn S6</u> (10 min): <u>Classic Remise Düsseldorf</u> historic locomotive roundhouse & vintage cars (14:15 PM; skip if feet prefer extra rest).",
+      "• <u>S-Bahn / U-Bahn</u> into central Düsseldorf for <u>Königsallee</u> canal & <u>Rheinuferpromenade</u> / <u>Altstadt Christmas Markets</u> at twilight (15:45 PM).",
+      "• Hop on <u>U-Bahn U78/U79</u> (2 stops from <u>Heinrich-Heine-Allee</u> to <u>Oststraße</u>) straight to <u>Little Tokyo Düsseldorf</u> along <u>Immermannstraße</u> for authentic ramen (18:00 PM), then 5-min walk to <u>Düsseldorf Hbf</u> for RE return."
     ],
     "stayTitle": "Airbnb: Room in Cologne (Hosted by Ina)",
     "stayDesc": "Brucknerstraße 3, 50931 Cologne (Lindenthal) · Night 2 of 2",
-    "transitInfo": "🚆 DB Regional Express (Köln Hbf ➔ Düsseldorf Hbf, 20 mins) + Local U-Bahn/Tram",
-    "keyTip": "Note: Cologne's Rhein-Seilbahn cable car is closed Nov–Mar for annual winter maintenance; Flora's heated glasshouses next door are open daily and free. Düsseldorf's 7 themed Christmas Markets sit right beside Little Tokyo.",
+    "transitInfo": "🚆 DB RE 1/5 (Köln Hbf ➔ Düsseldorf-Benrath, 21 min) + S6 & U-Bahn U78/U79",
+    "walkInfo": "~5.8 km · Moderate (RE 1/5 direct to Benrath first + U78/U79 to Little Tokyo; cut from ~12.5 km)",
+    "keyTip": "Alighting RE 1/5 directly at Düsseldorf-Benrath BEFORE Düsseldorf Hbf saves 15 km of rail backtracking and puts you 200m from the pink palace in bright midday light. Classic Remise is optional if you want an even easier foot day.",
     "costs": {
       "sightseeing": "Flora Glasshouses, Classic Remise, Benrath, Markets: Free ($0 AUD)",
       "transit": "€15.00 (Regional Return / VRS-VRR Ticket)",
@@ -2394,19 +2398,20 @@ const itineraryData = [
     ],
     "activities": [
       "• <u>DB ICE Train</u> from <u>Köln Hbf</u> (09:00 AM) direct to <u>Frankfurt (Main) Hbf</u> (10:05 AM).",
-      "• <u>Premier Inn Frankfurt City Centre</u> luggage drop at 10:30 AM (Conf: 6320.027.566).",
-      "• <u>Palmengarten Frankfurt</u> tropical palm house and winter botanical glasshouses.",
-      "• <u>Eiserner Steg</u> iron footbridge overlooking River Main financial skyline.",
-      "• <u>Frankfurt Cathedral (Kaiserdom)</u> & <u>New Old Town (Neue Altstadt)</u> coronation route.",
-      "• <u>Römerberg</u> & <u>Frankfurt Christmas Market</u> across Paulsplatz."
+      "• <u>Premier Inn Frankfurt City Centre</u> luggage drop at 10:30 AM (Conf: 6320.027.566; 5-min flat walk).",
+      "• Ride <u>U-Bahn U4</u> (1 stop to <u>Bockenheimer Warte</u>) to <u>Palmengarten Frankfurt</u> tropical palm house & winter botanical glasshouses.",
+      "• Take <u>U-Bahn U6/U7</u> (<u>Westend</u> ➔ <u>Dom/Römer</u>, 5 min; replaces 3.1 km cross-city walk) directly to historic Old Town.",
+      "• Short loop (1.2 km total) covering <u>Eiserner Steg</u> iron footbridge, <u>Frankfurt Cathedral (Kaiserdom)</u> & <u>New Old Town (Neue Altstadt)</u>.",
+      "• <u>Römerberg</u> & <u>Frankfurt Christmas Market</u> across <u>Paulsplatz</u>, then <u>Tram 11/12</u> back to <u>Frankfurt Hbf</u>."
     ],
     "stayTitle": "Premier Inn Frankfurt City Centre (Confirmed: 6320.027.566)",
     "stayDesc": "Near Frankfurt Central Station · Check-in 15:00 / Drop 10:30 AM · Night 1 of 2",
-    "transitInfo": "🚆 DB ICE High-Speed Train (Köln Hbf ➔ Frankfurt Hbf, 1h 05m · Confirmed/Booked)",
-    "keyTip": "Frankfurt Hbf is easily walkable to the hotel. The Christmas market extends from Hauptwache down to Römerberg.",
+    "transitInfo": "🚆 DB ICE High-Speed Train (Booked) + 🚇 Frankfurt RMV Day Ticket (€6.65 · U4/U6/U7 & Tram 11/12)",
+    "walkInfo": "~4.8 km · Easy-Moderate (U-Bahn U6/U7 Westend ➔ Dom/Römer cuts 3.1 km gap)",
+    "keyTip": "Frankfurt Hbf is a 5-min flat walk to the hotel. Using U-Bahn U6/U7 between Palmengarten and Dom/Römer saves 3.1 km of walking before exploring Römerberg.",
     "costs": {
       "sightseeing": "Palmengarten: €7.00 · Altstadt, Cathedral, Römerberg: Free",
-      "transit": "Booked · DB ICE High-Speed Train",
+      "transit": "Booked · DB ICE + €6.65 (RMV Day Ticket)",
       "stay": "€78.00 / night (€156.00 total 2N)",
       "totalHighlight": "Paid Sightseeing: ~A$12 AUD (€7)"
     }
@@ -2459,15 +2464,16 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Museumsufer</u> River Main promenade & banking skyline reflections.",
-      "• <u>Zeil</u> pedestrian shopping boulevard & <u>MyZeil</u> glass wave facade.",
-      "• <u>S-Bahn Line S5</u> from <u>Frankfurt Hbf</u> to <u>Friedrichsdorf</u> in the Taunus hills (26 min).",
+      "• <u>Museumsufer</u> flat River Main promenade & banking skyline reflections (morning pace).",
+      "• <u>Zeil</u> pedestrian shopping boulevard & <u>MyZeil</u> glass wave facade, then <u>S-Bahn</u> from <u>Hauptwache</u> to <u>Frankfurt Hbf</u> (2 stops).",
+      "• <u>S-Bahn Line S5</u> from <u>Frankfurt Hbf</u> to <u>Friedrichsdorf</u> in the Taunus hills (26 min; flat 600m walk to temple).",
       "• <u>Frankfurt Germany Temple</u> arrival by 05:15 PM; Sacred Endowment Session (06:00 PM – 08:00 PM).",
-      "• Return to <u>Premier Inn Frankfurt</u> via S-Bahn S5; rest for 03:30 AM early morning departure."
+      "• Return to <u>Premier Inn Frankfurt</u> via <u>S-Bahn S5</u>; early rest for 03:30 AM early morning departure."
     ],
     "stayTitle": "Premier Inn Frankfurt City Centre (Night 2 of 2)",
     "stayDesc": "Near Frankfurt Central Station (Night 2 of 2)",
     "transitInfo": "🚇 Frankfurt RMV / S-Bahn S5 Day Pass to Friedrichsdorf (€12.50)",
+    "walkInfo": "~4.2 km · Easy (Flat River Main promenade + S-Bahn S5 directly to temple)",
     "keyTip": "Pack temple attire in daypack. Frankfurt Central Station FlixBus stop (Stuttgarter Str. 26) is a 7 min walk from hotel.",
     "costs": {
       "sightseeing": "Temple, Main River, Zeil: Free ($0 AUD)",
@@ -2544,13 +2550,6 @@ const itineraryData = [
         ]
       },
       {
-        "name": "Église Saint-Paul",
-        "coords": [
-          48.58605,
-          7.75967
-        ]
-      },
-      {
         "name": "Christkindelsmärik (Place Broglie)",
         "coords": [
           48.585,
@@ -2560,20 +2559,20 @@ const itineraryData = [
     ],
     "activities": [
       "• <u>FlixBus Route N13</u> from <u>Frankfurt Hbf</u> (04:35 AM) to <u>Strasbourg</u> (08:35 AM; Booking Ref: 339 153 0857).",
-      "• <u>B&B Hotel Kehl</u> luggage drop at 09:30 AM via cross-border Tram Line D (Conf: 5159.618.641).",
-      "• <u>Place Kléber</u> 30-meter Great Christmas Tree (<i>Grand Sapin</i>).",
-      "• <u>Cathédrale Notre-Dame-de-Strasbourg</u> pink sandstone spire & Astronomical Clock.",
-      "• <u>Petite-France</u> half-timbered canals (Disney <i>Beauty and the Beast</i> inspiration).",
+      "• <u>B&B Hotel Kehl</u> luggage drop at 09:30 AM via cross-border <u>CTS Tram Line D</u> (Conf: 5159.618.641; quick coffee/rest after dawn coach).",
+      "• <u>Place Kléber</u> 30-meter Great Christmas Tree (<i>Grand Sapin</i>) & <u>Cathédrale Notre-Dame-de-Strasbourg</u> pink sandstone spire.",
+      "• Flat stroll past <u>Palais Rohan</u> into <u>Petite-France</u> half-timbered canals (Disney <i>Beauty and the Beast</i> inspiration).",
       "• <u>Barrage Vauban</u> rooftop terrace & <u>Ponts Couverts</u> panoramic lock views.",
-      "• <u>Christkindelsmärik</u> at <u>Place Broglie</u> (France's oldest Christmas market, est. 1570)."
+      "• Hop on <u>CTS Tram B/F</u> from <u>Alt Winmärik</u> to <u>Broglie</u> (2 stops, covered by 24h Tram pass) for <u>Christkindelsmärik</u> at <u>Place Broglie</u>, then <u>Tram Line D</u> direct back to <u>Kehl</u>."
     ],
     "stayTitle": "B&B Hotel Kehl (Confirmed: 5159.618.641)",
     "stayDesc": "15 Allensteiner Str., 77694 Kehl, Germany (Base for Alsace · Tram Line D direct to Strasbourg) · Night 1 of 2",
-    "transitInfo": "🚌 FlixBus N13 (04:35–08:35 · AUD $79.96 Paid) + 🚋 Strasbourg-Kehl Tram Line D (€1.90)",
-    "keyTip": "Tram Line D runs frequently between Kehl station and central Strasbourg (Place Kléber). Buy 24h Tram card (€4.60).",
+    "transitInfo": "🚌 FlixBus N13 (04:35–08:35 · AUD $79.96 Paid) + 🚋 CTS 24h Tram Pass (€4.60 · Lines D, B/F)",
+    "walkInfo": "~5.0 km · Easy-Moderate (Flat Grande Île loop + CTS Tram B/F hop to Broglie)",
+    "keyTip": "Tram Line D runs frequently between Kehl station and central Strasbourg (Place Kléber). Buy 24h Tram card (€4.60) so you can hop on Tram B/F from Alt Winmärik to Broglie.",
     "costs": {
       "sightseeing": "Cathedral, Petite-France, Place Kléber: Free ($0 AUD)",
-      "transit": "AUD $79.96 (FlixBus Paid) + €1.90 (Tram D)",
+      "transit": "AUD $79.96 (FlixBus Paid) + €4.60 (CTS 24h Tram Pass)",
       "stay": "€75.00 / night (€226.90 total 2N for 2)",
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
@@ -2685,21 +2684,20 @@ const itineraryData = [
     ],
     "activities": [
       "• <u>SNCF TER Train</u> from <u>Strasbourg</u> to <u>Colmar</u> (30 min, 08:45 AM – 09:25 AM).",
-      "• <u>Old Town Colmar (Vieille Ville)</u>: Belle's 'Poor Provincial Town' in Disney's <i>Beauty and the Beast</i>.",
-      "• <u>Maison Pfister</u> 1537 wooden corner turret & <u>La Maison des Têtes</u> Renaissance facade.",
-      "• <u>Rue des Marchands</u> cobblestones & <u>Collégiale Saint-Martin</u> tiled roof.",
-      "• <u>Fontaine Schwendi</u> at <u>Place de l'Ancienne Douane</u> (exact fountain Belle sits on with her book).",
-      "• <u>Marché Couvert</u> 1865 covered food market for fresh kougelhopf & Munster cheese.",
-      "• <u>Quai de la Poissonnerie</u> & <u>La Petite Venise</u> pastel half-timbered canal bridges.",
-      "• Afternoon return via TER train (before 16:30 PM early Christmas Eve market closing) to <u>Strasbourg</u> & <u>B&B Hotel Kehl</u>."
+      "• Hop on <u>Trace Bus A/B</u> from <u>Gare de Colmar</u> (5 min; skips 1.3 km suburban walk each way) straight into <u>Old Town Colmar (Vieille Ville)</u>.",
+      "• Compact 1.4 km fairytale loop: <u>La Maison des Têtes</u> Renaissance facade, <u>Maison Pfister</u> 1537 wooden turret & <u>Rue des Marchands</u> cobblestones.",
+      "• <u>Collégiale Saint-Martin</u> tiled roof & <u>Fontaine Schwendi</u> at <u>Place de l'Ancienne Douane</u> (exact fountain Belle sits on).",
+      "• <u>Marché Couvert</u> 1865 covered food market (indoor seated lunch for kougelhopf & Munster cheese) & <u>Quai de la Poissonnerie</u>.",
+      "• <u>La Petite Venise</u> pastel half-timbered canal bridges, then <u>Trace Bus A/B</u> back to <u>Gare de Colmar</u> before 16:30 PM early Christmas Eve close for TER return to <u>B&B Hotel Kehl</u>."
     ],
     "stayTitle": "B&B Hotel Kehl (Night 2 of 2)",
     "stayDesc": "15 Allensteiner Str., Kehl (Base for Alsace · Night 2 of 2)",
-    "transitInfo": "🚆 SNCF TER Fluo Train (€16.00 Return) + 🚋 Tram Line D",
+    "transitInfo": "🚆 SNCF TER Fluo Train (€16.00 Return) + 🚌 Colmar Trace Bus A/B (€3.00) + 🚋 Tram Line D",
+    "walkInfo": "~4.2 km · Easy (Trace Bus A/B from Colmar Gare + compact 1.4 km Old Town loop)",
     "keyTip": "Alsace Christmas markets close early (~16:00–17:00 PM) on 24 Dec. Pre-book a 03:15 AM taxi/Uber from B&B Hotel Kehl to Strasbourg Place de l'Étoile for tomorrow's 04:05 AM FlixBus N846 (Tram D pauses ~00:30–04:30 AM).",
     "costs": {
       "sightseeing": "All Beauty & the Beast sites, markets & old town: Free ($0 AUD)",
-      "transit": "€16.00 (SNCF TER Return)",
+      "transit": "€16.00 (SNCF TER Return) + €3.00 (Trace Bus)",
       "stay": "€75.00 / night (Night 2 of 2)",
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
@@ -2798,18 +2796,17 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>FlixBus Route N846</u> arrives at <u>Luzern Landenberg</u> (07:10 AM); walk/bus 10 min to <u>Bahnhof Luzern</u> to lock bags in <u>SBB lockers</u>.",
+      "• <u>FlixBus Route N846</u> arrives at <u>Luzern Landenberg</u> (07:10 AM); short hop to <u>Bahnhof Luzern</u> to lock bags in <u>SBB lockers</u>.",
       "• Direct <u>SBB IR 70 Train</u> to <u>Zürich HB</u> (08:09 AM – 08:55 AM) right at winter sunrise.",
-      "• <u>Lindenhof Hill</u> (<i>Crash Landing on You</i> opening title viewpoint) & <u>Münsterbrücke</u>.",
-      "• <u>Lake Zurich (Zürichsee)</u> promenade at <u>Bürkliplatz</u> & <u>Bellevue</u>.",
-      "• Return train to Lucerne (arr 13:25); tour <u>Chapel Bridge (Kapellbrücke)</u> & <u>Water Tower</u>.",
-      "• <u>Old Town Lucerne (Altstadt)</u> painted guild squares & <u>Lion Monument (Löwendenkmal)</u>.",
-      "• <u>Luzern-Interlaken Express</u> (18:06 PM) over <u>Brünig Pass</u> along <u>Lake Lungern</u> (CLOY finale).",
-      "• <u>BOB Mountain Train</u> to <u>Lauterbrunnen</u>; check in at <u>Valley Hostel</u> (20:30 PM; Conf: 5275.904.352)."
+      "• Flat stroll to <u>Lindenhof Hill</u> (<i>Crash Landing on You</i> opening title viewpoint) & <u>Münsterbrücke</u>, then <u>VBZ Tram 4/11</u> along <u>Lake Zurich (Zürichsee)</u> promenade (<u>Bürkliplatz</u> & <u>Bellevue</u>) and back to <u>Zürich HB</u>.",
+      "• Return train to <u>Bahnhof Luzern</u> (arr 13:25); walk across <u>Chapel Bridge (Kapellbrücke)</u> & <u>Old Town Lucerne (Altstadt)</u> painted squares.",
+      "• Ride <u>VBL Bus 1/19</u> (4 min from <u>Schwanenplatz</u> to <u>Löwenplatz</u>) to <u>Lion Monument (Löwendenkmal)</u> and back to <u>Bahnhof Luzern</u>, avoiding hilly cobblestone round-trip.",
+      "• <u>Luzern-Interlaken Express</u> (18:06 PM) over <u>Brünig Pass</u> along <u>Lake Lungern</u> (CLOY finale) + <u>BOB Mountain Train</u> to <u>Lauterbrunnen</u> & <u>Valley Hostel</u> (20:30 PM; Conf: 5275.904.352)."
     ],
     "stayTitle": "Valley Hostel, Lauterbrunnen (Confirmed: 5275.904.352)",
     "stayDesc": "Fuhren 423, 3822 Lauterbrunnen · Check-in 20:30 PM · Night 1 of 4",
-    "transitInfo": "🚌 FlixBus N846 (AUD $76.96 Paid) + 🚆 SBB Lucerne-Zurich Return + 🚆 Luzern-Interlaken Express + 🚆 BOB Train",
+    "transitInfo": "🚌 FlixBus N846 (AUD $76.96 Paid) + 🚆 SBB Lucerne-Zurich Return + 🚊 VBZ Tram 4/11 + 🚌 VBL Bus 1/19 + 🚆 Luzern-Interlaken Express",
+    "walkInfo": "~5.2 km · Moderate (VBZ Tram 4/11 in Zurich + VBL Bus 1/19 to Lion Monument)",
     "keyTip": "SBB lockers accept cards/coins (CHF 7–9). Spending the pre-dawn dark hour on the warm Zurich train ensures both Zurich and Lucerne are explored in peak daylight!",
     "costs": {
       "sightseeing": "Lindenhof, Chapel Bridge, Lion Monument: Free ($0 AUD)",
@@ -2891,16 +2888,16 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Staubbach Falls</u> 297m vertical cliff waterfall cascades (CLOY Swiss scenery).",
-      "• <u>Grütschalp Cable Car</u> + cliffside rail to car-free <u>Mürren (1,638m)</u>.",
-      "• <u>Birg (2,677m)</u> suspended glass-floor <u>Thrill Walk</u> over vertical cliffs.",
-      "• <u>Schilthorn / Piz Gloria (2,970m)</u> 360° summit terrace & James Bond 007 <u>Spy World</u>.",
-      "• Cable car descent via <u>Gimmelwald</u> to <u>Stechelberg</u>.",
-      "• <u>PostBus 141</u> along canyon floor back to <u>Valley Hostel</u> for Swiss cheese fondue."
+      "• Flat 900m valley walk to <u>Staubbach Falls</u> 297m vertical cliff cascades, then hop on <u>PostBus 141</u> (1 stop back to <u>Lauterbrunnen</u> station; skips 900m return walk).",
+      "• <u>Grütschalp Cable Car</u> + cliffside rail to car-free <u>Mürren (1,638m)</u> (gentle 800m village walk to Schilthornbahn station).",
+      "• <u>Birg (2,677m)</u> suspended glass-floor <u>Thrill Walk</u> (optional 200m catwalk) & <u>Schilthorn / Piz Gloria (2,970m)</u> 360° summit terrace & 007 <u>Spy World</u>.",
+      "• Aerial cable car descent via <u>Gimmelwald</u> to <u>Stechelberg</u>.",
+      "• <u>PostBus 141</u> along canyon floor directly back to <u>Valley Hostel</u> for Swiss cheese fondue."
     ],
     "stayTitle": "Valley Hostel, Lauterbrunnen (Night 2 of 4)",
     "stayDesc": "Fuhren 423, Lauterbrunnen (Steps to station)",
     "transitInfo": "🚠 Grütschalp Cable Car + 🚂 BLM Mountain Rail + 🚠 Schilthorn Aerial Cableway + 🚌 PostBus 141",
+    "walkInfo": "~4.5 km · Easy-Moderate (Mostly cable cars & mountain rail + PostBus 141 valley floor)",
     "keyTip": "Check live webcams at schilthorn.ch before ascending. Schilthorn cableway is 50% off with Swiss Half Fare Card or Swiss Travel Pass.",
     "costs": {
       "sightseeing": "Mürren & Gimmelwald: Free · Schilthorn Cableway: CHF 42.80 (with Half Fare)",
@@ -2984,17 +2981,17 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Wengernalpbahn</u> cogwheel train (07:55 AM) to <u>Wengen</u> & <u>Wengen Reformed Church</u> canyon overlook.",
-      "• <u>Kleine Scheidegg (2,061m)</u> beneath Eiger North Face (09:30 AM; CLOY paraglider watching spot).",
-      "• <u>Jungfraujoch ('Top of Europe', 3,454m)</u> (10:45 AM – 13:15 PM): <u>Sphinx Observatory</u>, <u>Aletsch Glacier</u> & <u>Ice Palace</u>.",
-      "• <u>Eiger Express 3S Cable Car</u> (13:30 PM) gliding past Eiger rock face to <u>Grindelwald Terminal</u> (15 min).",
-      "• <u>Grindelwald First (2,168m)</u> & <u>First Cliff Walk by Tissot</u> (14:15 PM, well before 16:00 last winter ascent).",
-      "• <u>Bort</u> alpine slopes where Yoon Se-ri lands paraglider and reunites with Captain Ri.",
-      "• <u>BOB Mountain Train</u> back to <u>Lauterbrunnen</u> and <u>Valley Hostel</u> (17:14 PM)."
+      "• <u>Wengernalpbahn</u> cogwheel train (07:55 AM) to <u>Wengen</u> & flat 300m stroll to <u>Wengen Reformed Church</u> canyon overlook.",
+      "• <u>Kleine Scheidegg (2,061m)</u> beneath Eiger North Face (09:30 AM; station-level CLOY paraglider viewpoint).",
+      "• <u>Jungfraujoch ('Top of Europe', 3,454m)</u> (10:45 AM – 13:15 PM): elevator to <u>Sphinx Observatory</u>, <u>Aletsch Glacier</u> & <u>Ice Palace</u> (unhurried indoor pace at altitude).",
+      "• <u>Eiger Express 3S Cable Car</u> (13:30 PM) to <u>Grindelwald Terminal</u> (15 min) + <u>Grindelwald Bus 121/122</u> (5 min) to <u>Firstbahn</u> valley station.",
+      "• <u>Grindelwald First (2,168m)</u> & <u>First Cliff Walk by Tissot</u> (14:15 PM, well before 16:00 last winter ascent; skip winter Bachalpsee hike).",
+      "• Gondola descent past <u>Bort</u> CLOY reunion slopes + <u>BOB Mountain Train</u> back to <u>Lauterbrunnen</u> & <u>Valley Hostel</u> (17:14 PM)."
     ],
     "stayTitle": "Valley Hostel, Lauterbrunnen (Night 3 of 4)",
     "stayDesc": "Fuhren 423, Lauterbrunnen (Near station)",
-    "transitInfo": "🚂 Wengernalpbahn + 🚂 Jungfraubahn + 🚠 Eiger Express 3S + 🚠 Firstbahn Gondola + 🚆 BOB Train",
+    "transitInfo": "🚂 Wengernalpbahn + 🚂 Jungfraubahn + 🚠 Eiger Express 3S + 🚌 Bus 121/122 + 🚠 Firstbahn + 🚆 BOB Train",
+    "walkInfo": "~3.8 km · Easy (Cogwheel trains, Eiger Express 3S & Firstbahn gondolas; slow pace at 3,454m)",
     "keyTip": "Depart by 07:55 AM so you board Firstbahn gondola before 14:15 PM (winter last ascent ~16:00, sunset 16:38). First Cliff Walk is free with gondola ticket.",
     "costs": {
       "sightseeing": "Kleine Scheidegg & First Cliff Walk: Free with transit pass",
@@ -3082,16 +3079,16 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• Train to <u>Interlaken Ost</u> + <u>PostBus 103</u> along turquoise shores of <u>Lake Brienz</u>.",
-      "• <u>Iseltwald Pier (Landing Stage)</u>: Captain Ri's iconic piano jetty on Lake Brienz (CLOY).",
-      "• <u>Höhematte Park</u> paraglider views & <u>Victoria-Jungfrau Grand Hotel</u> facade.",
-      "• <u>Panoramabrücke Sigriswil</u> 340m suspension bridge over Gummischlucht gorge (where Ri saves Se-ri).",
-      "• <u>Lake Thun (Thunersee)</u>, <u>Scherzligschleuse</u> wooden lock bridges & <u>Thun Castle (Schloss Thun)</u>.",
-      "• Fast train to Interlaken Ost + <u>BOB Mountain Train</u> (front carriage) back to <u>Lauterbrunnen</u> (19:00 PM)."
+      "• Train to <u>Interlaken Ost</u> + <u>PostBus 103</u> along turquoise shores of <u>Lake Brienz</u> to <u>Iseltwald Pier (Landing Stage)</u> (Captain Ri's piano jetty; 250m from bus stop).",
+      "• <u>PostBus 103</u> back to <u>Interlaken Ost</u> + local bus/short flat walk to <u>Höhematte Park</u> & <u>Victoria-Jungfrau Grand Hotel</u> facade.",
+      "• <u>STI Bus 21/25</u> to <u>Panoramabrücke Sigriswil</u> 340m suspension bridge over Gummischlucht gorge (where Ri saves Se-ri).",
+      "• <u>STI Bus 25</u> down to <u>Thun</u> along <u>Lake Thun (Thunersee)</u>; cross <u>Scherzligschleuse</u> wooden lock bridges & take the free <u>Schlossberg Lift</u> elevator inside the cliff up to <u>Thun Castle (Schloss Thun)</u> (avoids steep cobblestone stairs).",
+      "• Fast train to <u>Interlaken Ost</u> + <u>BOB Mountain Train</u> (front carriage) back to <u>Lauterbrunnen</u> (19:00 PM)."
     ],
     "stayTitle": "Valley Hostel, Lauterbrunnen (Night 4 of 4)",
     "stayDesc": "Fuhren 423, Lauterbrunnen (Final night in Swiss Alps)",
-    "transitInfo": "🚆 SBB / BOB Trains + 🚌 PostBus 103 + 🚌 STI Bus 25",
+    "transitInfo": "🚆 SBB / BOB Trains + 🚌 PostBus 103 + 🚌 STI Bus 21/25 + 🛗 Free Schlossberg Lift",
+    "walkInfo": "~4.6 km · Easy-Moderate (PostBus 103, STI Bus 25 & free Schlossberg Lift to Thun Castle)",
     "keyTip": "Carry CHF 5 coin or contactless card for Iseltwald pier and CHF 8 for Sigriswil bridge. Always verify you board the front carriage marked Lauterbrunnen at Interlaken Ost Platform 2!",
     "costs": {
       "sightseeing": "Iseltwald Pier: CHF 5.00 · Sigriswil Bridge: CHF 8.00",
@@ -3176,18 +3173,18 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>BOB Train</u> + <u>SBB Train</u> from <u>Lauterbrunnen</u> (06:33 AM) to <u>Bern Hbf</u> (07:52 AM); store bags in lockers.",
+      "• <u>BOB Train</u> + <u>SBB Train</u> from <u>Lauterbrunnen</u> (06:33 AM) to <u>Bern Hbf</u> (07:52 AM); store bags in <u>SBB electronic lockers</u>.",
       "• <u>Bern Switzerland Temple</u> (Zollikofen) via S-Bahn; arrival by 08:30 AM for confirmed <b>Sacred Proxy Endowment Session (09:00 AM – 11:00 AM)</b>.",
-      "• <u>Altstadt Bern (UNESCO Old Town)</u> medieval sandstone arcades (<i>Lauben</i>) & <u>Berner Münster</u> cathedral.",
-      "• <u>Zytglogge</u> astronomical clock tower & <u>Bear Park (Bärengraben)</u> on the Aare River.",
-      "• <u>Rosengarten (Rose Garden Viewpoint)</u> panoramic vista overlooking the emerald Aare loop.",
-      "• <u>TGV Lyria 9284</u> from Bern Hbf (17:34) direct to <u>Paris Gare de Lyon</u> (22:08).",
-      "• <u>Paris Metro Line 14</u> direct to <u>Break & Home Paris Italie</u> check-in (Conf: 5135.300.413)."
+      "• Flat covered walk through <u>Altstadt Bern (UNESCO Old Town)</u> sandstone arcades (<i>Lauben</i>), <u>Zytglogge</u> clock tower & <u>Berner Münster</u> cathedral.",
+      "• <u>Bear Park (Bärengraben)</u> on the Aare River, then hop on <u>Bernmobil Bus 10</u> (3 min uphill; replaces steep 12% hill climb) up to <u>Rosengarten (Rose Garden Viewpoint)</u> for Aare loop vistas.",
+      "• Ride <u>Bernmobil Bus 10</u> directly back to <u>Bern Hbf</u> (10 min; saves 2.0 km return walk), retrieve bags & board <u>TGV Lyria 9284</u> (17:34) direct to <u>Paris Gare de Lyon</u> (22:08).",
+      "• Step-free <u>Paris Metro Line 14</u> direct to <u>Break & Home Paris Italie</u> check-in (Conf: 5135.300.413)."
     ],
     "stayTitle": "Break & Home Paris Italie (Confirmed: 5135.300.413)",
     "stayDesc": "Porte d'Italie, Paris (Metro Line 14 direct from Gare de Lyon / Bercy) · Night 1 of 5",
-    "transitInfo": "🚆 SBB Rail + 🚄 TGV Lyria 9284 to Paris (Confirmed/Booked) + 🚇 Paris Metro Line 14",
-    "keyTip": "Early departure from Lauterbrunnen ensures arriving at Bern Temple by 08:30 AM for the confirmed 09:00 AM session. Bern station lockers take contactless cards (CHF 7–9). Spend the unhurried afternoon in the medieval arcades and Rosengarten before boarding your 17:34 TGV to Paris.",
+    "transitInfo": "🚆 SBB Rail + 🚌 Bernmobil Bus 10 + 🚄 TGV Lyria 9284 to Paris (Booked) + 🚇 Paris Metro Line 14",
+    "walkInfo": "~4.5 km · Easy-Moderate (Bernmobil Bus 10 uphill to Rosengarten & direct back to Bern Hbf)",
+    "keyTip": "Early departure from Lauterbrunnen ensures arriving at Bern Temple by 08:30 AM for the confirmed 09:00 AM session. Bern station lockers take contactless cards (CHF 7–9). Ride Bernmobil Bus 10 uphill to Rosengarten and straight back to Bern Hbf before boarding TGV Lyria 9284.",
     "costs": {
       "sightseeing": "Temple, Bern Old Town, Rosengarten: Free ($0 AUD)",
       "transit": "TGV Lyria: Booked · SBB: CHF 19.80 · Locker: CHF 8.00",
@@ -3257,17 +3254,18 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Paris Metro Line 14</u> + <u>RER Line C</u> to <u>Versailles Château Rive Gauche</u> (depart 08:00 AM).",
+      "• <u>Paris Metro Line 14</u> + <u>RER Line C</u> to <u>Versailles Château Rive Gauche</u> (depart 08:00 AM; 600m flat approach).",
       "• <u>Palace of Versailles (Château de Versailles)</u> 09:00 AM opening wave timed entry (near-empty <u>Hall of Mirrors</u> & King's Grand Apartments).",
-      "• <u>Gardens of Versailles</u>, <u>Orangerie</u> parterre & <u>Grand Canal</u> royal vistas (100% free winter access).",
-      "• Relaxed lunch in historic <u>Versailles</u> town, followed by <u>Phébus Bus 2</u> to <u>Le Chesnay</u> (8 mins).",
+      "• View the <u>Gardens of Versailles</u>, <u>Orangerie</u> & <u>Grand Canal</u> from the elevated <u>Parterre d'Eau & Latona Terrace</u> (400m behind palace; skips 4 km downhill/uphill Grand Canal basin trek, or take optional Petit Train).",
+      "• Seated lunch in historic <u>Versailles</u> town, followed by <u>Phébus Bus 2</u> to <u>Le Chesnay</u> (8 mins).",
       "• <u>Paris France Temple</u> arrival by 14:00 PM; <b>Sacred Proxy Endowment Session (2:30 PM – 4:30 PM)</b>.",
-      "• <u>Temple Reflection Gardens</u> & courtyard stroll, then return to Paris via <u>RER Line C</u> & <u>Break & Home Paris Italie</u>."
+      "• <u>Temple Reflection Gardens</u> & courtyard stroll, then <u>Phébus Bus 2</u> + <u>RER Line C</u> back to <u>Break & Home Paris Italie</u>."
     ],
     "stayTitle": "Break & Home Paris Italie (Night 2 of 5)",
     "stayDesc": "Porte d'Italie, Paris",
     "transitInfo": "🚆 Metro 14 + RER Line C Return + Phébus Bus 2 (€2.50 × 2 + €2.00)",
-    "keyTip": "Visiting Versailles at 09:00 AM opening wave lets you walk an uncrowded Hall of Mirrors before tour buses arrive. After lunch, a quick 8-min Phébus Bus 2 ride takes you straight to the Paris France Temple for your peaceful 2:30 PM session.",
+    "walkInfo": "~5.2 km · Moderate (Elevated Parterre d'Eau & Latona Terrace vista saves 4 km Grand Canal hike)",
+    "keyTip": "Visiting Versailles at 09:00 AM opening wave lets you walk an uncrowded Hall of Mirrors before tour buses arrive. Admiring the gardens from the upper Parterre d'Eau & Latona Terrace saves 4 km of gravel hills before your peaceful 2:30 PM temple session.",
     "costs": {
       "sightseeing": "Paris France Temple: Free ($0 AUD) · Palace of Versailles: €25.00",
       "transit": "€8.30 (RER C Return) + €2.00 (Phébus Bus 2)",
@@ -3337,17 +3335,17 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Île de la Cité</u> & <u>Square du Vert-Galant</u> Seine cobblestone tip (Taylor Swift <i>Begin Again</i>).",
-      "• <u>Notre-Dame Cathedral</u> restored Gothic towers, facade portals, and parvis.",
-      "• <u>Panthéon</u> Neoclassical dome, Foucault's pendulum & crypt tombs in the <u>Latin Quarter</u> (12:00 PM; closes 17:00 NYE).",
-      "• <u>Jardin du Luxembourg</u>, <u>Medici Fountain</u> & <u>Luxembourg Palace</u> gardens.",
-      "• <u>Esplanade du Trocadéro</u> sparkling evening views of the <u>Eiffel Tower</u>.",
-      "• <u>Av. des Champs-Élysées</u> official NYE countdown & 3D laser show on the <u>Arc de Triomphe</u> (free all-night Metro)."
+      "• <u>Paris Metro Line 7/4</u> to <u>Île de la Cité</u> & <u>Square du Vert-Galant</u> Seine cobblestone tip (Taylor Swift <i>Begin Again</i>).",
+      "• <u>Notre-Dame Cathedral</u> restored Gothic towers, facade portals & parvis, then 800m walk south to <u>Panthéon</u> in the <u>Latin Quarter</u> (12:00 PM; closes 17:00 NYE).",
+      "• Adjacent <u>Jardin du Luxembourg</u>, <u>Medici Fountain</u> & <u>Luxembourg Palace</u> gardens (600m).",
+      "• Return via <u>RER B / Metro Line 7</u> to <u>Break & Home Paris Italie</u> (16:00 PM – 19:30 PM) for warm feet-up afternoon rest & NYE dinner prep.",
+      "• Free NYE <u>Metro Line 6</u> to <u>Esplanade du Trocadéro</u> (20:30 PM) for sparkling <u>Eiffel Tower</u> views, then <u>Metro Line 9</u> (<u>Trocadéro</u> ➔ <u>Franklin D. Roosevelt</u>, 5 min; saves 2.2 km walk) to <u>Av. des Champs-Élysées</u> NYE countdown & <u>Arc de Triomphe</u> 3D laser show."
     ],
     "stayTitle": "Break & Home Paris Italie (Night 3 of 5)",
     "stayDesc": "Porte d'Italie, Paris (Free all-night Metro on NYE)",
-    "transitInfo": "🚇 Paris Metro (100% FREE All-Night Transit for New Year's Eve)",
-    "keyTip": "Arrive at Champs-Élysées by 22:30. Metro Line 1, 4, 14 run 24 hours free of charge on NYE night.",
+    "transitInfo": "🚇 Paris Metro Lines 4, 6, 7, 9 & 14 (100% FREE All-Night Transit on NYE)",
+    "walkInfo": "~5.5 km · Moderate (16:00–19:30 hotel rest + free NYE Metro 9 to Champs-Élysées)",
+    "keyTip": "Use the 16:00–19:30 hotel rest so your feet are fresh for standing at Champs-Élysées. Arrive by 22:30; Metro Lines 1, 4, 6, 9 & 14 run all night free on NYE.",
     "costs": {
       "sightseeing": "Panthéon: €13.00 · Notre-Dame, Trocadéro, NYE Countdown: Free",
       "transit": "Free ($0 AUD · All-Night NYE Metro)",
@@ -3402,19 +3400,20 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Le Marais</u> historic aristocratic mansions, bakeries & cobblestone art lanes.",
+      "• Late New Year's Day start via <u>Metro Line 7/1</u> to <u>Le Marais</u> historic aristocratic mansions, open bakeries & cobblestone lanes.",
       "• <u>Place des Vosges</u> 17th-century symmetrical red-brick arcaded pavilions (Taylor Swift <i>Begin Again</i>).",
-      "• <u>Seine riverbank quays</u> (<u>Quai Voltaire</u> & <u>Quai de Conti</u>) past vintage green <i>bouquinistes</i>.",
-      "• <u>Saint-Germain-des-Prés</u> & charming <u>Place de Furstemberg</u> square.",
-      "• <u>Café La Palette</u> on <u>Rue de Seine</u> terrace (exact café where Taylor Swift sits in <i>Begin Again</i>)."
+      "• Ride <u>Paris Metro Line 1</u> (<u>Saint-Paul</u> ➔ <u>Louvre - Rivoli</u>, 3 stops / 5 min; replaces 3.8 km cross-city walk) and cross flat 300m <u>Pont des Arts</u>.",
+      "• Short scenic stroll along <u>Seine riverbank quays</u> (<u>Quai de Conti</u> & <u>Quai Voltaire</u>) into <u>Saint-Germain-des-Prés</u> & <u>Place de Furstemberg</u>.",
+      "• Unhurried seated coffee at <u>Café La Palette</u> on <u>Rue de Seine</u> (exact terrace from Taylor Swift's <i>Begin Again</i>), then <u>Metro Line 4/7</u> back to hotel."
     ],
     "stayTitle": "Break & Home Paris Italie (Night 4 of 5)",
     "stayDesc": "Porte d'Italie, Paris",
-    "transitInfo": "🚇 Paris Metro Line 4 / 10 (€2.15 / ride)",
-    "keyTip": "Most shops are closed on New Year's Day, but Le Marais and Saint-Germain bakeries and cafes remain open and lively.",
+    "transitInfo": "🚇 Paris Metro Line 1 / 4 / 7 (€2.50 / ride)",
+    "walkInfo": "~4.2 km · Easy (Metro Line 1 Saint-Paul ➔ Louvre-Rivoli cuts 3.8 km cross-city walk)",
+    "keyTip": "Most shops are closed on New Year's Day, but Le Marais and Saint-Germain bakeries and cafes remain open and lively. Taking Metro 1 between Saint-Paul and Louvre-Rivoli keeps New Year's Day truly restful.",
     "costs": {
       "sightseeing": "Marais, Place des Vosges, Saint-Germain: Free ($0 AUD)",
-      "transit": "€4.30 (Metro tickets)",
+      "transit": "€7.50 (3 × Metro rides)",
       "stay": "€83.06 / night (Night 4 of 5)",
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
@@ -3426,7 +3425,7 @@ const itineraryData = [
     "country": "France",
     "badgeClass": "badge-fr",
     "cardHighlight": "highlight-fr",
-    "title": "Musée du Louvre Masterpieces, Historic Axis, Arc de Triomphe Vista & Farewell Dinner",
+    "title": "Musée du Louvre (Booked 09:30), Historic Axis, Arc de Triomphe Vista & Farewell Dinner",
     "locations": [
       {
         "name": "Musée du Louvre (Cour Napoléon Glass Pyramid)",
@@ -3492,23 +3491,23 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Paris Metro Line 7</u> direct from <u>Porte d'Italie</u> to <u>Palais Royal - Musée du Louvre</u> (20 min).",
-      "• <u>Musée du Louvre</u> via <u>Cour Napoléon</u> pyramid (09:30 AM timed entry; <i>Mona Lisa</i>, <i>Winged Victory</i> & <i>Venus de Milo</i>).",
-      "• Linear Historic Axis walk through <u>Jardin des Tuileries</u> & <u>Place de la Concorde</u> Luxor Obelisk (Taylor Swift <i>Begin Again</i>).",
-      "• <u>Grand Palais</u> glass dome & <u>Pont Alexandre III</u> gilded bridge, continuing up <u>Av. des Champs-Élysées</u>.",
-      "• <u>Arc de Triomphe</u> at <u>Place Charles de Gaulle</u> (16:15 PM); viewing the monumental arch, Tomb of the Unknown Soldier & eternal flame.",
-      "• <u>Galeries Lafayette Haussmann</u> stained-glass holiday tree & rooftop terrace (Taylor Swift <i>Begin Again</i> finale).",
-      "• Celebratory Parisian farewell dinner in central <u>Paris</u>."
+      "• <u>Paris Metro Line 7</u> direct from <u>Porte d'Italie</u> to <u>Palais Royal - Musée du Louvre</u> (20 min; enter indoors via <u>Carrousel du Louvre</u> underground gallery or <u>Pyramid</u>).",
+      "• <u>Musée du Louvre</u> (<b>Confirmed Ticket · 02/01/2027 @ 09:30 AM · €32.00 Paid</b>): focused 2.5h masterpiece loop (<i>Mona Lisa</i>, <i>Winged Victory</i> & <i>Venus de Milo</i>, with elevator shortcuts & bench breaks on marble floors).",
+      "• Seated lunch near <u>Rue de Rivoli</u>, then flat 1.0 km Historic Axis walk through <u>Jardin des Tuileries</u> & <u>Place de la Concorde</u> Luxor Obelisk (Taylor Swift <i>Begin Again</i>) to <u>Pont Alexandre III</u> & <u>Grand Palais</u>.",
+      "• Ride <u>Paris Metro Line 1</u> (<u>Champs-Élysées - Clemenceau</u> ➔ <u>Charles de Gaulle - Étoile</u>, 5 min; replaces exhausting 2.1 km uphill Champs-Élysées trek) for twilight <u>Av. des Champs-Élysées</u> & <u>Arc de Triomphe</u> vista & eternal flame (16:15 PM).",
+      "• Take <u>RER Line A</u> (1 stop / 4 min from <u>Charles de Gaulle - Étoile</u> directly to <u>Auber</u> right beneath <u>Galeries Lafayette Haussmann</u>; cuts 3.5 km walk) for stained-glass tree & rooftop terrace (Taylor Swift <i>Begin Again</i>).",
+      "• Celebratory Parisian farewell dinner in central <u>Paris</u>, then step-free <u>Metro Line 14</u> back to hotel."
     ],
     "stayTitle": "Break & Home Paris Italie (Night 5 of 5)",
     "stayDesc": "Porte d'Italie, Paris (Final night in France)",
-    "transitInfo": "🚇 Paris Metro Line 7 / Line 1 / Line 14 (€2.50 / ride)",
-    "keyTip": "Book Louvre 09:30 AM first-wave Saturday entry (€32 non-EEA rate) online in advance. Viewing the Arc de Triomphe from the pedestrian underpass/roundabout avoids the 284 spiral stairs and €16 rooftop ticket while keeping your sunset timeline intact.",
+    "transitInfo": "🚇 Paris Metro Line 7 / Line 1 / RER A / Line 14 (€2.50 / ride)",
+    "walkInfo": "~6.5 km · Moderate (2.5h focused Louvre loop + Metro 1 uphill + RER A 1-stop; cut from ~16+ km)",
+    "keyTip": "Confirmed Louvre ticket (02/01/2027 @ 09:30 AM · €32.00 non-EEA · Jean Aristide Belleza Aquino) allows entry via Carrousel, Pyramid, or Porte des Lions (until 17:15); Metro 14 Pyramides is step-free. Riding Metro 1 uphill to Étoile and 1-stop RER A to Auber slashes ~10 km off your hardest foot day while keeping every landmark intact.",
     "costs": {
-      "sightseeing": "Musée du Louvre: €32.00 · Arc de Triomphe: Exterior (Free) · Galeries Lafayette: Free",
-      "transit": "€7.50 (3 × Metro rides)",
+      "sightseeing": "Musée du Louvre: €32.00 (Booked · 09:30 AM) · Arc de Triomphe: Exterior (Free) · Galeries Lafayette: Free",
+      "transit": "€10.00 (4 × Metro/RER rides)",
       "stay": "€83.06 / night (Night 5 of 5)",
-      "totalHighlight": "Paid Sightseeing: ~A$54 AUD (€32)"
+      "totalHighlight": "Paid Sightseeing: ~A$54 AUD (€32 Prepaid)"
     }
   },
   {
@@ -3560,18 +3559,19 @@ const itineraryData = [
     ],
     "activities": [
       "• <u>Break & Home Paris Italie</u> check-out by 09:30 AM (official check-out 11:00 AM); store bags at front desk first.",
-      "• Morning Seine walk across <u>Pont Alexandre III</u> & <u>Esplanade des Invalides</u> (10:15 AM).",
-      "• Afternoon in <u>Latin Quarter</u> along <u>Boulevard Saint-Michel</u> & <u>Shakespeare and Company</u> for crêpes and souvenirs.",
-      "• Collect stored bags (19:15 PM) & ride <u>Metro Line 14</u> to <u>Paris Bercy Seine Coach Terminal</u> (arrive 20:00 PM).",
+      "• Metro to <u>Invalides</u> for relaxed morning Seine walk across <u>Pont Alexandre III</u> & <u>Esplanade des Invalides</u> (10:15 AM).",
+      "• Hop on <u>RER Line C</u> (<u>Invalides</u> ➔ <u>Saint-Michel Notre-Dame</u>, 2 stops / 5 min; replaces 3.4 km riverside walk) into <u>Latin Quarter</u> along <u>Boulevard Saint-Michel</u> & <u>Shakespeare and Company</u> for crêpes and souvenirs.",
+      "• Collect stored bags (19:15 PM) & ride step-free automated <u>Metro Line 14</u> (with elevators for suitcases) to <u>Paris Bercy Seine Coach Terminal</u> (arrive 20:00 PM).",
       "• <u>FlixBus Route N700</u> sleeper departing at 21:00 (9:00 PM) via <u>Eurotunnel</u> to <u>London Victoria</u>."
     ],
     "stayTitle": "Transit: FlixBus Route N700 Sleeper (Confirmed)",
     "stayDesc": "Paris Bercy Seine ➔ London Victoria Coach Station (Departs 21:00 / 9:00 PM · Arrives 05:25 AM)",
-    "transitInfo": "🚌 FlixBus N700 (21:00–05:25+1d) · AUD $169.98 Paid",
-    "keyTip": "Arrive at Bercy terminal by 20:15 (45 min prior). Have passports ready for French exit control and UK Border Force entry at Calais/Eurotunnel.",
+    "transitInfo": "🚆 RER Line C + 🚇 Step-Free Metro 14 + 🚌 FlixBus N700 (21:00–05:25+1d · AUD $169.98 Paid)",
+    "walkInfo": "~4.0 km · Easy (RER C Invalides ➔ Saint-Michel + step-free Metro 14 with luggage)",
+    "keyTip": "Arrive at Bercy terminal by 20:15 (45 min prior). Metro Line 14 is 100% elevator-equipped for suitcases; have passports ready for French exit & UK Border Force entry at Calais/Eurotunnel.",
     "costs": {
       "sightseeing": "Free ($0 AUD)",
-      "transit": "€2.15 (Metro 14) + AUD $169.98 (FlixBus Paid)",
+      "transit": "€7.50 (Metro/RER) + AUD $169.98 (FlixBus Paid)",
       "stay": "Included on Sleeper Coach",
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
@@ -3615,15 +3615,16 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>FlixBus Route N700</u> arrives at <u>London Victoria Coach Station</u> at 05:25 AM.",
-      "• English breakfast & coffee at Victoria Station; London Underground to <u>London Waterloo Station</u>.",
+      "• <u>FlixBus Route N700</u> arrives at <u>London Victoria Coach Station</u> at 05:25 AM (flat 400m walk or quick Bus 11/211 to <u>Victoria Station</u>).",
+      "• Seated English breakfast & coffee at <u>Victoria Station</u>; take step-free <u>Victoria Line</u> + <u>Jubilee Line</u> lifts via <u>Green Park</u> to <u>London Waterloo Station</u> (avoiding stairs with luggage).",
       "• <u>South Western Railway</u> mainline train (10:00 AM) direct to <u>Southampton Central</u> (11:15 AM).",
       "• Arrive safely at <u>Southampton residence</u>; tour complete!"
     ],
     "stayTitle": "UK Family Residence",
     "stayDesc": "Southampton, United Kingdom (Home sweet home!)",
-    "transitInfo": "🚆 London Underground + South Western Railway Mainline Rail",
-    "keyTip": "Contactless payment accepted on London Underground. South Western Railway off-peak tickets are flexible.",
+    "transitInfo": "🚆 Step-Free London Underground (Victoria & Jubilee via Green Park) + South Western Railway",
+    "walkInfo": "~1.5 km · Light (Step-free Victoria & Jubilee Line lifts via Green Park to Waterloo)",
+    "keyTip": "Contactless payment accepted on London Underground; Green Park interchange has step-free lifts between Victoria and Jubilee lines for easy suitcase transfer.",
     "costs": {
       "sightseeing": "Free ($0 AUD)",
       "transit": "£2.80 (Tube) + £16.00 – £22.00 (SWR Train)",
@@ -3886,6 +3887,13 @@ function renderItineraryTable(filter = 'all') {
           <span class="meta-subcard-icon">🚌</span>
           <div class="meta-subcard-content">
             <em>${item.transitInfo}</em>
+          </div>
+        </div>` : ''}
+        ${item.walkInfo ? `
+        <div class="meta-subcard-item">
+          <span class="meta-subcard-icon">👟</span>
+          <div class="meta-subcard-content">
+            <span class="walk-pace-text">${item.walkInfo}</span>
           </div>
         </div>` : ''}
       </div>`;

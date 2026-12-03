@@ -217,7 +217,7 @@
       <div class="meta-pills">
         <div class="meta-pill">⛪ <strong>Sunday Worship:</strong> Central Cologne (09:30 AM)</div>
         <div class="meta-pill">🌴 <strong>Flora Köln:</strong> Tropical Glasshouses (10:45 AM · Free)</div>
-        <div class="meta-pill">🚆 <strong>RE Regional Train:</strong> Köln Hbf ➔ Düsseldorf Hbf (25 mins)</div>
+        <div class="meta-pill">🚆 <strong>RE Regional Train:</strong> Köln Hbf ➔ Düsseldorf-Benrath (21 min RE 1/5)</div>
         <div class="meta-pill">🍜 <strong>Little Tokyo:</strong> Immermannstraße Ramen &amp; Altstadt</div>
       </div>
     </div>
@@ -363,22 +363,22 @@
     var reLine = L.polyline(reCoords, { color: "#f59e0b", weight: 4.5, opacity: 1.0 }).addTo(map);
     addDirectionalArrows(reLine, "#f59e0b", 10, 30, 65, "#1e3a8a");
 
-    // 3. Düsseldorf Altstadt & Little Tokyo Walk
-    var dusWalk = [[51.2198, 6.7944], [51.22849, 6.77056], [51.22374, 6.78803]];
-    L.polyline(dusWalk, { color: "#ffffff", weight: 6, opacity: 0.95 }).addTo(map);
-    var dusWalkLine = L.polyline(dusWalk, { color: "#ea580c", weight: 4.0, opacity: 1.0, dashArray: "5, 7" }).addTo(map);
-    addDirectionalArrows(dusWalkLine, "#ea580c", 8, 15, 35, "#ffffff");
+    // 3. Düsseldorf U-Bahn U78/U79 (Altstadt <-> Little Tokyo)
+    var dusUbahn = [[51.2198, 6.7944], [51.22849, 6.77056], [51.22374, 6.78803]];
+    L.polyline(dusUbahn, { color: "#ffffff", weight: 6, opacity: 0.95 }).addTo(map);
+    var dusUbahnLine = L.polyline(dusUbahn, { color: "#2563eb", weight: 4.0, opacity: 1.0 }).addTo(map);
+    addDirectionalArrows(dusUbahnLine, "#2563eb", 8, 15, 35, "#ffffff");
 
-    var bIcon0 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge badge-rail">🚆 DB Regional Express (25 min)</div>', iconAnchor: [85, 10] });
+    var bIcon0 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge badge-rail">🚆 DB RE 1/5 (21m ➔ Benrath)</div>', iconAnchor: [85, 10] });
     L.marker([51.065, 6.915], { icon: bIcon0 }).addTo(map);
 
     addChronologicalPin(50.9348, 6.9205, "1", "Room in Cologne", "09:00 AM · Worship", "pin-hostel", -144, 6);
     addChronologicalPin(50.95915, 6.97235, "2", "Flora &amp; Glasshouses", "10:45 AM Tropical Park", "pin-arrival", 16, -54);
-    addChronologicalPin(50.9432, 6.9586, "3", "Köln Hauptbahnhof", "12:15 PM DB RE Dep", "pin-rail", 16, 14);
-    addChronologicalPin(51.19503, 6.82381, "4", "Classic Remise", "13:00 PM Vintage Cars", "pin-museum", -146, -10);
-    addChronologicalPin(51.1581, 6.86687, "5", "Schlosspark Benrath", "14:15 PM Pink Palace", "pin-museum", 16, 4);
-    addChronologicalPin(51.22849, 6.77056, "6", "Altstadt &amp; Markets", "16:00 PM Kö &amp; Rhine", "", -146, -56);
-    addChronologicalPin(51.22374, 6.78803, "7", "Little Tokyo", "18:00 PM Ramen Dinner", "pin-arrival", 16, -44);
+    addChronologicalPin(50.9432, 6.9586, "3", "Köln Hauptbahnhof", "12:15 PM DB RE 1/5", "pin-rail", 16, 14);
+    addChronologicalPin(51.1581, 6.86687, "4", "Schlosspark Benrath", "12:45 PM Direct RE 1/5", "pin-museum", 16, 4);
+    addChronologicalPin(51.19503, 6.82381, "5", "Classic Remise (Opt)", "14:15 PM Vintage Cars", "pin-museum", -146, -10);
+    addChronologicalPin(51.22849, 6.77056, "6", "Altstadt &amp; Markets", "15:45 PM Kö &amp; Rhine", "", -146, -56);
+    addChronologicalPin(51.22374, 6.78803, "7", "Little Tokyo", "18:00 PM U78/79 Ramen", "pin-arrival", 16, -44);
 
     // Auto-collapse open cards on mobile when map surface is tapped
     map.on('click', function() {

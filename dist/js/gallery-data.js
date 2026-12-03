@@ -627,7 +627,7 @@ window.galleryData = [
     "country": "Germany",
     "countryFilter": "germany",
     "badgeClass": "badge-de",
-    "title": "High-Speed Rail to Cologne: Kölner Dom & Lindt Chocolate Museum",
+    "title": "High-Speed Rail to Cologne: Kölner Dom (Booked) & Rheinauhafen",
     "stay": "Airbnb: Room in Cologne (Brucknerstraße 3, Hosted by Ina · Night 1 of 2)",
     "transit": "🚆 DB ICE Train Amsterdam ➔ Köln Hbf (2h 38m)",
     "coords": [
@@ -638,12 +638,12 @@ window.galleryData = [
       {
         "name": "Cologne Cathedral (Kölner Dom)",
         "category": "⛪ UNESCO Gothic Masterpiece",
-        "time": "Afternoon (12:30 – 15:00)",
+        "time": "Afternoon (14:00 – 15:15 · Booked)",
         "location": "Domkloster 4, Cologne",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "admission": "Free ($0 AUD) Cathedral Nave",
-        "isPaid": false,
-        "hours": "Open Daily 06:00–20:00 (Open 365 Days)",
+        "admission": "€12.00 (~A$20 AUD · Booked Ref: DZBKKWSTJ2CR)",
+        "isPaid": true,
+        "hours": "Tourist Hours: 10:00–17:45 Mon–Sat (Booked 19.12.2026 · Last entry 17:30)",
         "desc": "Germany's most visited architectural landmark: a colossal High Gothic twin-spire cathedral (157m tall) towering immediately over Cologne central station and the Rhine River.",
         "mapsQuery": "Cologne Cathedral",
         "coords": [
@@ -3558,9 +3558,9 @@ window.galleryData = [
     "country": "France",
     "countryFilter": "france",
     "badgeClass": "badge-fr",
-    "title": "Musée du Louvre Masterpieces, Historic Axis, Arc de Triomphe Sunset & Galeries Lafayette",
+    "title": "Musée du Louvre (Booked 09:30), Historic Axis, Arc de Triomphe Vista & Galeries Lafayette",
     "stay": "Break & Home Paris Italie Porte de Choisy (Night 5 of 5 · Confirmed: 5135.300.413)",
-    "transit": "🚇 Paris Metro Lines 7, 1, 9 & 14 (€4.30 total)",
+    "transit": "🚇 Paris Metro Lines 7, 1, RER A & 14 (€10.00 total)",
     "coords": [
       48.8606,
       2.3376
@@ -3569,12 +3569,12 @@ window.galleryData = [
       {
         "name": "Musée du Louvre & Glass Pyramid",
         "category": "🏛️ World's Premier Art Museum",
-        "time": "Morning (09:30 – 13:00 · Timed Entry)",
+        "time": "Morning (09:30 – 12:00 · Booked Entry)",
         "location": "Rue de Rivoli, 75001 Paris, France",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Cour_Napol%C3%A9on_at_night_-_Louvre.jpg/1280px-Cour_Napol%C3%A9on_at_night_-_Louvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "admission": "Online Timed Entry: €32.00 (~A$54 AUD)",
+        "admission": "Confirmed Timed Ticket: €32.00 (~A$54 AUD · Booked 02/01/2027 @ 09:30)",
         "isPaid": true,
-        "hours": "09:00–18:00 (Open Wednesday 30 Dec · Closed Tuesdays)",
+        "hours": "09:00–18:00 (Open Saturday 02 Jan · Confirmed 09:30 Entry)",
         "desc": "World's grandest art museum housed in the historic former royal palace, showcasing da Vinci's Mona Lisa, the Winged Victory of Samothrace, and Venus de Milo.",
         "mapsQuery": "Louvre Museum Paris",
         "coords": [

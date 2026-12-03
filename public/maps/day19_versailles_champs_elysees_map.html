@@ -215,7 +215,7 @@
       </div>
       <div class="desc">Sat 02 Jan 2027 · Visits (1★ ➔ 9★)</div>
       <div class="meta-pills">
-        <div class="meta-pill">🏛️ <strong>Musée du Louvre:</strong> 09:30 AM Timed Entry · Mona Lisa, Winged Victory &amp; Venus de Milo</div>
+        <div class="meta-pill">🏛️ <strong>Musée du Louvre:</strong> 09:30 AM Booked (€32) · Carrousel / Pyramid Entrance</div>
         <div class="meta-pill">🌳 <strong>Tuileries &amp; Concorde:</strong> Royal Gardens, Luxor Obelisk &amp; Pont Alexandre III</div>
         <div class="meta-pill">🌟 <strong>Arc de Triomphe:</strong> Place Charles de Gaulle &amp; Eternal Flame (16:15 PM)</div>
         <div class="meta-pill">🎶 <strong>Galeries Lafayette:</strong> Art Nouveau Dome Christmas Tree &amp; Swift Rooftop</div>
@@ -251,12 +251,12 @@
 
         <div class="legend-row">
           <div class="legend-line line-blue"><span class="legend-arrow">▶</span></div>
-          <span>Paris Metro Line 7 / Line 1 / Line 14</span>
+          <span>Paris Metro Line 7, Line 1, RER A &amp; Line 14</span>
         </div>
 
         <div class="legend-row">
           <div class="legend-line line-dotted-red"><span class="legend-arrow" style="color:#ea580c;">▶</span></div>
-          <span>Historic Axis &amp; Champs-Élysées Walking Trail (➔)</span>
+          <span>Flat Tuileries &amp; Concorde Walk (➔)</span>
         </div>
       </div>
     </div>
@@ -359,13 +359,19 @@
     var routeLine0 = L.polyline([[48.8207, 2.3615], [48.838, 2.355], [48.853, 2.346], [48.86061, 2.33764]], { color: "#2563eb", weight: 4.5, opacity: 1.0 }).addTo(map);
     addDirectionalArrows(routeLine0, "#2563eb", 9, 25, 55, "#ffffff");
 
-    // 2. Historic Axis Walk (Louvre -> Tuileries -> Concorde -> Pont Alexandre III -> Champs-Élysées -> Arc)
-    var axisWalk = [[48.86061, 2.33764], [48.8638, 2.3275], [48.8656, 2.3212], [48.8639, 2.3135], [48.8705, 2.3065], [48.87379, 2.29503]];
+    // 2a. Flat Historic Axis Walk (Louvre -> Tuileries -> Concorde -> Pont Alexandre III)
+    var axisWalk = [[48.86061, 2.33764], [48.8638, 2.3275], [48.8656, 2.3212], [48.8639, 2.3135]];
     L.polyline(axisWalk, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
     var routeLine1 = L.polyline(axisWalk, { color: "#ea580c", weight: 4.5, opacity: 1.0, dashArray: "6, 8" }).addTo(map);
     addDirectionalArrows(routeLine1, "#ea580c", 8, 15, 35, "#ffffff");
 
-    // 3. Metro to Galeries Lafayette & Farewell Dinner
+    // 2b. Metro Line 1 Uphill Hop (Clemenceau / Pont Alexandre III -> Champs-Élysées -> Arc de Triomphe)
+    var metro1Hop = [[48.8639, 2.3135], [48.8705, 2.3065], [48.87379, 2.29503]];
+    L.polyline(metro1Hop, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    var routeLine1b = L.polyline(metro1Hop, { color: "#2563eb", weight: 4.5, opacity: 1.0 }).addTo(map);
+    addDirectionalArrows(routeLine1b, "#2563eb", 9, 18, 42, "#ffffff");
+
+    // 3. RER A (1 Stop to Auber / Galeries Lafayette) & Metro to Farewell Dinner
     var eveMetro = [[48.87379, 2.29503], [48.874, 2.315], [48.87362, 2.33211], [48.8525, 2.3430]];
     L.polyline(eveMetro, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
     var routeLine2 = L.polyline(eveMetro, { color: "#2563eb", weight: 4.5, opacity: 1.0 }).addTo(map);
@@ -375,14 +381,14 @@
     L.marker([48.836, 2.356], { icon: bIcon0 }).addTo(map);
 
     addChronologicalPin(48.8207, 2.3615, "1", "Break &amp; Home Paris", "08:45 AM Metro Line 7", "pin-hostel", -142, -22);
-    addChronologicalPin(48.86061, 2.33764, "2", "Musée du Louvre", "09:30 AM Timed Entry", "pin-museum", 18, -18);
+    addChronologicalPin(48.86061, 2.33764, "2", "Musée du Louvre", "09:30 AM · €32 Booked", "pin-museum", 18, -36);
     addChronologicalPin(48.8638, 2.3275, "3", "Tuileries Gardens", "13:00 PM Royal Walk", "pin-swift", -10, -68);
     addChronologicalPin(48.8656, 2.3212, "4", "Place de la Concorde", "13:45 PM Luxor Obelisk", "pin-swift", -30, 22);
     addChronologicalPin(48.8639, 2.3135, "5", "Pont Alexandre III", "14:15 PM Golden Bridge", "pin-swift", -148, 22);
-    addChronologicalPin(48.8705, 2.3065, "6", "Av. Champs-Élysées", "15:15 PM Promenade", "", -142, -28);
-    addChronologicalPin(48.87379, 2.29503, "7", "Arc de Triomphe", "16:15 PM Vista & Flame", "pin-museum", -85, -64);
-    addChronologicalPin(48.87362, 2.33211, "8", "Galeries Lafayette", "18:15 PM Glass Dome", "pin-swift", 14, -42);
-    addChronologicalPin(48.8525, 2.343, "9", "Farewell Dinner", "19:45 PM Celebration", "pin-arrival", 14, 14);
+    addChronologicalPin(48.8705, 2.3065, "6", "Av. Champs-Élysées", "15:30 PM Metro Line 1", "", -142, -12);
+    addChronologicalPin(48.87379, 2.29503, "7", "Arc de Triomphe", "16:15 PM Vista &amp; Flame", "pin-museum", -85, -86);
+    addChronologicalPin(48.87362, 2.33211, "8", "Galeries Lafayette", "17:45 PM RER A (1 Stop)", "pin-swift", 14, -50);
+    addChronologicalPin(48.8525, 2.343, "9", "Farewell Dinner", "19:45 PM Celebration", "pin-arrival", 14, 16);
 
     // Auto-collapse open cards on mobile when map surface is tapped
     map.on('click', function() {

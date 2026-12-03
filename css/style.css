@@ -5635,6 +5635,126 @@ footer {
 }
 
 /* ==========================================================================
+   Confirmed Museum & Landmark Timed Tickets Dossier
+   ========================================================================== */
+.museum-reservations-dossier {
+  background: linear-gradient(135deg, #eef2ff 0%, #ffffff 50%, #f5f3ff 100%);
+  border: 2px solid #4f46e5;
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(79, 70, 229, 0.12);
+}
+
+.museum-dossier-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #c7d2fe;
+  padding-bottom: 14px;
+}
+
+.museum-dossier-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.museum-dossier-icon {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.museum-dossier-h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #312e81;
+  letter-spacing: -0.01em;
+}
+
+.museum-dossier-subtitle {
+  margin: 3px 0 0;
+  font-size: 0.85rem;
+  color: #4338ca;
+}
+
+.museum-dossier-badge-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.museum-dossier-badge {
+  background: #4f46e5;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  box-shadow: 0 2px 6px rgba(79, 70, 229, 0.25);
+}
+
+.museum-dossier-subbadge {
+  background: #e0e7ff;
+  color: #3730a3;
+  border: 1px solid #a5b4fc;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 9999px;
+}
+
+.museum-reservations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.museum-res-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  position: relative;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.museum-res-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.14);
+  border-color: #4f46e5;
+}
+
+.museum-route-pill {
+  background: #eef2ff;
+  color: #4338ca;
+  border: 1px solid #c7d2fe;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.museum-note-tag {
+  font-size: 0.74rem;
+  color: #312e81;
+  background: #eef2ff;
+  border: 1px dashed #a5b4fc;
+  border-radius: 6px;
+  padding: 5px 8px;
+  margin-top: auto;
+}
+
+/* ==========================================================================
    PAGE OUTLINE NAVIGATION (DESKTOP SIDEBAR & MOBILE BOTTOM SHEET)
    ========================================================================== */
 
@@ -5644,6 +5764,7 @@ footer {
 #itineraryOpeningSummary,
 #flixbusReservationsDossier,
 #trainReservationsDossier,
+#museumReservationsDossier,
 #travelVerificationsSection,
 #ldsTemplesSection,
 #travelWellnessSection,
@@ -7236,6 +7357,12 @@ span.has-photo-preview:hover::after {
   color: #64748b;
   font-size: 11px;
   margin-top: 1px;
+}
+
+.walk-pace-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #0f766e;
 }
 
 .table-day-tip {

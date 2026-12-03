@@ -327,8 +327,8 @@
     addChronologicalPin(52.36681, 4.92619, "5", "De Gooyer Windmill", "11:45 AM Daylight Stop", "pin-east", 14, -20);
     addChronologicalPin(52.36, 4.88522, "6", "Rijksmuseum (Exterior)", "12:30 PM Photo Stop", "pin-museum", -12, -62);
     addChronologicalPin(52.35808, 4.88121, "7", "Van Gogh Museum (Ext)", "14:00 PM Park Walk", "pin-museum", -25, 16);
-    addChronologicalPin(52.35763, 4.86357, "8", "Vondelpark", "16:45 PM Park Stroll", "pin-museum", -146, -18);
-    addChronologicalPin(52.37325, 4.88024, "9", "Jordaan Canals", "17:30 PM Evening Walk", "pin-east", -148, -46);
+    addChronologicalPin(52.3585, 4.8735, "8", "Vondelpark Pavilion", "15:00 PM Daylight Edge", "pin-museum", -146, -18);
+    addChronologicalPin(52.37325, 4.88024, "9", "Jordaan Canals", "16:00 PM Tram 7/19", "pin-east", -148, -46);
 
     function addDirectionalArrows(polyline, color, size, offset, repeat, borderColor) {
       if (typeof L.polylineDecorator === 'undefined') return;
@@ -377,11 +377,17 @@
     var tram7Line = L.polyline(tram7, { color: '#2563eb', weight: 4.5, opacity: 1.0 }).addTo(map);
     addDirectionalArrows(tram7Line, '#2563eb', 9, 25, 55, '#ffffff');
 
-    // 5. Vondelpark & Jordaan Evening Walk
-    var vondelJordaan = [[52.35808, 4.88121], [52.35763, 4.86357], [52.3650, 4.8750], [52.37325, 4.88024]];
-    L.polyline(vondelJordaan, { color: '#ffffff', weight: 7, opacity: 0.9 }).addTo(map);
-    var vjLine = L.polyline(vondelJordaan, { color: '#ea580c', weight: 4, dashArray: '5, 7', opacity: 1.0 }).addTo(map);
-    addDirectionalArrows(vjLine, '#ea580c', 8, 20, 45, '#ffffff');
+    // 5a. Short Daylight Walk (Museumplein -> Vondelpark Pavilion)
+    var vondelWalk = [[52.35808, 4.88121], [52.3585, 4.8735]];
+    L.polyline(vondelWalk, { color: '#ffffff', weight: 7, opacity: 0.9 }).addTo(map);
+    var vjWalkLine = L.polyline(vondelWalk, { color: '#ea580c', weight: 4, dashArray: '5, 7', opacity: 1.0 }).addTo(map);
+    addDirectionalArrows(vjWalkLine, '#ea580c', 8, 12, 30, '#ffffff');
+
+    // 5b. GVB Tram 7/19 Hop (Vondelpark Pavilion -> Jordaan Canals)
+    var tramJordaan = [[52.3585, 4.8735], [52.3650, 4.8750], [52.37325, 4.88024]];
+    L.polyline(tramJordaan, { color: '#ffffff', weight: 7, opacity: 0.95 }).addTo(map);
+    var tramJordaanLine = L.polyline(tramJordaan, { color: '#2563eb', weight: 4.5, opacity: 1.0 }).addTo(map);
+    addDirectionalArrows(tramJordaanLine, '#2563eb', 9, 20, 45, '#ffffff');
 
     // Auto-collapse open cards on mobile when map surface is tapped
     map.on('click', function() {
