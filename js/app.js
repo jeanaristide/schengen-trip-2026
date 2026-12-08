@@ -1930,6 +1930,11 @@ const itineraryData = [
       "sightseeing": "Free ($0 AUD)",
       "transit": "AUD $135.96 (Prepaid)",
       "stay": "Included on Sleeper Coach",
+      "transitPay": {
+        "mode": "tap",
+        "badge": "✅ Prepaid Coach + TfL Direct Tap",
+        "note": "FlixBus N824 is prepaid (show app QR). For London Tube/Bus to Victoria, tap Apple Pay or contactless card directly at gates (1 separate card/device per person)."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -2008,6 +2013,11 @@ const itineraryData = [
       "sightseeing": "Free ($0 AUD)",
       "transit": "€6.80 (2 × GVB Tram rides)",
       "stay": "€45.90 / night (€137.69 total 3N)",
+      "transitPay": {
+        "mode": "tap",
+        "badge": "✅ Direct Tap (OVpay)",
+        "note": "Tap Apple Pay or contactless card IN & OUT on GVB Tram 2/12 readers. Use the exact same device/card for both taps (1 separate card/device per person; GVB auto-caps at €10.50/day)."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -2085,8 +2095,13 @@ const itineraryData = [
     "keyTip": "Visiting De Gooyer clockwise and riding GVB Tram 7/19 from Vondelpark to Jordaan cuts nearly 6.4 km of winter walking. Visit Vondelpark Pavilion by 15:00 PM before the 16:28 sunset.",
     "costs": {
       "sightseeing": "Free ($0 AUD · Exterior walks & park grounds)",
-      "transit": "€7.20 (NS Return) + €9.00 (GVB 24h Pass)",
+      "transit": "€7.20 (NS Return) + €9.50–€10.50 (GVB Cap / 24h)",
       "stay": "€45.90 / night (Night 2 of 3)",
+      "transitPay": {
+        "mode": "tap",
+        "badge": "✅ Direct Tap (OVpay)",
+        "note": "Tap Apple Pay or card IN & OUT at NS train gates (Centraal & Zaandijk) and on all GVB trams/buses. GVB auto-caps at €10.50/day (or buy a GVB 24h ticket in the GVB app with Apple Pay)."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -2154,6 +2169,11 @@ const itineraryData = [
       "sightseeing": "Temple, Peace Palace, ICC: Free ($0 AUD)",
       "transit": "€18.50 (NS + HTM Bus/Tram + Metro OVpay)",
       "stay": "€45.90 / night (Night 3 of 3)",
+      "transitPay": {
+        "mode": "tap",
+        "badge": "✅ Direct Tap Nationwide (OVpay)",
+        "note": "Works seamlessly everywhere today: tap Apple Pay or card IN & OUT on NS trains, RandstadRail 3/4, HTM Tram 1, Bus 20/28, Metro 52 & GVB trams (1 card/device per person)."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -2247,6 +2267,11 @@ const itineraryData = [
       "sightseeing": "Cologne Cathedral: €12.00 (Booked · DZBKKWSTJ2CR) · KölnTriangle: €5.00 · Rheinauhafen: Free",
       "transit": "Booked · DB ICE 123 + €9.00 (KVB 24h Ticket)",
       "stay": "€85.00 / night (€170.00 total 2N)",
+      "transitPay": {
+        "mode": "app",
+        "badge": "📱 No Gate Tap · App / Machine",
+        "note": "DB ICE 123 is prepaid. Cologne KVB trams have NO tap-in card gates (proof-of-payment): buy a KVB/VRS 24h ticket BEFORE boarding via DB Navigator or KVB app (Apple Pay) or station machines (card/Apple Pay)."
+      },
       "totalHighlight": "Paid Sightseeing: ~A$29 AUD (€17 · €12 Prepaid)"
     }
   },
@@ -2327,6 +2352,11 @@ const itineraryData = [
       "sightseeing": "Flora Glasshouses, Classic Remise, Benrath, Markets: Free ($0 AUD)",
       "transit": "€15.00 (Regional Return / VRS-VRR Ticket)",
       "stay": "€85.00 / night (Night 2 of 2)",
+      "transitPay": {
+        "mode": "app",
+        "badge": "📱 No Gate Tap · App / Machine",
+        "note": "No direct card tap on German trains/trams. Buy your VRS/VRR & RE 1/5 ticket BEFORE boarding in DB Navigator app (Apple Pay) or station machines (card/Apple Pay). Optional: eezy.nrw app check-in/out (linked credit card/PayPal)."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -2413,6 +2443,11 @@ const itineraryData = [
       "sightseeing": "Palmengarten: €7.00 · Altstadt, Cathedral, Römerberg: Free",
       "transit": "Booked · DB ICE + €6.65 (RMV Day Ticket)",
       "stay": "€78.00 / night (€156.00 total 2N)",
+      "transitPay": {
+        "mode": "app",
+        "badge": "📱 No Gate Tap · App / Machine",
+        "note": "DB ICE is prepaid. Frankfurt U-Bahn & trams have NO tap gates: buy an RMV Day Ticket (Tageskarte) BEFORE boarding in DB Navigator (Apple Pay), RMVgo app, or VGF station machines (Apple Pay/card)."
+      },
       "totalHighlight": "Paid Sightseeing: ~A$12 AUD (€7)"
     }
   },
@@ -2479,6 +2514,11 @@ const itineraryData = [
       "sightseeing": "Temple, Main River, Zeil: Free ($0 AUD)",
       "transit": "€5.80 (S-Bahn) or €12.50 (RMV Day Pass)",
       "stay": "€78.00 / night (Night 2 of 2)",
+      "transitPay": {
+        "mode": "app",
+        "badge": "📱 No Gate Tap · App / Machine",
+        "note": "No tap-in gates on S-Bahn S5. Buy an RMV ticket or Day Pass (covering Friedrichsdorf zone) BEFORE boarding via DB Navigator (Apple Pay), RMVgo app, or Frankfurt Hbf ticket machines (Apple Pay/card)."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -2572,8 +2612,13 @@ const itineraryData = [
     "keyTip": "Tram Line D runs frequently between Kehl station and central Strasbourg (Place Kléber). Buy 24h Tram card (€4.60) so you can hop on Tram B/F from Alt Winmärik to Broglie.",
     "costs": {
       "sightseeing": "Cathedral, Petite-France, Place Kléber: Free ($0 AUD)",
-      "transit": "AUD $79.96 (FlixBus Paid) + €4.60 (CTS 24h Tram Pass)",
+      "transit": "AUD $79.96 (FlixBus Paid) + €4.60 (CTS 24h) or €2.10/tap",
       "stay": "€75.00 / night (€226.90 total 2N for 2)",
+      "transitPay": {
+        "mode": "tap",
+        "badge": "✅ Direct Tap (CTS Open Payment)",
+        "note": "FlixBus N13 is prepaid. On CTS Trams (incl. cross-border Line D to/from Kehl & Lines B/F), tap Apple Pay or card on purple platform validators BEFORE boarding (€2.10/ride, 1h transfers; 1 card taps up to 4 people). For 3+ rides, buy a 24h ticket at platform machines (Apple Pay)."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -2699,6 +2744,11 @@ const itineraryData = [
       "sightseeing": "All Beauty & the Beast sites, markets & old town: Free ($0 AUD)",
       "transit": "€16.00 (SNCF TER Return) + €3.00 (Trace Bus)",
       "stay": "€75.00 / night (Night 2 of 2)",
+      "transitPay": {
+        "mode": "hybrid",
+        "badge": "🔀 CTS Tap + App/Machine (TER & Bus)",
+        "note": "CTS Tram D: direct Apple Pay tap on purple platform validator. SNCF TER (Strasbourg ➔ Colmar): NO gate tap; buy in SNCF Connect app (Apple Pay) or station machines. Colmar Trace Bus A/B: buy QR e-ticket in Trace Colmar app (Apple Pay/card) or pay driver cash."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -2812,6 +2862,11 @@ const itineraryData = [
       "sightseeing": "Lindenhof, Chapel Bridge, Lion Monument: Free ($0 AUD)",
       "transit": "AUD $76.96 (FlixBus Paid) + SBB Pass / Half Fare Rail",
       "stay": "CHF 48.00 – CHF 55.00 / night (Night 1 of 4)",
+      "transitPay": {
+        "mode": "app",
+        "badge": "📱 No Gate Tap · SBB App (Apple Pay)",
+        "note": "FlixBus N846 is prepaid. Switzerland has NO bank-card tap gates (CHF 100+ fines). Use SBB Mobile app EasyRide (Apple Pay/card; swipe ON before boarding, OFF after) or buy a Saver Day Pass in SBB app for IR 70, Zurich VBZ trams, Lucerne VBL buses, Interlaken Express & BOB. SBB lockers take contactless cards."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -2903,6 +2958,11 @@ const itineraryData = [
       "sightseeing": "Mürren & Gimmelwald: Free · Schilthorn Cableway: CHF 42.80 (with Half Fare)",
       "transit": "CHF 8.40 (Local cable car) + PostBus 141",
       "stay": "CHF 48.00 – CHF 55.00 / night (Night 2 of 4)",
+      "transitPay": {
+        "mode": "app",
+        "badge": "⚠️ EasyRide Valley Only · Buy Summit Ticket",
+        "note": "SBB EasyRide (Apple Pay) covers PostBus 141 & Grütschalp–Mürren ONLY. NOT valid on Birg/Schilthorn cableways! Buy Schilthorn tickets that morning (after webcam check) in SBB app (Apple Pay), schilthorn.ch, or station counters (Apple Pay/card)."
+      },
       "totalHighlight": "Alpine Summit Day"
     }
   },
@@ -2997,6 +3057,11 @@ const itineraryData = [
       "sightseeing": "Kleine Scheidegg & First Cliff Walk: Free with transit pass",
       "transit": "Jungfraujoch Round-Trip: CHF 95.00 – CHF 190.00 (Pass dependent)",
       "stay": "CHF 48.00 – CHF 55.00 / night (Night 3 of 4)",
+      "transitPay": {
+        "mode": "app",
+        "badge": "⚠️ No EasyRide on Summits · Buy Ticket",
+        "note": "NO bank-card tap & SBB EasyRide is NOT valid for Jungfraujoch or Grindelwald First! Check webcams first, then buy mountain tickets via SBB app / jungfrau.ch (Apple Pay) or station counters (Apple Pay/card). Grindelwald Bus 121/122 & BOB work on SBB app."
+      },
       "totalHighlight": "High Alpine Summit Day"
     }
   },
@@ -3094,6 +3159,11 @@ const itineraryData = [
       "sightseeing": "Iseltwald Pier: CHF 5.00 · Sigriswil Bridge: CHF 8.00",
       "transit": "CHF 11.80 (Local trains & PostBus)",
       "stay": "CHF 48.00 – CHF 55.00 / night (Night 4 of 4)",
+      "transitPay": {
+        "mode": "app",
+        "badge": "📱 No Gate Tap · SBB EasyRide (Apple Pay)",
+        "note": "No direct bank-card tap on Swiss trains or buses. Swipe ON/OFF with SBB Mobile EasyRide (Apple Pay/card) or buy a Saver Day Pass in SBB app for BOB/SBB trains, PostBus 103 & STI Bus 21/25. Iseltwald pier (CHF 5) & Sigriswil bridge (CHF 8) accept contactless cards/Apple Pay (carry backup CHF coins)."
+      },
       "totalHighlight": "Paid Sightseeing: ~A$23 AUD (13 CHF)"
     }
   },
@@ -3187,8 +3257,13 @@ const itineraryData = [
     "keyTip": "Early departure from Lauterbrunnen ensures arriving at Bern Temple by 08:30 AM for the confirmed 09:00 AM session. Bern station lockers take contactless cards (CHF 7–9). Ride Bernmobil Bus 10 uphill to Rosengarten and straight back to Bern Hbf before boarding TGV Lyria 9284.",
     "costs": {
       "sightseeing": "Temple, Bern Old Town, Rosengarten: Free ($0 AUD)",
-      "transit": "TGV Lyria: Booked · SBB: CHF 19.80 · Locker: CHF 8.00",
+      "transit": "TGV Lyria: Booked · SBB: CHF 19.80 · Locker: CHF 8.00 · Metro 14: €2.55",
       "stay": "€83.06 / night (€415.30 total 5N)",
+      "transitPay": {
+        "mode": "hybrid",
+        "badge": "🔀 SBB App (CH) + Apple Wallet Navigo (Paris)",
+        "note": "Bern (BOB, SBB, S-Bahn, Bus 10): use SBB EasyRide/app (Apple Pay; no gate tap). TGV Lyria 9284: prepaid. Paris Metro 14 arrival: NO raw credit card tap at Metro gates! Add free virtual Navigo in Apple Wallet & load €2.55 Metro-RER ticket with Apple Pay."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -3263,13 +3338,18 @@ const itineraryData = [
     ],
     "stayTitle": "Break & Home Paris Italie (Night 2 of 5)",
     "stayDesc": "Porte d'Italie, Paris",
-    "transitInfo": "🚆 Metro 14 + RER Line C Return + Phébus Bus 2 (€2.50 × 2 + €2.00)",
+    "transitInfo": "🚆 Metro 14 + RER Line C (€2.55 flat fare × 2) + Phébus Bus 2 (€2.05 × 2)",
     "walkInfo": "~5.2 km · Moderate (Elevated Parterre d'Eau & Latona Terrace vista saves 4 km Grand Canal hike)",
     "keyTip": "Visiting Versailles at 09:00 AM opening wave lets you walk an uncrowded Hall of Mirrors before tour buses arrive. Admiring the gardens from the upper Parterre d'Eau & Latona Terrace saves 4 km of gravel hills before your peaceful 2:30 PM temple session.",
     "costs": {
       "sightseeing": "Paris France Temple: Free ($0 AUD) · Palace of Versailles: €25.00",
-      "transit": "€8.30 (RER C Return) + €2.00 (Phébus Bus 2)",
+      "transit": "€5.10 (2 × €2.55 RER C flat fare) + €4.10 (2 × €2.05 Phébus Bus 2)",
       "stay": "€83.06 / night (Night 2 of 5)",
+      "transitPay": {
+        "mode": "wallet",
+        "badge": "📲 Apple Wallet Navigo (Not Raw Card)",
+        "note": "Raw credit cards do NOT open Metro/RER gates. Load €2.55 flat-fare Metro-Train-RER tickets (covers all the way to Versailles!) & €2.05 Bus-Tram tickets onto virtual Navigo in Apple Wallet via Apple Pay. Phébus Bus 2 also accepts direct card tap onboard (€2.55, no transfer)."
+      },
       "totalHighlight": "Paid Sightseeing: ~A$42 AUD (€25)"
     }
   },
@@ -3348,8 +3428,13 @@ const itineraryData = [
     "keyTip": "Use the 16:00–19:30 hotel rest so your feet are fresh for standing at Champs-Élysées. Arrive by 22:30; Metro Lines 1, 4, 6, 9 & 14 run all night free on NYE.",
     "costs": {
       "sightseeing": "Panthéon: €13.00 · Notre-Dame, Trocadéro, NYE Countdown: Free",
-      "transit": "Free ($0 AUD · All-Night NYE Metro)",
+      "transit": "€5.10 (2 × €2.55 daytime rides) · FREE after 17:00 NYE",
       "stay": "€83.06 / night (Night 3 of 5)",
+      "transitPay": {
+        "mode": "wallet",
+        "badge": "📲 Apple Wallet Navigo (Free After 17:00)",
+        "note": "Before 17:00 (Île de la Cité, Panthéon & return to hotel): tap virtual Navigo in Apple Wallet (€2.55/ride; no raw bank card tap). From 17:00 Dec 31 to 12:00 Jan 1: Paris Metro & RER are 100% FREE (no ticket or tap required)."
+      },
       "totalHighlight": "Paid Sightseeing: ~A$22 AUD (€13)"
     }
   },
@@ -3408,13 +3493,18 @@ const itineraryData = [
     ],
     "stayTitle": "Break & Home Paris Italie (Night 4 of 5)",
     "stayDesc": "Porte d'Italie, Paris",
-    "transitInfo": "🚇 Paris Metro Line 1 / 4 / 7 (€2.50 / ride)",
+    "transitInfo": "🚇 Paris Metro Line 1 / 4 / 7 (€2.55 / ride · Free until 12:00)",
     "walkInfo": "~4.2 km · Easy (Metro Line 1 Saint-Paul ➔ Louvre-Rivoli cuts 3.8 km cross-city walk)",
     "keyTip": "Most shops are closed on New Year's Day, but Le Marais and Saint-Germain bakeries and cafes remain open and lively. Taking Metro 1 between Saint-Paul and Louvre-Rivoli keeps New Year's Day truly restful.",
     "costs": {
       "sightseeing": "Marais, Place des Vosges, Saint-Germain: Free ($0 AUD)",
-      "transit": "€7.50 (3 × Metro rides)",
+      "transit": "€5.10 – €7.65 (2–3 × €2.55 Metro rides · Free pre-noon)",
       "stay": "€83.06 / night (Night 4 of 5)",
+      "transitPay": {
+        "mode": "wallet",
+        "badge": "📲 Apple Wallet Navigo (Free Until 12:00)",
+        "note": "Metro is free until 12:00 noon on 01 Jan. After noon, tap virtual Navigo in Apple Wallet (load €2.55 Metro-RER tickets via Apple Pay; raw bank cards do NOT open Metro gates). Non-iPhone users: buy a €2 Navigo Easy card at machines with card/Apple Pay."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -3500,13 +3590,18 @@ const itineraryData = [
     ],
     "stayTitle": "Break & Home Paris Italie (Night 5 of 5)",
     "stayDesc": "Porte d'Italie, Paris (Final night in France)",
-    "transitInfo": "🚇 Paris Metro Line 7 / Line 1 / RER A / Line 14 (€2.50 / ride)",
+    "transitInfo": "🚇 Paris Metro Line 7 / Line 1 / RER A / Line 14 (€2.55 / ride)",
     "walkInfo": "~6.5 km · Moderate (2.5h focused Louvre loop + Metro 1 uphill + RER A 1-stop; cut from ~16+ km)",
     "keyTip": "Confirmed Louvre ticket (02/01/2027 @ 09:30 AM · €32.00 non-EEA · Jean Aristide Belleza Aquino) allows entry via Carrousel, Pyramid, or Porte des Lions (until 17:15); Metro 14 Pyramides is step-free. Riding Metro 1 uphill to Étoile and 1-stop RER A to Auber slashes ~10 km off your hardest foot day while keeping every landmark intact.",
     "costs": {
       "sightseeing": "Musée du Louvre: €32.00 (Booked · 09:30 AM) · Arc de Triomphe: Exterior (Free) · Galeries Lafayette: Free",
-      "transit": "€10.00 (4 × Metro/RER rides)",
+      "transit": "€10.20 (4 × €2.55 Metro/RER rides)",
       "stay": "€83.06 / night (Night 5 of 5)",
+      "transitPay": {
+        "mode": "wallet",
+        "badge": "📲 Apple Wallet Navigo (Not Raw Card)",
+        "note": "Tap virtual Navigo in Apple Wallet with Express Mode (load 4 × €2.55 Metro-Train-RER tickets via Apple Pay; works on Metro 7, Metro 1, RER A & Metro 14). Raw credit cards do NOT open Metro/RER gates (each traveler needs their own phone/Navigo card)."
+      },
       "totalHighlight": "Paid Sightseeing: ~A$54 AUD (€32 Prepaid)"
     }
   },
@@ -3571,8 +3666,13 @@ const itineraryData = [
     "keyTip": "Arrive at Bercy terminal by 20:15 (45 min prior). Metro Line 14 is 100% elevator-equipped for suitcases; have passports ready for French exit & UK Border Force entry at Calais/Eurotunnel.",
     "costs": {
       "sightseeing": "Free ($0 AUD)",
-      "transit": "€7.50 (Metro/RER) + AUD $169.98 (FlixBus Paid)",
+      "transit": "€7.65 (3 × €2.55 Metro/RER) + AUD $169.98 (FlixBus Paid)",
       "stay": "Included on Sleeper Coach",
+      "transitPay": {
+        "mode": "wallet",
+        "badge": "📲 Apple Wallet Navigo + Prepaid Coach",
+        "note": "Tap virtual Navigo in Apple Wallet (€2.55/ride via Apple Pay; no raw card tap) for Metro, RER C & step-free Metro 14 to Bercy. FlixBus N700 to London is already prepaid (show app QR)."
+      },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
@@ -3629,6 +3729,11 @@ const itineraryData = [
       "sightseeing": "Free ($0 AUD)",
       "transit": "£2.80 (Tube) + £16.00 – £22.00 (SWR Train)",
       "stay": "Free (Family Home)",
+      "transitPay": {
+        "mode": "hybrid",
+        "badge": "✅ TfL Tap · ⚠️ Buy SWR Ticket (No Tap)",
+        "note": "London Underground (Victoria/Jubilee) & Bus 11/211: direct Apple Pay or contactless card tap (1 card/device per person). IMPORTANT: Contactless PAYG is NOT valid to Southampton! Buy Waterloo ➔ Southampton tickets via SWR app / Trainline (Apple Pay) or Waterloo machines before boarding."
+      },
       "totalHighlight": "Tour Complete!"
     }
   }
@@ -3901,11 +4006,20 @@ function renderItineraryTable(filter = 'all') {
     const tipHtml = item.keyTip ? `<div class="table-day-tip">💡 <strong>Day Tip:</strong> ${item.keyTip}</div>` : '';
 
     const costs = item.costs || { sightseeing: 'Free', transit: '-', stay: '-' };
+    const transitPayHtml = costs.transitPay ? `
+        <div class="transit-pay-box pay-mode-${costs.transitPay.mode || 'app'}">
+          <div class="transit-pay-head">
+            <span class="transit-pay-lbl">💳 How to Pay Transit</span>
+            <span class="transit-pay-badge">${costs.transitPay.badge}</span>
+          </div>
+          <div class="transit-pay-note">${costs.transitPay.note}</div>
+        </div>` : '';
     const costBoxHtml = `
       <div class="table-cost-box">
         <div class="cost-line"><span class="cost-lbl">🎟️ Sightseeing:</span> <span class="cost-val">${costs.sightseeing}</span></div>
         <div class="cost-line"><span class="cost-lbl">🚆 Transit:</span> <span class="cost-val">${costs.transit}</span></div>
         <div class="cost-line"><span class="cost-lbl">🏨 Lodging:</span> <span class="cost-val">${costs.stay}</span></div>
+        ${transitPayHtml}
         ${costs.totalHighlight ? `<div class="cost-highlight-badge">${costs.totalHighlight}</div>` : ''}
       </div>`;
 
