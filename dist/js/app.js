@@ -137,7 +137,7 @@ const destinationData = [
       {
         name: "Frankfurt Germany LDS Temple",
         type: "Sacred Temple & Spiritual Sanctuary",
-        desc: "Quiet sanctuary in the Taunus foothills in Friedrichsdorf, dedicated in 1987. Accessible via 26-min direct S-Bahn S5 from Frankfurt Hbf.",
+        desc: "Quiet sanctuary in the Taunus foothills in Friedrichsdorf, dedicated in 1987. Accessible via 29-min direct S-Bahn S5 from Frankfurt Hbf (tief).",
         image: "public/images/temples/frankfurt-temple.jpg",
         coords: [50.2589, 8.6433]
       },
@@ -498,13 +498,13 @@ const ldsTemplesData = [
     nativeName: "Frankfurt-Tempel",
     city: "Friedrichsdorf (Frankfurt am Main)",
     country: "Germany",
-    coords: [50.2589, 8.6421],
-    address: "Talstrasse 10, 61729 Friedrichsdorf, Germany",
+    coords: [50.2583, 8.6412],
+    address: "Talstraße 10, 61381 Friedrichsdorf, Germany",
     dedicated: "28 August 1987",
     image: "public/images/temples/frankfurt-temple.jpg",
     itineraryMatch: "Day 8: Confirmed Session (Tue 22 Dec 2026 @ 6:00 PM, Arrive 5:15 PM)",
-    distanceFromStop: "26 mins direct via S-Bahn S5 from Frankfurt Hbf to Friedrichsdorf",
-    transitDirections: "From Frankfurt Hbf: S-Bahn S5 direct to Friedrichsdorf (Taunus) (26 mins), then an 8-minute walk.",
+    distanceFromStop: "29 mins direct via S-Bahn S5 from Frankfurt Hbf (tief) to Friedrichsdorf (every 30 min)",
+    transitDirections: "From Frankfurt Hbf (tief, underground tracks 101–104) or Hauptwache: S-Bahn S5 signed 'Friedrichsdorf' (NOT Bad Homburg short-turns; 29 min direct, backup RB15 from surface tracks), then a 10–12 min uphill walk (~700m–1 km) or Bus 53/56 to Wachthaus. Use DB Navigator (live tracks + Apple Pay RMV ticket) and Google Maps for the final walk.",
     description: "Notable for its distinctive copper roof and standalone white spire with golden Angel Moroni, set against the wooded foothills of the Taunus mountains."
   }
 ];
@@ -2482,12 +2482,12 @@ const itineraryData = [
         ]
       },
       {
-        "name": "Frankfurt Germany Temple (Talstraße 10, Friedrichsdorf)",
+        "name": "Frankfurt Germany Temple (Talstraße 10, 61381 Friedrichsdorf)",
         "badge": "✨ Sacred LDS Temple Appointment",
         "badgeClass": "badge-temple",
         "coords": [
-          50.2185,
-          8.6418
+          50.2583,
+          8.6412
         ]
       },
       {
@@ -2501,15 +2501,15 @@ const itineraryData = [
     "activities": [
       "• <u>Museumsufer</u> flat River Main promenade & banking skyline reflections (morning pace).",
       "• <u>Zeil</u> pedestrian shopping boulevard & <u>MyZeil</u> glass wave facade, then <u>S-Bahn</u> from <u>Hauptwache</u> to <u>Frankfurt Hbf</u> (2 stops).",
-      "• <u>S-Bahn Line S5</u> from <u>Frankfurt Hbf</u> to <u>Friedrichsdorf</u> in the Taunus hills (26 min; flat 600m walk to temple).",
-      "• <u>Frankfurt Germany Temple</u> arrival by 05:15 PM; Sacred Endowment Session (06:00 PM – 08:00 PM).",
-      "• Return to <u>Premier Inn Frankfurt</u> via <u>S-Bahn S5</u>; early rest for 03:30 AM early morning departure."
+      "• Board <u>S-Bahn Line S5</u> from underground <u>Frankfurt Hbf (tief)</u> (tracks 101–104; target ~16:20–16:30 train, or board directly at <u>Hauptwache</u>): confirm headsign says <u>Friedrichsdorf</u> (29 min; every 30 min, skip trains ending at Bad Homburg; backup <u>RB15</u> from surface tracks).",
+      "• <u>Frankfurt Germany Temple</u> arrival by 05:15 PM (10–12 min uphill walk from <u>Friedrichsdorf Bahnhof</u> via Google Maps in the dark, or local <u>Bus 53/56</u> to <u>Wachthaus</u>); Sacred Endowment Session (06:00 PM – 08:00 PM).",
+      "• Check <u>DB Navigator</u> inside the temple foyer before walking out; return to <u>Premier Inn Frankfurt</u> via southbound <u>S-Bahn S5</u> for early rest before 03:30 AM departure."
     ],
     "stayTitle": "Premier Inn Frankfurt City Centre (Night 2 of 2)",
     "stayDesc": "Near Frankfurt Central Station (Night 2 of 2)",
-    "transitInfo": "🚇 Frankfurt RMV / S-Bahn S5 Day Pass to Friedrichsdorf (€12.50)",
-    "walkInfo": "~4.2 km · Easy (Flat River Main promenade + S-Bahn S5 directly to temple)",
-    "keyTip": "Pack temple attire in daypack. Frankfurt Central Station FlixBus stop (Stuttgarter Str. 26) is a 7 min walk from hotel.",
+    "transitInfo": "🚇 Frankfurt RMV / S-Bahn S5 (Hbf tief ➔ Friedrichsdorf, 29m) Day Pass (€12.50)",
+    "walkInfo": "~4.2 km · Easy (Flat River Main promenade + S-Bahn S5; 10–12 min uphill walk or Bus 53/56)",
+    "keyTip": "Avoid relying on Google Maps for Frankfurt S-Bahn timings (misses delays & underground track swaps); use DB Navigator (live tracks + Apple Pay RMV ticket) and RMVgo (Bus 53/56), plus Google Maps for the dark walk. FlixBus stop (Stuttgarter Str. 26) is a 7 min walk from hotel.",
     "costs": {
       "sightseeing": "Temple, Main River, Zeil: Free ($0 AUD)",
       "transit": "€5.80 (S-Bahn) or €12.50 (RMV Day Pass)",
@@ -2517,7 +2517,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · App / Machine",
-        "note": "No tap-in gates on S-Bahn S5. Buy an RMV ticket or Day Pass (covering Friedrichsdorf zone) BEFORE boarding via DB Navigator (Apple Pay), RMVgo app, or Frankfurt Hbf ticket machines (Apple Pay/card)."
+        "note": "No tap-in gates on S-Bahn S5. Buy an RMV ticket or Day Pass (Price Level 4 covering Friedrichsdorf) BEFORE stepping onto the underground platform via DB Navigator (Apple Pay), RMVgo app, or Frankfurt Hbf ticket machines (Apple Pay/card)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }

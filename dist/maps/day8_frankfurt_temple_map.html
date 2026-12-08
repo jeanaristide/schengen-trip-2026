@@ -217,7 +217,7 @@
       <div class="meta-pills">
         <div class="meta-pill">🏛️ <strong>Museumsufer:</strong> River Main Morning Skyline Promenade</div>
         <div class="meta-pill">🛍️ <strong>Zeil Boulevard:</strong> MyZeil Glass Wave Architecture</div>
-        <div class="meta-pill">🚆 <strong>S-Bahn S5:</strong> Frankfurt Hbf ➔ Friedrichsdorf (26 mins)</div>
+        <div class="meta-pill">🚆 <strong>S-Bahn S5:</strong> Frankfurt Hbf (tief) ➔ Friedrichsdorf (29m · every 30m)</div>
         <div class="meta-pill">✨ <strong>Frankfurt Temple:</strong> Sacred 18:00–20:00 Endowment Session</div>
       </div>
     </div>
@@ -305,7 +305,7 @@
       }
     })();
 
-    var map = L.map('map', { zoomControl: false }).setView([50.165, 8.655], 11);
+    var map = L.map('map', { zoomControl: false }).setView([50.182, 8.655], 11);
 
     // Google Maps Plain Roadmap Tiles
     L.tileLayer('https://mt{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}', {
@@ -372,22 +372,22 @@
       }).addTo(map);
     }
 
-    L.polyline([[50.1065, 8.6631], [50.12, 8.65], [50.14, 8.63], [50.17, 8.6], [50.19, 8.61], [50.222, 8.649]], { color: "#1e3a8a", weight: 8, opacity: 0.95 }).addTo(map);
-    var routeLine0 = L.polyline([[50.1065, 8.6631], [50.12, 8.65], [50.14, 8.63], [50.17, 8.6], [50.19, 8.61], [50.222, 8.649]], { color: "#f59e0b", weight: 4.5, opacity: 1.0 }).addTo(map);
+    L.polyline([[50.1065, 8.6631], [50.12, 8.65], [50.145, 8.63], [50.175, 8.605], [50.205, 8.615], [50.225, 8.625], [50.2522, 8.6444]], { color: "#1e3a8a", weight: 8, opacity: 0.95 }).addTo(map);
+    var routeLine0 = L.polyline([[50.1065, 8.6631], [50.12, 8.65], [50.145, 8.63], [50.175, 8.605], [50.205, 8.615], [50.225, 8.625], [50.2522, 8.6444]], { color: "#f59e0b", weight: 4.5, opacity: 1.0 }).addTo(map);
     addDirectionalArrows(routeLine0, "#f59e0b", 10, 30, 70, "#1e3a8a");
-    L.polyline([[50.222, 8.649], [50.22, 8.645], [50.2185, 8.6418]], { color: "#ffffff", weight: 6, opacity: 0.95 }).addTo(map);
-    var routeLine1 = L.polyline([[50.222, 8.649], [50.22, 8.645], [50.2185, 8.6418]], { color: "#d97706", weight: 4.0, opacity: 1.0, dashArray: "5, 7" }).addTo(map);
-    addDirectionalArrows(routeLine1, "#d97706", 8, 15, 40, "#ffffff");
+    L.polyline([[50.2522, 8.6444], [50.2555, 8.6428], [50.2583, 8.6412]], { color: "#ffffff", weight: 6, opacity: 0.95 }).addTo(map);
+    var routeLine1 = L.polyline([[50.2522, 8.6444], [50.2555, 8.6428], [50.2583, 8.6412]], { color: "#d97706", weight: 4.0, opacity: 1.0, dashArray: "5, 7" }).addTo(map);
+    addDirectionalArrows(routeLine1, "#d97706", 8, 12, 35, "#ffffff");
 
-    var bIcon0 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge badge-rail">🚆 S-Bahn S5 to Taunus (26 min)</div>', iconAnchor: [70, 10] });
-    L.marker([50.165, 8.625], { icon: bIcon0 }).addTo(map);
+    var bIcon0 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge badge-rail">🚆 S-Bahn S5 to Friedrichsdorf (29m)</div>', iconAnchor: [85, 10] });
+    L.marker([50.185, 8.618], { icon: bIcon0 }).addTo(map);
 
     addChronologicalPin(50.1068, 8.6653, "1", "Premier Inn City Centre", "09:30 AM Start", "pin-hostel", -146, -84);
     addChronologicalPin(50.1065, 8.678, "2", "Museumsufer River Main", "10:00 AM Skyline", "pin-museum", 16, 12);
     addChronologicalPin(50.1147, 8.6853, "3", "Zeil &amp; MyZeil Wave", "12:00 PM Shopping", "", 16, -54);
-    addChronologicalPin(50.1065, 8.6631, "4", "Frankfurt Hbf (S5)", "16:30 PM S-Bahn Dep", "pin-rail", -146, -2);
-    addChronologicalPin(50.222, 8.649, "5", "Friedrichsdorf Station", "17:00 PM Arrival", "pin-rail", -146, -46);
-    addChronologicalPin(50.2185, 8.6418, "6", "Frankfurt Germany Temple", "17:15 PM · 18:00 Session", "pin-temple", 16, -12);
+    addChronologicalPin(50.1065, 8.6631, "4", "Frankfurt Hbf (tief)", "16:20 PM S5 Dep", "pin-rail", -146, -2);
+    addChronologicalPin(50.2522, 8.6444, "5", "Friedrichsdorf Station", "16:55 PM S5 Arr", "pin-rail", -146, 6);
+    addChronologicalPin(50.2583, 8.6412, "6", "Frankfurt Germany Temple", "17:15 PM · 18:00 Session", "pin-temple", 16, -32);
     addChronologicalPin(50.104, 8.662, "7", "FlixBus Terminal Survey", "21:30 PM Stuttgarter Str.", "pin-arrival", -146, 74);
 
     // Auto-collapse open cards on mobile when map surface is tapped
