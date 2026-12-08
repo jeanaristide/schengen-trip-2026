@@ -1444,7 +1444,7 @@ function initMap() {
       });
 
       // Rich popup on click with place details & Google reviews link
-      const gmapsSightQuery = encodeURIComponent(`${loc.name}, ${dayItem.city}`);
+      const gmapsSightUrl = getLocationMapsUrl(loc, dayItem);
       const cultureBadgeHtml = loc.badge ? `<div style="margin: 4px 0;"><span class="table-pin-culture-badge ${loc.badgeClass || ''}">${loc.badge}</span></div>` : '';
       
       const sightPopupHtml = `
@@ -1455,7 +1455,7 @@ function initMap() {
           <h4 class="sight-star-title" style="margin: 4px 0 2px; font-size: 13.5px; font-weight: 800; color: #0f172a; line-height: 1.3;">${loc.name}</h4>
           ${cultureBadgeHtml}
           <div style="margin-top: 8px; border-top: 1px solid #f1f5f9; padding-top: 6px;">
-            <a href="https://www.google.com/maps/search/?api=1&query=${gmapsSightQuery}" target="_blank" rel="noopener noreferrer" class="btn-popup-gmaps" style="display: inline-block; font-size: 11.5px; font-weight: 700; color: #2563eb; text-decoration: none;">
+            <a href="${gmapsSightUrl}" target="_blank" rel="noopener noreferrer" class="btn-popup-gmaps" style="display: inline-block; font-size: 11.5px; font-weight: 700; color: #2563eb; text-decoration: none;">
               ⭐ Google Reviews &amp; Nearby ↗
             </a>
           </div>
@@ -3949,6 +3949,138 @@ const dayMapConfigs = {
   }
 };
 
+// Exact Google Maps deep-link query overrides for transit legs, hotels, temples, and multi-site pins
+const locationMapsOverrides = {
+  'London Victoria Coach Station (164 Buckingham Palace Rd)': 'London Victoria Coach Station, 164 Buckingham Palace Rd, London',
+  'FlixBus Route N824 (Eurotunnel / Dover)': 'Port of Dover, United Kingdom',
+  'Amsterdam Central Station (De Ruijterkade 153)': 'De Ruijterkade 153, Amsterdam, Netherlands',
+  'Amsterdam Hostel Leidseplein (Korte Leidsedwarsstraat 79)': 'Amsterdam Hostel Leidseplein, Korte Leidsedwarsstraat 79, Amsterdam',
+  'Amsterdam Hostel Leidseplein': 'Amsterdam Hostel Leidseplein, Korte Leidsedwarsstraat 79, Amsterdam',
+  'Dam': 'Dam Square, Amsterdam, Netherlands',
+  'Vondelpark Pavilion & Entrance': 'Vondelpark, Amsterdam, Netherlands',
+  'Zaanse Schans (Zaandam)': 'Zaanse Schans, Zaandam, Netherlands',
+  'De Gooyer Windmill & Brouwerij \'t IJ': 'De Gooyer Windmill, Amsterdam, Netherlands',
+  'Museumplein': 'Museumplein, Amsterdam, Netherlands',
+  'Rijksmuseum (Exterior Architecture & Gardens)': 'Rijksmuseum, Amsterdam, Netherlands',
+  'Van Gogh Museum (Exterior & Museumplein Grounds)': 'Van Gogh Museum, Amsterdam, Netherlands',
+  'Jordaan': 'Jordaan, Amsterdam, Netherlands',
+  'Albert Cuyp Markt (Amsterdam)': 'Albert Cuyp Markt, Amsterdam, Netherlands',
+  'Anne Frank House (Amsterdam)': 'Anne Frank House, Amsterdam, Netherlands',
+  'The Hague Netherlands Temple (Osylaan 2, Zoetermeer)': 'The Hague Netherlands Temple, Osylaan 2, 2722 CV Zoetermeer, Netherlands',
+  'DB ICE 123 Train (Amsterdam ➔ Köln Hbf)': 'Köln Hauptbahnhof, Cologne, Germany',
+  'Room in Cologne (Brucknerstraße 3, Lindenthal)': 'Brucknerstraße 3, 50931 Cologne, Germany',
+  'Old Town Cologne 1922 e.V.': 'Alter Markt, Cologne, Germany',
+  'Sunday Worship (Cologne)': 'The Church of Jesus Christ of Latter-day Saints, Cologne, Germany',
+  'Flora und Botanischer Garten Köln': 'Flora und Botanischer Garten Köln, Cologne, Germany',
+  'DB Regional Express (Köln Hbf ➔ Düsseldorf-Benrath)': 'Düsseldorf-Benrath Bahnhof, Düsseldorf, Germany',
+  'Schlosspark Benrath': 'Schlosspark Benrath, Düsseldorf, Germany',
+  'Classic Remise Düsseldorf (Optional)': 'Classic Remise Düsseldorf, Germany',
+  'Rheinuferpromenade & Altstadt Markets': 'Rheinuferpromenade, Düsseldorf, Germany',
+  'Little Tokyo Düsseldorf (Immermannstraße)': 'Immermannstraße, Düsseldorf, Germany',
+  'DB ICE Train (Köln ➔ Frankfurt Hbf)': 'Frankfurt (Main) Hauptbahnhof, Germany',
+  'Premier Inn Frankfurt City Centre': 'Premier Inn Frankfurt City Centre, Frankfurt am Main, Germany',
+  'Premier Inn Frankfurt': 'Premier Inn Frankfurt City Centre, Frankfurt am Main, Germany',
+  'New Old Town (Neue Altstadt)': 'Neue Altstadt, Frankfurt am Main, Germany',
+  'Römerberg': 'Römerberg, Frankfurt am Main, Germany',
+  'Museumsufer & Main Riverside': 'Museumsufer, Frankfurt am Main, Germany',
+  'Zeil & Frankfurt City Center': 'MyZeil, Zeil, Frankfurt am Main, Germany',
+  'S-Bahn Line S5 (Taunus hills)': 'Bahnhof Friedrichsdorf, Germany',
+  'Frankfurt Germany Temple (Talstraße 10, 61381 Friedrichsdorf)': 'Frankfurt Germany Temple, Talstraße 10, 61381 Friedrichsdorf, Germany',
+  'FlixBus Route N13 (Frankfurt ➔ Strasbourg)': 'Strasbourg Place de l\'Étoile, France',
+  'B&B Hotel Kehl (Allensteiner Str. 15, Kehl)': 'B&B HOTEL Kehl, Allensteiner Str. 15, 77694 Kehl, Germany',
+  'B&B Hotel Kehl': 'B&B HOTEL Kehl, Allensteiner Str. 15, 77694 Kehl, Germany',
+  'Palais Rohan': 'Palais Rohan, Strasbourg, France',
+  'Barrage Vauban': 'Barrage Vauban, Strasbourg, France',
+  'Christkindelsmärik (Place Broglie)': 'Place Broglie, Strasbourg, France',
+  'SNCF TER Train (Strasbourg ➔ Colmar)': 'Gare de Colmar, France',
+  'FlixBus Route N846 (Strasbourg ➔ Lucerne)': 'Luzern Landenberg, Lucerne, Switzerland',
+  'Bahnhof Luzern (SBB Luggage Lockers)': 'Bahnhof Luzern, Lucerne, Switzerland',
+  'Lake Zurich Promenade (Bürkliplatz & Bellevue)': 'Bürkliplatz, Zurich, Switzerland',
+  'Chapel Bridge (Kapellbrücke & Water Tower, Lucerne)': 'Kapellbrücke, Lucerne, Switzerland',
+  'Old Town Lucerne (Altstadt Painted Squares)': 'Altstadt, Lucerne, Switzerland',
+  'Lion Monument (Löwendenkmal, Lucerne)': 'Lion Monument, Lucerne, Switzerland',
+  'Luzern-Interlaken Express (Brünig Pass & Lake Lungern)': 'Lungerersee, Lungern, Switzerland',
+  'Valley Hostel (Fuhren 423, Lauterbrunnen)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Valley Hostel': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Valley Hostel (Lauterbrunnen)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Valley Hostel (Check-out)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Staubbach Falls': 'Staubbach Falls, Lauterbrunnen, Switzerland',
+  'Grütschalp Cable Car & Mountain Rail': 'Bergbahn Lauterbrunnen-Mürren, Lauterbrunnen, Switzerland',
+  'Mürren Car-Free Alpine Village (1,638m)': 'Mürren, Switzerland',
+  'Birg (2,677m) & Thrill Walk': 'Thrill Walk Birg, Mürren, Switzerland',
+  'Schilthorn / Piz Gloria (2,970m)': 'Schilthorn Piz Gloria, Switzerland',
+  'Gimmelwald & Stechelberg': 'Stechelberg Schilthornbahn, Switzerland',
+  'PostBus 141 (Valley Floor)': 'Lauterbrunnen Bahnhof, Switzerland',
+  'Wengen Village & Reformed Church Overlook': 'Reformierte Kirche Wengen, Switzerland',
+  'Kleine Scheidegg (2,061m)': 'Kleine Scheidegg, Switzerland',
+  'Jungfraujoch (\'Top of Europe\', 3,454m)': 'Jungfraujoch, Switzerland',
+  'Aletsch Glacier & Sphinx Observatory': 'Sphinx Observatory, Jungfraujoch, Switzerland',
+  'Ice Palace (Eispalast)': 'Ice Palace Jungfraujoch, Switzerland',
+  'Eiger Express 3S Cable Car (Eigergletscher ➔ Grindelwald Terminal)': 'Grindelwald Terminal, Switzerland',
+  'Grindelwald First (2,168m) & First Cliff Walk by Tissot': 'First Cliff Walk by Tissot, Grindelwald, Switzerland',
+  'Interlaken Ost': 'Interlaken Ost, Switzerland',
+  'PostBus 103 (Lake Brienz Shoreline)': 'Lake Brienz, Switzerland',
+  'Iseltwald Pier / Landing Stage': 'Iseltwald Landing Stage, Switzerland',
+  'Höhematte Park & Victoria-Jungfrau Grand Hotel': 'Höhematte, Interlaken, Switzerland',
+  'Panoramabrücke Sigriswil': 'Panoramabrücke Sigriswil, Switzerland',
+  'Thun Old Town, Lock Bridges & Thun Castle': 'Schloss Thun, Thun, Switzerland',
+  'Lake Thun (Thunersee)': 'Lake Thun, Switzerland',
+  'Bern Hauptbahnhof (Electronic Lockers)': 'Bern Hauptbahnhof, Switzerland',
+  'Bern Switzerland Temple (Zollikofen)': 'Bern Switzerland Temple, Tempelstrasse 2, 3052 Zollikofen, Switzerland',
+  'Zytglogge (Astronomical Clock Tower)': 'Zytglogge, Bern, Switzerland',
+  'Rosengarten (Aare River Loop Panorama)': 'Rosengarten, Bern, Switzerland',
+  'TGV Lyria 9284 (Bern Hbf ➔ Paris Gare de Lyon)': 'Paris Gare de Lyon, France',
+  'Break & Home Paris Italie': 'Break & Home Paris Italie, Porte de Choisy, Paris, France',
+  'Break & Home Paris Italie (08:00 AM Departure)': 'Break & Home Paris Italie, Porte de Choisy, Paris, France',
+  'Break & Home Paris Italie (Afternoon Rest & Prep)': 'Break & Home Paris Italie, Porte de Choisy, Paris, France',
+  'Break & Home Paris Italie (Check-out & Bag Storage)': 'Break & Home Paris Italie, Porte de Choisy, Paris, France',
+  'Palace of Versailles (Château de Versailles)': 'Palace of Versailles, Versailles, France',
+  'Hall of Mirrors (Galerie des Glaces)': 'Hall of Mirrors, Palace of Versailles, France',
+  'Gardens of Versailles & Grand Canal': 'Gardens of Versailles, France',
+  'Paris France Temple (46 Bd Saint-Antoine, Le Chesnay)': 'Paris France Temple, 46 Boulevard Saint-Antoine, 78150 Le Chesnay-Rocquencourt, France',
+  'Temple Reflection Gardens & Patron Courtyard': 'Paris France Temple, 46 Boulevard Saint-Antoine, 78150 Le Chesnay-Rocquencourt, France',
+  'Versailles Château Rive Gauche (RER C Return)': 'Gare de Versailles Château Rive Gauche, France',
+  'Île de la Cité & Square du Vert-Galant': 'Square du Vert-Galant, Paris, France',
+  'Panthéon': 'Panthéon, Paris, France',
+  'Jardin du Luxembourg & Luxembourg Palace': 'Jardin du Luxembourg, Paris, France',
+  'Espl. du Trocadéro': 'Esplanade du Trocadéro, Paris, France',
+  'Champs-Élysées NYE Countdown': 'Avenue des Champs-Élysées, Paris, France',
+  'Musée d\'Orsay / Left Bank Quays (Quai de Conti)': 'Quai de Conti, Paris, France',
+  'Saint-Germain-des-Prés (Place de Furstemberg & Café La Palette)': 'Café La Palette, 43 Rue de Seine, Paris, France',
+  'Musée du Louvre (Cour Napoléon Glass Pyramid)': 'Musée du Louvre, Paris, France',
+  'Grand Palais & Pont Alexandre III': 'Pont Alexandre III, Paris, France',
+  'Arc de Triomphe (Place Charles de Gaulle & Eternal Flame)': 'Arc de Triomphe, Paris, France',
+  'Parisian Farewell Dinner (Central Paris)': 'Latin Quarter, Paris, France',
+  'Pont Alexandre III & Invalides Esplanade': 'Pont Alexandre III, Paris, France',
+  'Latin Quarter & Boulevard Saint-Michel': 'Boulevard Saint-Michel, Paris, France',
+  'Paris Bercy Seine Coach Terminal (210 Quai de Bercy)': 'Gare Routière de Paris Bercy Seine, 210 Quai de Bercy, Paris, France',
+  'FlixBus Route N700 (Direct Sleeper via Eurotunnel)': 'Eurotunnel Calais Terminal, France',
+  'South Western Railway Train': 'Southampton Central Station, United Kingdom',
+  'Southampton Residence': 'Southampton Central Station, United Kingdom'
+};
+
+function getLocationMapsUrl(loc, item) {
+  if (!loc) return 'https://www.google.com/maps';
+  if (loc.mapsUrl) return loc.mapsUrl;
+  const rawName = (loc.name || '').trim();
+  if (locationMapsOverrides[rawName]) {
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(locationMapsOverrides[rawName]);
+  }
+  const cleanName = rawName
+    .replace(/\s*\((?:Exterior[^)]*|Optional|Check-out|Cathedral|[^)]*m)\)/gi, '')
+    .trim();
+  const cityRaw = (item && item.city ? item.city : '').split('➔').pop().replace(/\([^)]*\)/g, '').trim();
+  const countryRaw = item && item.country && item.country !== 'Transit' ? item.country : '';
+  const parts = [cleanName];
+  if (cityRaw && !cleanName.toLowerCase().includes(cityRaw.toLowerCase().split('&')[0].trim())) {
+    parts.push(cityRaw);
+  }
+  if (countryRaw && !parts.join(' ').toLowerCase().includes(countryRaw.toLowerCase())) {
+    parts.push(countryRaw);
+  }
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(parts.join(', '));
+}
+
 function getMapThumbnailHtml(day) {
   const conf = dayMapConfigs[day];
   if (!conf) return '';
@@ -3989,8 +4121,10 @@ function renderItineraryTable(filter = 'all') {
     tr.setAttribute('data-day', item.day || '');
 
     const pinsHtml = (item.locations || []).map(loc => {
+      const mapsUrl = getLocationMapsUrl(loc, item);
+      const safeTitle = (loc.name || '').replace(/"/g, '&quot;');
       const badgeHtml = loc.badge ? `<span class="table-pin-culture-badge ${loc.badgeClass || ''}">${loc.badge}</span>` : '';
-      return `<li class="table-pin-item"><span class="pin-name-text"><strong>${loc.name}</strong></span>${badgeHtml}</li>`;
+      return `<li class="table-pin-item"><span class="pin-name-text"><a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open ${safeTitle} in Google Maps"><strong>${loc.name}</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span>${badgeHtml}</li>`;
     }).join('');
 
     const activitiesHtml = Array.isArray(item.activities)

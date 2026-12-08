@@ -7281,6 +7281,36 @@ span.has-photo-preview:hover::after {
   font-size: 14px;
 }
 
+.pin-maps-link {
+  color: #0f172a;
+  text-decoration: none;
+  border-bottom: 1px dashed #93c5fd;
+  border-radius: 3px;
+  padding: 1px 2px;
+  margin: -1px -2px;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.pin-maps-link:hover,
+.pin-maps-link:focus-visible {
+  color: #1d4ed8;
+  border-bottom: 1.5px solid #2563eb;
+  background-color: #eff6ff;
+}
+
+.pin-maps-ext {
+  font-size: 10px;
+  color: #2563eb;
+  font-weight: 700;
+  margin-left: 3px;
+  opacity: 0.78;
+  white-space: nowrap;
+}
+
+.pin-maps-link:hover .pin-maps-ext {
+  opacity: 1;
+}
+
 .table-pin-culture-badge {
   display: inline-block;
   font-size: 10.5px;
