@@ -7469,6 +7469,17 @@ span.has-photo-preview:hover::after {
   line-height: 1.25;
 }
 
+.transit-pay-apps {
+  font-size: 10.6px;
+  font-weight: 700;
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 5px;
+  padding: 3px 6px;
+  line-height: 1.3;
+}
+
 .transit-pay-note {
   font-size: 10.8px;
   font-weight: 500;

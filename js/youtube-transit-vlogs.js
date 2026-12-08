@@ -216,8 +216,8 @@ window.youtubeTransitVlogs = [
   {
     "dayNum": 16,
     "location": "Le Chesnay & Versailles, France",
-    "title": "SNCF RER Line C & Phébus Bus 2: Paris France Temple & Palace of Versailles",
-    "transportMode": "🚆 SNCF RER Line C Double-Decker Train · 🚌 Phébus Bus Line 2",
+    "title": "SNCF RER Line C & Bus 6202 (former Phébus 2): Paris France Temple & Palace of Versailles",
+    "transportMode": "🚆 SNCF RER Line C Double-Decker Train · 🚌 Bus 6202 (former Phébus 2)",
     "routeDetails": "Paris Central ➔ Versailles Rive Gauche ➔ Paris France Temple (09:00 Session) ➔ Palace of Versailles (13:00)",
     "videoId": "q-73RbxeH-w",
     "videoUrl": "https://www.youtube.com/watch?v=q-73RbxeH-w",

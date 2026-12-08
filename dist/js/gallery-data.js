@@ -2838,7 +2838,7 @@ window.galleryData = [
     "badgeClass": "badge-fr",
     "title": "Paris France Temple (9:00 AM Session) & Royal Palace of Versailles",
     "stay": "Break & Home Paris Italie Porte de Choisy (Night 2 of 5 · Confirmed: 5135.300.413)",
-    "transit": "🚆 RER Line C Paris ➔ Versailles Rive Gauche (€2.50 × 2) + 🚌 Phébus Bus 2 (€2.15)",
+    "transit": "🚆 RER Line C Paris ➔ Versailles Rive Gauche (€2.55 × 2) + 🚌 Bus 6202 (€2.05)",
     "coords": [
       48.8049,
       2.1204
@@ -2853,7 +2853,7 @@ window.galleryData = [
         "admission": "Free ($0 AUD) · Confirmed Reservation (Jean Aquino)",
         "isPaid": false,
         "hours": "9:00 AM Endowment Session · Arrive by 8:30 AM",
-        "desc": "Official confirmed Proxy Endowment appointment for Jean Aristide Belleza Aquino at 46 Boulevard Saint-Antoine in Le Chesnay, just 2.2 km (8 min by Phébus Bus 2) north of the Palace of Versailles.",
+        "desc": "Official Proxy Endowment appointment for Jean Aristide Belleza Aquino at 46 Boulevard Saint-Antoine in Le Chesnay, just 2.2 km (8–10 min by Bus 6202, former Phébus Bus 2) north of the Palace of Versailles.",
         "mapsQuery": "Paris France Temple Le Chesnay",
         "coords": [
           48.8242,

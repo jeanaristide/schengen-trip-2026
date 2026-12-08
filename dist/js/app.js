@@ -457,9 +457,9 @@ const ldsTemplesData = [
     address: "46 Boulevard Saint-Antoine, 78150 Le Chesnay-Rocquencourt, France",
     dedicated: "21 May 2017",
     image: "public/images/temples/paris-temple.jpg",
-    itineraryMatch: "Day 16: Confirmed Morning Endowment Session (Wed 30 Dec 2026 @ 9:00 AM, Arrive 8:30 AM)",
-    distanceFromStop: "2.2 km (~5 min drive / 15 min bus) from Palace of Versailles",
-    transitDirections: "From Paris: RER Line C to Versailles Château Rive Gauche, or Transilien L from Saint-Lazare to Versailles Rive Droite, then Phébus Bus 2 to Saint-Antoine.",
+    itineraryMatch: "Day 16: Afternoon Endowment Session (Wed 30 Dec 2026 @ 2:30 PM, Arrive 2:00 PM)",
+    distanceFromStop: "~10 min by Bus 6202 (former Phébus Bus 2) from Palace of Versailles / Versailles Château Rive Gauche",
+    transitDirections: "From Paris: RER Line C (verify overhead board says 'Versailles Château - Rive Gauche'), then Bus 6202 (renumbered from Phébus Bus 2; dir. La Celle-Saint-Cloud) to Place de la Loi or Berthier (alt: Bus 7826). Use Citymapper + Bonjour RATP / IDFM (Apple Wallet Navigo) for live alerts & tickets.",
     description: "Located right beside the historic royal estate of Versailles. Features elegant warm limestone architecture, manicured courtyard gardens with quiet fountains, and stained glass reflecting French botanical motifs."
   },
   {
@@ -473,8 +473,8 @@ const ldsTemplesData = [
     dedicated: "11 September 1955",
     image: "public/images/temples/bern-temple.jpg",
     itineraryMatch: "Day 15: Confirmed Morning Endowment Session (Tue 29 Dec 2026 @ 9:00 AM, Arrive 8:30 AM)",
-    distanceFromStop: "7 km north of Bern Hauptbahnhof (mainline rail transfer hub between Zurich & Interlaken)",
-    transitDirections: "From Bern Hbf: S-Bahn S3 or S31 to Zollikofen (9 mins), then a peaceful 5-minute walk down Tempelstrasse.",
+    distanceFromStop: "7–8 mins direct from Bern Hbf via SBB/BLS S3, S31, S4, or S44 to Zollikofen (every 10–15 min)",
+    transitDirections: "From Bern Hbf: SBB/BLS S-Bahn S3, S31, S4, or S44 to Zollikofen (7–8 mins; closer than RBS Oberzollikofen), then a flat 4-minute (340m) walk down Tempelstrasse. Use SBB Mobile for live tracks & EasyRide (Apple Pay) and Google Maps for the 4-min walk.",
     description: "The historic first temple built in Europe (dedicated in 1955 by President David O. McKay). Framed by towering alpine pines with breathtaking vistas of the snowy Bernese Alps."
   },
   {
@@ -1933,6 +1933,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "tap",
         "badge": "✅ Prepaid Coach + TfL Direct Tap",
+        "apps": "FlixBus App + Citymapper / TfL Go",
         "note": "FlixBus N824 is prepaid (show app QR). For London Tube/Bus to Victoria, tap Apple Pay or contactless card directly at gates (1 separate card/device per person)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -2016,6 +2017,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "tap",
         "badge": "✅ Direct Tap (OVpay)",
+        "apps": "9292 + GVB App (Google Maps for walks)",
         "note": "Tap Apple Pay or contactless card IN & OUT on GVB Tram 2/12 readers. Use the exact same device/card for both taps (1 separate card/device per person; GVB auto-caps at €10.50/day)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -2100,6 +2102,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "tap",
         "badge": "✅ Direct Tap (OVpay)",
+        "apps": "9292 + NS App (live Sprinter tracks)",
         "note": "Tap Apple Pay or card IN & OUT at NS train gates (Centraal & Zaandijk) and on all GVB trams/buses. GVB auto-caps at €10.50/day (or buy a GVB 24h ticket in the GVB app with Apple Pay)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -2172,6 +2175,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "tap",
         "badge": "✅ Direct Tap Nationwide (OVpay)",
+        "apps": "9292 + NS App (Google Maps for 8m Palenstein walk)",
         "note": "Tap Apple Pay or card IN & OUT separately on each operator: GVB Tram 5 ➔ NS gates (Zuid to Laan van NOI) ➔ HTM RandstadRail 4/3 (Palenstein), HTM Bus 20/28, Metro 52 & GVB trams (1 separate card/device per person)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -2270,6 +2274,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · App / Machine",
+        "apps": "DB Navigator (ICE + KVB tickets) + KVB App",
         "note": "DB ICE 123 is prepaid. Cologne KVB trams have NO tap-in card gates (proof-of-payment): buy a KVB/VRS 24h ticket BEFORE boarding via DB Navigator or KVB app (Apple Pay) or station machines (card/Apple Pay)."
       },
       "totalHighlight": "Paid Sightseeing: ~A$29 AUD (€17 · €12 Prepaid)"
@@ -2355,6 +2360,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · App / Machine",
+        "apps": "DB Navigator (RE 1/5 + S6/U78) · Opt: eezy.nrw",
         "note": "No direct card tap on German trains/trams. Buy your VRS/VRR & RE 1/5 ticket BEFORE boarding in DB Navigator app (Apple Pay) or station machines (card/Apple Pay). Optional: eezy.nrw app check-in/out (linked credit card/PayPal)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -2446,6 +2452,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · App / Machine",
+        "apps": "DB Navigator (ICE + RMV Day Pass) + RMVgo",
         "note": "DB ICE is prepaid. Frankfurt U-Bahn & trams have NO tap gates: buy an RMV Day Ticket (Tageskarte) BEFORE boarding in DB Navigator (Apple Pay), RMVgo app, or VGF station machines (Apple Pay/card)."
       },
       "totalHighlight": "Paid Sightseeing: ~A$12 AUD (€7)"
@@ -2517,6 +2524,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · App / Machine",
+        "apps": "DB Navigator (live S5 + RMV ticket) + RMVgo",
         "note": "No tap-in gates on S-Bahn S5. Buy an RMV ticket or Day Pass (Price Level 4 covering Friedrichsdorf) BEFORE stepping onto the underground platform via DB Navigator (Apple Pay), RMVgo app, or Frankfurt Hbf ticket machines (Apple Pay/card)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -2617,6 +2625,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "tap",
         "badge": "✅ Direct Tap (CTS Open Payment)",
+        "apps": "FlixBus App + CTS Strasbourg App",
         "note": "FlixBus N13 is prepaid. On CTS Trams (incl. cross-border Line D to/from Kehl & Lines B/F), tap Apple Pay or card on purple platform validators BEFORE boarding (€2.10/ride, 1h transfers; 1 card taps up to 4 people). For 3+ rides, buy a 24h ticket at platform machines (Apple Pay)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -2747,6 +2756,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "hybrid",
         "badge": "🔀 CTS Tap + App/Machine (TER & Bus)",
+        "apps": "SNCF Connect (TER) + Trace Colmar + CTS App",
         "note": "CTS Tram D: direct Apple Pay tap on purple platform validator. SNCF TER (Strasbourg ➔ Colmar): NO gate tap; buy in SNCF Connect app (Apple Pay) or station machines. Colmar Trace Bus A/B: buy QR e-ticket in Trace Colmar app (Apple Pay/card) or pay driver cash."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -2865,6 +2875,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · SBB App (Apple Pay)",
+        "apps": "SBB Mobile (live tracks + EasyRide) + FlixBus App",
         "note": "FlixBus N846 is prepaid. Switzerland has NO bank-card tap gates (CHF 100+ fines). Use SBB Mobile app EasyRide (Apple Pay/card; swipe ON before boarding, OFF after) or buy a Saver Day Pass in SBB app for IR 70, Zurich VBZ trams, Lucerne VBL buses, Interlaken Express & BOB. SBB lockers take contactless cards."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -2961,6 +2972,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "app",
         "badge": "⚠️ EasyRide Valley Only · Buy Summit Ticket",
+        "apps": "SBB Mobile (valley + summit tickets) + schilthorn.ch",
         "note": "SBB EasyRide (Apple Pay) covers PostBus 141 & Grütschalp–Mürren ONLY. NOT valid on Birg/Schilthorn cableways! Buy Schilthorn tickets that morning (after webcam check) in SBB app (Apple Pay), schilthorn.ch, or station counters (Apple Pay/card)."
       },
       "totalHighlight": "Alpine Summit Day"
@@ -3060,6 +3072,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "app",
         "badge": "⚠️ No EasyRide on Summits · Buy Ticket",
+        "apps": "SBB Mobile + jungfrau.ch (webcams & tickets)",
         "note": "NO bank-card tap & SBB EasyRide is NOT valid for Jungfraujoch or Grindelwald First! Check webcams first, then buy mountain tickets via SBB app / jungfrau.ch (Apple Pay) or station counters (Apple Pay/card). Grindelwald Bus 121/122 & BOB work on SBB app."
       },
       "totalHighlight": "High Alpine Summit Day"
@@ -3162,6 +3175,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · SBB EasyRide (Apple Pay)",
+        "apps": "SBB Mobile (BOB, PostBus 103 & STI Bus 21/25)",
         "note": "No direct bank-card tap on Swiss trains or buses. Swipe ON/OFF with SBB Mobile EasyRide (Apple Pay/card) or buy a Saver Day Pass in SBB app for BOB/SBB trains, PostBus 103 & STI Bus 21/25. Iseltwald pier (CHF 5) & Sigriswil bridge (CHF 8) accept contactless cards/Apple Pay (carry backup CHF coins)."
       },
       "totalHighlight": "Paid Sightseeing: ~A$23 AUD (13 CHF)"
@@ -3244,7 +3258,7 @@ const itineraryData = [
     ],
     "activities": [
       "• <u>BOB Train</u> + <u>SBB Train</u> from <u>Lauterbrunnen</u> (06:33 AM) to <u>Bern Hbf</u> (07:52 AM); store bags in <u>SBB electronic lockers</u>.",
-      "• <u>Bern Switzerland Temple</u> (Zollikofen) via S-Bahn; arrival by 08:30 AM for confirmed <b>Sacred Proxy Endowment Session (09:00 AM – 11:00 AM)</b>.",
+      "• Take SBB/BLS <u>S-Bahn S3, S31, S4, or S44</u> (7–8 min, every 10–15 min) directly to <u>Zollikofen</u> station + flat 4-min walk (340m) to <u>Bern Switzerland Temple</u> (arrive 08:30 AM for confirmed <b>09:00 AM – 11:00 AM Endowment Session</b>).",
       "• Flat covered walk through <u>Altstadt Bern (UNESCO Old Town)</u> sandstone arcades (<i>Lauben</i>), <u>Zytglogge</u> clock tower & <u>Berner Münster</u> cathedral.",
       "• <u>Bear Park (Bärengraben)</u> on the Aare River, then hop on <u>Bernmobil Bus 10</u> (3 min uphill; replaces steep 12% hill climb) up to <u>Rosengarten (Rose Garden Viewpoint)</u> for Aare loop vistas.",
       "• Ride <u>Bernmobil Bus 10</u> directly back to <u>Bern Hbf</u> (10 min; saves 2.0 km return walk), retrieve bags & board <u>TGV Lyria 9284</u> (17:34) direct to <u>Paris Gare de Lyon</u> (22:08).",
@@ -3252,9 +3266,9 @@ const itineraryData = [
     ],
     "stayTitle": "Break & Home Paris Italie (Confirmed: 5135.300.413)",
     "stayDesc": "Porte d'Italie, Paris (Metro Line 14 direct from Gare de Lyon / Bercy) · Night 1 of 5",
-    "transitInfo": "🚆 SBB Rail + 🚌 Bernmobil Bus 10 + 🚄 TGV Lyria 9284 to Paris (Booked) + 🚇 Paris Metro Line 14",
-    "walkInfo": "~4.5 km · Easy-Moderate (Bernmobil Bus 10 uphill to Rosengarten & direct back to Bern Hbf)",
-    "keyTip": "Early departure from Lauterbrunnen ensures arriving at Bern Temple by 08:30 AM for the confirmed 09:00 AM session. Bern station lockers take contactless cards (CHF 7–9). Ride Bernmobil Bus 10 uphill to Rosengarten and straight back to Bern Hbf before boarding TGV Lyria 9284.",
+    "transitInfo": "🚆 SBB Rail (S3/S31/S4/S44 ➔ Zollikofen) + 🚌 Bernmobil Bus 10 + 🚄 TGV Lyria 9284 (Booked) + 🚇 Paris Metro 14",
+    "walkInfo": "~4.5 km · Easy-Moderate (4-min walk from Zollikofen + Bernmobil Bus 10 uphill to Rosengarten & back to Bern Hbf)",
+    "keyTip": "Use SBB Mobile for exact Bern Hbf platforms & EasyRide tickets (aim for SBB/BLS Zollikofen, 4-min walk, closer than RBS Oberzollikofen; use Google Maps for the 4-min walk). Bern station lockers take contactless cards (CHF 7–9). Ride Bernmobil Bus 10 uphill to Rosengarten & straight back to Bern Hbf before TGV Lyria 9284.",
     "costs": {
       "sightseeing": "Temple, Bern Old Town, Rosengarten: Free ($0 AUD)",
       "transit": "TGV Lyria: Booked · SBB: CHF 19.80 · Locker: CHF 8.00 · Metro 14: €2.55",
@@ -3262,7 +3276,8 @@ const itineraryData = [
       "transitPay": {
         "mode": "hybrid",
         "badge": "🔀 SBB App (CH) + Apple Wallet Navigo (Paris)",
-        "note": "Bern (BOB, SBB, S-Bahn, Bus 10): use SBB EasyRide/app (Apple Pay; no gate tap). TGV Lyria 9284: prepaid. Paris Metro 14 arrival: NO raw credit card tap at Metro gates! Add free virtual Navigo in Apple Wallet & load €2.55 Metro-RER ticket with Apple Pay."
+        "apps": "SBB Mobile (CH) + Citymapper / Bonjour RATP (Paris)",
+        "note": "Bern (BOB, SBB S3/S4, Bus 10): use SBB EasyRide/app (Apple Pay; no gate tap). TGV Lyria 9284: prepaid. Paris Metro 14 arrival: NO raw credit card tap at Metro gates! Add free virtual Navigo in Apple Wallet & load €2.55 Metro-RER ticket with Apple Pay."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
@@ -3329,26 +3344,27 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Paris Metro Line 14</u> + <u>RER Line C</u> to <u>Versailles Château Rive Gauche</u> (depart 08:00 AM; 600m flat approach).",
+      "• <u>Paris Metro Line 14</u> + <u>RER Line C</u> (verify overhead board says <u>Versailles Château - Rive Gauche</u>; depart 08:00 AM; 600m flat approach).",
       "• <u>Palace of Versailles (Château de Versailles)</u> 09:00 AM opening wave timed entry (near-empty <u>Hall of Mirrors</u> & King's Grand Apartments).",
       "• View the <u>Gardens of Versailles</u>, <u>Orangerie</u> & <u>Grand Canal</u> from the elevated <u>Parterre d'Eau & Latona Terrace</u> (400m behind palace; skips 4 km downhill/uphill Grand Canal basin trek, or take optional Petit Train).",
-      "• Seated lunch in historic <u>Versailles</u> town, followed by <u>Phébus Bus 2</u> to <u>Le Chesnay</u> (8 mins).",
+      "• Seated lunch in historic <u>Versailles</u> town, then board <u>Bus 6202</u> (renumbered from old Phébus Bus 2; dir. La Celle-Saint-Cloud; alt: <u>Bus 7826</u>) to <u>Place de la Loi</u> or <u>Berthier</u> (~8–10 mins).",
       "• <u>Paris France Temple</u> arrival by 14:00 PM; <b>Sacred Proxy Endowment Session (2:30 PM – 4:30 PM)</b>.",
-      "• <u>Temple Reflection Gardens</u> & courtyard stroll, then <u>Phébus Bus 2</u> + <u>RER Line C</u> back to <u>Break & Home Paris Italie</u>."
+      "• <u>Temple Reflection Gardens</u> & courtyard stroll, then <u>Bus 6202</u> + <u>RER Line C</u> back to <u>Break & Home Paris Italie</u>."
     ],
     "stayTitle": "Break & Home Paris Italie (Night 2 of 5)",
     "stayDesc": "Porte d'Italie, Paris",
-    "transitInfo": "🚆 Metro 14 + RER Line C (€2.55 flat fare × 2) + Phébus Bus 2 (€2.05 × 2)",
+    "transitInfo": "🚆 Metro 14 + RER Line C (€2.55 flat × 2) + 🚌 Bus 6202 (former Phébus Bus 2 · €2.05 × 2)",
     "walkInfo": "~5.2 km · Moderate (Elevated Parterre d'Eau & Latona Terrace vista saves 4 km Grand Canal hike)",
-    "keyTip": "Visiting Versailles at 09:00 AM opening wave lets you walk an uncrowded Hall of Mirrors before tour buses arrive. Admiring the gardens from the upper Parterre d'Eau & Latona Terrace saves 4 km of gravel hills before your peaceful 2:30 PM temple session.",
+    "keyTip": "Use Citymapper + Bonjour RATP / IDFM (not Google Maps alone) for RER C branch checks ('Versailles Château - Rive Gauche') and live Bus 6202 times (note: old Phébus Bus 2 is now numbered 6202!). Viewing the gardens from Parterre d'Eau & Latona Terrace saves 4 km before your 2:30 PM temple session.",
     "costs": {
       "sightseeing": "Paris France Temple: Free ($0 AUD) · Palace of Versailles: €25.00",
-      "transit": "€5.10 (2 × €2.55 RER C flat fare) + €4.10 (2 × €2.05 Phébus Bus 2)",
+      "transit": "€5.10 (2 × €2.55 RER C flat fare) + €4.10 (2 × €2.05 Bus 6202)",
       "stay": "€83.06 / night (Night 2 of 5)",
       "transitPay": {
         "mode": "wallet",
         "badge": "📲 Apple Wallet Navigo (Not Raw Card)",
-        "note": "Raw credit cards do NOT open Metro/RER gates. Load €2.55 flat-fare Metro-Train-RER tickets (covers all the way to Versailles!) & €2.05 Bus-Tram tickets onto virtual Navigo in Apple Wallet via Apple Pay. Phébus Bus 2 also accepts direct card tap onboard (€2.55, no transfer)."
+        "apps": "Citymapper + Bonjour RATP / IDFM (RER C + Bus 6202)",
+        "note": "Raw credit cards do NOT open Metro/RER gates. Load €2.55 flat-fare Metro-Train-RER tickets (covers all the way to Versailles!) & €2.05 Bus-Tram tickets onto virtual Navigo in Apple Wallet via Apple Pay. Bus 6202 also accepts direct card tap onboard (€2.55, no transfer)."
       },
       "totalHighlight": "Paid Sightseeing: ~A$42 AUD (€25)"
     }
@@ -3433,6 +3449,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "wallet",
         "badge": "📲 Apple Wallet Navigo (Free After 17:00)",
+        "apps": "Citymapper + Bonjour RATP / IDFM (live NYE Metro)",
         "note": "Before 17:00 (Île de la Cité, Panthéon & return to hotel): tap virtual Navigo in Apple Wallet (€2.55/ride; no raw bank card tap). From 17:00 Dec 31 to 12:00 Jan 1: Paris Metro & RER are 100% FREE (no ticket or tap required)."
       },
       "totalHighlight": "Paid Sightseeing: ~A$22 AUD (€13)"
@@ -3503,6 +3520,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "wallet",
         "badge": "📲 Apple Wallet Navigo (Free Until 12:00)",
+        "apps": "Citymapper + Bonjour RATP / IDFM",
         "note": "Metro is free until 12:00 noon on 01 Jan. After noon, tap virtual Navigo in Apple Wallet (load €2.55 Metro-RER tickets via Apple Pay; raw bank cards do NOT open Metro gates). Non-iPhone users: buy a €2 Navigo Easy card at machines with card/Apple Pay."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -3600,6 +3618,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "wallet",
         "badge": "📲 Apple Wallet Navigo (Not Raw Card)",
+        "apps": "Citymapper + Bonjour RATP / IDFM (Metro 1 & RER A)",
         "note": "Tap virtual Navigo in Apple Wallet with Express Mode (load 4 × €2.55 Metro-Train-RER tickets via Apple Pay; works on Metro 7, Metro 1, RER A & Metro 14). Raw credit cards do NOT open Metro/RER gates (each traveler needs their own phone/Navigo card)."
       },
       "totalHighlight": "Paid Sightseeing: ~A$54 AUD (€32 Prepaid)"
@@ -3671,6 +3690,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "wallet",
         "badge": "📲 Apple Wallet Navigo + Prepaid Coach",
+        "apps": "Citymapper + Bonjour RATP / IDFM + FlixBus App",
         "note": "Tap virtual Navigo in Apple Wallet (€2.55/ride via Apple Pay; no raw card tap) for Metro, RER C & step-free Metro 14 to Bercy. FlixBus N700 to London is already prepaid (show app QR)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
@@ -3732,6 +3752,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "hybrid",
         "badge": "✅ TfL Tap · ⚠️ Buy SWR Ticket (No Tap)",
+        "apps": "Citymapper / TfL Go (Tube) + SWR App / Trainline",
         "note": "London Underground (Victoria/Jubilee) & Bus 11/211: direct Apple Pay or contactless card tap (1 card/device per person). IMPORTANT: Contactless PAYG is NOT valid to Southampton! Buy Waterloo ➔ Southampton tickets via SWR app / Trainline (Apple Pay) or Waterloo machines before boarding."
       },
       "totalHighlight": "Tour Complete!"
@@ -4012,6 +4033,7 @@ function renderItineraryTable(filter = 'all') {
             <span class="transit-pay-lbl">💳 How to Pay Transit</span>
             <span class="transit-pay-badge">${costs.transitPay.badge}</span>
           </div>
+          ${costs.transitPay.apps ? `<div class="transit-pay-apps"><strong>📱 Live App:</strong> ${costs.transitPay.apps}</div>` : ''}
           <div class="transit-pay-note">${costs.transitPay.note}</div>
         </div>` : '';
     const costBoxHtml = `

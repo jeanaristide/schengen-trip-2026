@@ -251,7 +251,7 @@
 
         <div class="legend-row">
           <div class="legend-line line-gold"><span class="legend-arrow">▶</span></div>
-          <span>RER Line C &amp; Phébus Bus (Paris ➔ Le Chesnay / Versailles)</span>
+          <span>RER Line C &amp; Bus 6202 (Paris ➔ Versailles / Le Chesnay)</span>
         </div>
 
         <div class="legend-row">
@@ -360,8 +360,8 @@
     var routeLine0 = L.polyline(outboundCoords, { color: "#f59e0b", weight: 4.5, opacity: 1.0 }).addTo(map);
     addDirectionalArrows(routeLine0, "#f59e0b", 10, 30, 65, "#1e3a8a");
 
-    // 2. Temple -> Palace of Versailles (Phébus Bus 2, 8 min)
-    var busCoords = [[48.8208, 2.1331], [48.814, 2.126], [48.80486, 2.12036]];
+    // 2. Versailles -> Paris France Temple (Bus 6202, 8-10 min)
+    var busCoords = [[48.80486, 2.12036], [48.814, 2.126], [48.8208, 2.1331]];
     L.polyline(busCoords, { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
     var routeLine1 = L.polyline(busCoords, { color: "#2563eb", weight: 4.5, opacity: 1.0 }).addTo(map);
     addDirectionalArrows(routeLine1, "#2563eb", 9, 18, 40, "#ffffff");
@@ -374,7 +374,7 @@
 
     var bIcon0 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge badge-rail">🚆 RER Line C (Paris ⇄ Versailles)</div>', iconAnchor: [85, 10] });
     L.marker([48.820, 2.215], { icon: bIcon0 }).addTo(map);
-    var bIcon1 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge badge-bus">🚌 Phébus Bus 2 (8m)</div>', iconAnchor: [10, 22] });
+    var bIcon1 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge badge-bus">🚌 Bus 6202 (8–10m)</div>', iconAnchor: [10, 22] });
     L.marker([48.814, 2.164], { icon: bIcon1 }).addTo(map);
 
     addChronologicalPin(48.8207, 2.3615, "1", "Break &amp; Home Paris", "08:00 AM Morning Dep", "pin-hostel", -140, -88);
