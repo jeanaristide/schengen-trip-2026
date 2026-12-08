@@ -488,8 +488,8 @@ const ldsTemplesData = [
     dedicated: "8 September 2002",
     image: "public/images/temples/the-hague-temple.jpg",
     itineraryMatch: "Day 4: Confirmed Session (Fri 18 Dec 2026 @ 9:30 AM, Arrive 9:10 AM)",
-    distanceFromStop: "Direct 48-min train from Amsterdam base to The Hague, then 15 mins to Zoetermeer",
-    transitDirections: "Direct NS train from Amsterdam Centraal/Zuid to Gouda or Den Haag, then Sprinter to Zoetermeer Oost or RandstadRail 3, followed by a short 7-minute walk along the park canal.",
+    distanceFromStop: "~1h 15m from Hostel Leidseplein: Tram 5 to Amsterdam Zuid, 35-min NS Intercity to Den Haag Laan van NOI, 18-min RandstadRail 4 to Palenstein",
+    transitDirections: "Take GVB Tram 5 south to Amsterdam Zuid (12 min), direct NS Intercity to Den Haag Laan van NOI (35 min), then RandstadRail 4 (16–18 min) or 3 (21 min) to Zoetermeer, Palenstein (8-min / 570m flat walk to Osylaan 2). Use 9292 + NS apps for live timings and Google Maps for the final walk.",
     description: "Surrounded by tranquil Dutch canals, weeping willows, and park waters in Zoetermeer. Built with polished granite and a graceful spire topped by the Angel Moroni."
   },
   {
@@ -2153,18 +2153,18 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>NS Intercity Train</u> to <u>Den Haag Centraal</u> + <u>RandstadRail Tram 3/4</u> to <u>Zoetermeer, Dorp</u>.",
+      "• Depart <u>Amsterdam Hostel Leidseplein</u> at 07:30 AM via <u>GVB Tram 5</u> south to <u>Amsterdam Zuid</u> (12 min), direct <u>NS Intercity</u> to <u>Den Haag Laan van NOI</u> (35 min), then <u>RandstadRail 4/3</u> to <u>Zoetermeer, Palenstein</u> (18 min + 8-min flat walk).",
       "• <u>The Hague Netherlands Temple</u> arrival by 09:10 AM; Sacred Endowment Session (09:30 AM – 11:30 AM).",
-      "• <u>RandstadRail</u> + <u>HTM Tram Line 1</u> to <u>Binnenhof</u>, <u>Mauritshuis</u> & <u>Peace Palace (Vredespaleis)</u> exterior.",
+      "• <u>RandstadRail 4/3</u> + <u>HTM Tram Line 1</u> to <u>Binnenhof</u>, <u>Mauritshuis</u> & <u>Peace Palace (Vredespaleis)</u> exterior.",
       "• Hop on <u>HTM Bus 20/28</u> (10 min; replaces 3.3 km walk) to the <u>International Criminal Court (ICC)</u> judicial campus, then <u>HTM Bus 20</u> back to <u>Den Haag Centraal</u>.",
       "• <u>NS Intercity</u> to <u>Amsterdam Zuid</u> + <u>Metro Line 52</u> to <u>De Pijp</u> for <u>Albert Cuyp Markt</u>.",
       "• <u>Metro Line 52</u> (to <u>Rokin</u>) + <u>GVB Tram 13/17</u> (replaces 3.0 km cross-town walk) to <u>Anne Frank House</u> exterior along <u>Prinsengracht</u> & <u>Westerkerk</u> docks."
     ],
     "stayTitle": "Amsterdam Hostel Leidseplein (Night 3 of 3)",
     "stayDesc": "Korte Leidsedwarsstraat 79, Amsterdam (Final night in Netherlands)",
-    "transitInfo": "🚆 NS Intercity + RandstadRail + HTM Bus 20/28 + Metro 52 & GVB Tram (OVpay ~€18.50)",
+    "transitInfo": "🚊 GVB Tram 5 + 🚆 NS Intercity (Zuid ➔ Laan van NOI) + 🚋 RandstadRail 4/3 (Palenstein) + HTM Bus 20/28 & Metro 52 (OVpay ~€18.50)",
     "walkInfo": "~5.5 km · Moderate (HTM Bus 20/28 & Metro 52 + Tram 13/17 bridge two 3+ km gaps)",
-    "keyTip": "Arrive at temple entrance 20 minutes prior to session. Pack Temple recommend & white attire in daypack.",
+    "keyTip": "Use the 9292 app (full door-to-door route) + NS app (live train platforms) and Google Maps for the 8-min walk from Palenstein to Osylaan 2. Both RandstadRail 4 (faster) and 3 serve Palenstein (Line 4 skips Dorp). Arrive by 09:10 AM; pack Temple recommend & white attire in daypack.",
     "costs": {
       "sightseeing": "Temple, Peace Palace, ICC: Free ($0 AUD)",
       "transit": "€18.50 (NS + HTM Bus/Tram + Metro OVpay)",
@@ -2172,7 +2172,7 @@ const itineraryData = [
       "transitPay": {
         "mode": "tap",
         "badge": "✅ Direct Tap Nationwide (OVpay)",
-        "note": "Works seamlessly everywhere today: tap Apple Pay or card IN & OUT on NS trains, RandstadRail 3/4, HTM Tram 1, Bus 20/28, Metro 52 & GVB trams (1 card/device per person)."
+        "note": "Tap Apple Pay or card IN & OUT separately on each operator: GVB Tram 5 ➔ NS gates (Zuid to Laan van NOI) ➔ HTM RandstadRail 4/3 (Palenstein), HTM Bus 20/28, Metro 52 & GVB trams (1 separate card/device per person)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }

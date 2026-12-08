@@ -208,8 +208,8 @@
       </div>
       <div class="desc">Fri 18 Dec 2026 · Visits (1★ ➔ 8★)</div>
       <div class="meta-pills">
-        <div class="meta-pill">🚆 <strong>NS Intercity:</strong> Amsterdam ➔ Den Haag (51m)</div>
-        <div class="meta-pill">✨ <strong>The Hague Temple:</strong> 09:30 AM Session (Zoetermeer)</div>
+        <div class="meta-pill">🚆 <strong>NS Intercity:</strong> Amsterdam Zuid ➔ Laan van NOI (35m)</div>
+        <div class="meta-pill">✨ <strong>The Hague Temple:</strong> 09:30 AM (Palenstein · 8m walk)</div>
         <div class="meta-pill">⚖️ <strong>International Courts:</strong> Peace Palace &amp; ICC</div>
         <div class="meta-pill">🛍️ <strong>Albert Cuypmarkt:</strong> Amsterdam De Pijp</div>
       </div>
@@ -298,7 +298,7 @@
       }
     })();
 
-    var map = L.map('map', { zoomControl: false }).setView([52.18, 4.6], 11);
+    var map = L.map('map', { zoomControl: false }).setView([52.215, 4.60], 10);
 
     // Google Maps Plain Roadmap Tiles
     L.tileLayer('https://mt{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}', {
@@ -365,29 +365,39 @@
       }).addTo(map);
     }
 
-    L.polyline([[52.3791, 4.9003], [52.342, 4.87], [52.308, 4.762], [52.22, 4.6], [52.165, 4.49], [52.0808, 4.3242]], { color: "#1e3a8a", weight: 8, opacity: 0.95 }).addTo(map);
-    var routeLine0 = L.polyline([[52.3791, 4.9003], [52.342, 4.87], [52.308, 4.762], [52.22, 4.6], [52.165, 4.49], [52.0808, 4.3242]], { color: "#f59e0b", weight: 4.5, opacity: 1.0 }).addTo(map);
+    // GVB Tram 5 (Hostel Leidseplein -> Amsterdam Zuid)
+    L.polyline([[52.3638, 4.8833], [52.352, 4.878], [52.3389, 4.8732]], { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    var routeTram5 = L.polyline([[52.3638, 4.8833], [52.352, 4.878], [52.3389, 4.8732]], { color: "#2563eb", weight: 4.5, opacity: 1.0 }).addTo(map);
+    addDirectionalArrows(routeTram5, "#2563eb", 8, 12, 30, "#ffffff");
+
+    // Direct NS Intercity (Amsterdam Zuid -> Den Haag Laan van NOI, 35 min)
+    L.polyline([[52.3389, 4.8732], [52.308, 4.762], [52.22, 4.6], [52.165, 4.49], [52.0789, 4.3426]], { color: "#1e3a8a", weight: 8, opacity: 0.95 }).addTo(map);
+    var routeLine0 = L.polyline([[52.3389, 4.8732], [52.308, 4.762], [52.22, 4.6], [52.165, 4.49], [52.0789, 4.3426]], { color: "#f59e0b", weight: 4.5, opacity: 1.0 }).addTo(map);
     addDirectionalArrows(routeLine0, "#f59e0b", 10, 30, 70, "#1e3a8a");
-    L.polyline([[52.0808, 4.3242], [52.072, 4.38], [52.062, 4.44], [52.0543, 4.4984]], { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
-    var routeLine1 = L.polyline([[52.0808, 4.3242], [52.072, 4.38], [52.062, 4.44], [52.0543, 4.4984]], { color: "#2563eb", weight: 4.5, opacity: 1.0 }).addTo(map);
+
+    // RandstadRail 4/3 (Den Haag Laan van NOI -> Zoetermeer Palenstein -> Temple)
+    L.polyline([[52.0789, 4.3426], [52.072, 4.39], [52.062, 4.445], [52.0543, 4.4984]], { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    var routeLine1 = L.polyline([[52.0789, 4.3426], [52.072, 4.39], [52.062, 4.445], [52.0543, 4.4984]], { color: "#2563eb", weight: 4.5, opacity: 1.0 }).addTo(map);
     addDirectionalArrows(routeLine1, "#2563eb", 9, 20, 50, "#ffffff");
-    L.polyline([[52.0543, 4.4984], [52.07, 4.42], [52.0808, 4.3242], [52.08694, 4.29547], [52.1056, 4.31774]], { color: "#ffffff", weight: 6, opacity: 0.95 }).addTo(map);
-    var routeLine2 = L.polyline([[52.0543, 4.4984], [52.07, 4.42], [52.0808, 4.3242], [52.08694, 4.29547], [52.1056, 4.31774]], { color: "#8b5cf6", weight: 4.0, opacity: 0.9 }).addTo(map);
+
+    // Return via RandstadRail + HTM Tram 1 & Bus 20/28 to Peace Palace & ICC
+    L.polyline([[52.0543, 4.4984], [52.07, 4.42], [52.0789, 4.3426], [52.08694, 4.29547], [52.1056, 4.31774]], { color: "#ffffff", weight: 6, opacity: 0.95 }).addTo(map);
+    var routeLine2 = L.polyline([[52.0543, 4.4984], [52.07, 4.42], [52.0789, 4.3426], [52.08694, 4.29547], [52.1056, 4.31774]], { color: "#8b5cf6", weight: 4.0, opacity: 0.9 }).addTo(map);
     addDirectionalArrows(routeLine2, "#8b5cf6", 8, 25, 55, "#ffffff");
 
-    var bIcon0 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge badge-rail">🚆 NS Intercity (51 min)</div>', iconAnchor: [60, 10] });
-    L.marker([52.2, 4.65], { icon: bIcon0 }).addTo(map);
-    var bIcon1 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge">🚋 RandstadRail 3/4 (14m)</div>', iconAnchor: [65, 10] });
-    L.marker([52.065, 4.41], { icon: bIcon1 }).addTo(map);
+    var bIcon0 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge badge-rail">🚆 NS Intercity (35m · Zuid ➔ NOI)</div>', iconAnchor: [85, 10] });
+    L.marker([52.205, 4.63], { icon: bIcon0 }).addTo(map);
+    var bIcon1 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge">🚋 RandstadRail 4/3 (18m ➔ Palenstein)</div>', iconAnchor: [105, -14] });
+    L.marker([52.028, 4.415], { icon: bIcon1 }).addTo(map);
 
-    addChronologicalPin(52.3638, 4.8833, "1", "Hostel Leidseplein", "07:15 AM Dep", "pin-hostel", 10, -25);
-    addChronologicalPin(52.3791, 4.9003, "2", "Amsterdam Centraal", "07:45 AM NS Train", "pin-rail", -140, -15);
-    addChronologicalPin(52.0808, 4.3242, "3", "Den Haag Centraal", "08:36 AM Transfer", "pin-rail", -140, 10);
-    addChronologicalPin(52.0543, 4.4984, "4", "The Hague Temple", "09:30 AM Session", "pin-temple", 12, -26);
-    addChronologicalPin(52.08694, 4.29547, "5", "Peace Palace (Vredespaleis)", "12:30 PM", "pin-museum", -140, -20);
-    addChronologicalPin(52.1056, 4.31774, "6", "ICC International Court", "14:00 PM", "pin-museum", 12, -22);
-    addChronologicalPin(52.35531, 4.89155, "7", "Albert Cuyp Markt", "16:30 PM Stroopwafels", "", 12, 10);
-    addChronologicalPin(52.37522, 4.88398, "8", "Anne Frank House &amp; Canals", "18:30 PM", "", -140, -25);
+    addChronologicalPin(52.3638, 4.8833, "1", "Hostel Leidseplein", "07:30 AM Tram 5", "pin-hostel", 18, -54);
+    addChronologicalPin(52.3389, 4.8732, "2", "Amsterdam Zuid", "07:55 AM NS Train", "pin-rail", -148, 8);
+    addChronologicalPin(52.0789, 4.3426, "3", "Laan van NOI", "08:30 AM Line 4/3", "pin-rail", -148, 22);
+    addChronologicalPin(52.0543, 4.4984, "4", "The Hague Temple", "09:10 · Palenstein", "pin-temple", 16, -46);
+    addChronologicalPin(52.08694, 4.29547, "5", "Peace Palace (Vredespaleis)", "12:30 PM", "pin-museum", -148, -52);
+    addChronologicalPin(52.1056, 4.31774, "6", "ICC International Court", "14:00 PM Bus 20/28", "pin-museum", 16, -64);
+    addChronologicalPin(52.35531, 4.89155, "7", "Albert Cuyp Markt", "16:30 PM Stroopwafels", "", 18, 12);
+    addChronologicalPin(52.37522, 4.88398, "8", "Anne Frank House", "18:30 PM Tram 13/17", "", -148, -62);
 
     // Auto-collapse open cards on mobile when map surface is tapped
     map.on('click', function() {

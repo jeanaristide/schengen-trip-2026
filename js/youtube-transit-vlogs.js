@@ -50,7 +50,7 @@ window.youtubeTransitVlogs = [
     "location": "The Hague (Den Haag) & Amsterdam, Netherlands",
     "title": "NS Intercity Double-Decker Train to The Hague & RandstadRail Tram",
     "transportMode": "🚆 NS Intercity VIRM Train · 🚋 RandstadRail Light Rail",
-    "routeDetails": "Amsterdam Centraal ➔ Den Haag Centraal / Zoetermeer (Temple & Peace Palace)",
+    "routeDetails": "Amsterdam Zuid ➔ Den Haag Laan van NOI ➔ Zoetermeer Palenstein (Temple & Peace Palace)",
     "videoId": "Q4iPGUihYso",
     "videoUrl": "https://www.youtube.com/watch?v=Q4iPGUihYso",
     "embedUrl": "https://www.youtube.com/embed/Q4iPGUihYso",
