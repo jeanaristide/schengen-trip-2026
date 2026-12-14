@@ -5780,6 +5780,125 @@ footer {
 }
 
 /* ==========================================================================
+   Confirmed National Express UK Coach Bookings Dossier
+   ========================================================================== */
+.natx-reservations-dossier {
+  background: linear-gradient(135deg, #fff1f2 0%, #ffffff 50%, #f8fafc 100%);
+  border: 2px solid #dc2626;
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(220, 38, 38, 0.1);
+}
+
+.natx-dossier-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #fecaca;
+  padding-bottom: 14px;
+}
+
+.natx-dossier-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.natx-dossier-icon {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.natx-dossier-h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #7f1d1d;
+  letter-spacing: -0.01em;
+}
+
+.natx-dossier-subtitle {
+  margin: 3px 0 0;
+  font-size: 0.85rem;
+  color: #991b1b;
+}
+
+.natx-dossier-badge-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.natx-dossier-badge {
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  box-shadow: 0 2px 6px rgba(220, 38, 38, 0.25);
+}
+
+.natx-dossier-subbadge {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 9999px;
+}
+
+.natx-reservations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.natx-res-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  position: relative;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.natx-res-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(220, 38, 38, 0.14);
+  border-color: #dc2626;
+}
+
+.natx-route-pill {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.natx-luggage-tag {
+  font-size: 0.74rem;
+  color: #7f1d1d;
+  background: #fef2f2;
+  border: 1px dashed #fca5a5;
+  border-radius: 6px;
+  padding: 5px 8px;
+  margin-top: auto;
+}
+
+/* ==========================================================================
    Confirmed Museum & Landmark Timed Tickets Dossier
    ========================================================================== */
 .museum-reservations-dossier {
@@ -5907,6 +6026,7 @@ footer {
 #interactiveMap,
 #itinerarySection,
 #itineraryOpeningSummary,
+#nationalExpressDossier,
 #flixbusReservationsDossier,
 #trainReservationsDossier,
 #museumReservationsDossier,

@@ -425,7 +425,7 @@ const destinationData = [
     badgeClass: "badge-uk",
     category: "Journey Completion & UK Return",
     heroImage: "public/images/destinations/london-return.jpg",
-    description: "Arrival back in the UK from Paris via overnight coach / Channel crossing to London Victoria, followed by South Western Railway train home to Southampton.",
+    description: "Arrival back in the UK from Paris via overnight FlixBus N700 to London Victoria, followed by confirmed National Express Service 032 direct home to Southampton Coach Station (Harbour Parade).",
     mustVisitSites: [
       {
         name: "London Victoria Station & Westminster",
@@ -673,9 +673,9 @@ const tripCalendarData = {
     country: 'Transit',
     countryClass: 'country-transit',
     flag: '🚌',
-    city: 'London ➔ Dover',
-    title: 'Departure Across English Channel · FlixBus N824',
-    summary: 'Board FlixBus Line N824 at London Victoria Coach Station (10:00 PM / 22:00 departure), overnight Channel crossing to Amsterdam Central De Ruijterkade (arr 10:25 AM).',
+    city: 'Southampton ➔ London ➔ Amsterdam',
+    title: 'National Express 032 to London Victoria & Overnight FlixBus N824',
+    summary: 'Depart Southampton Coach Station (Harbour Parade) at 13:45 on confirmed National Express 032 (arr London Victoria 16:50, Ref QTZBK0EX), dinner near Victoria, then board FlixBus Line N824 at 22:00 (10:00 PM) overnight across the Channel to Amsterdam Central (arr 10:25 AM).',
     destIndex: 0,
     tableDayId: 'Day-1'
   },
@@ -976,8 +976,8 @@ const tripCalendarData = {
     countryClass: 'country-uk',
     flag: '🇬🇧',
     city: 'London ➔ Southampton',
-    title: 'London Victoria Arrival & Return to Southampton',
-    summary: 'Arrive London Victoria Coach Station at 05:25 AM on FlixBus N700, English breakfast & Tube to Waterloo, South Western Railway mainline train (10:00 AM) direct to Southampton Central (flights depart LGW on 08 Jan).',
+    title: 'London Victoria Arrival & National Express 032 Return to Southampton',
+    summary: 'Arrive London Victoria Coach Station at 05:25 AM on FlixBus N700, English breakfast & relaxed morning around Victoria/Westminster (Left Luggage available), then board confirmed National Express 032 at 13:00 from Victoria Coach Station Departures Hall direct to Southampton Coach Station Harbour Parade (arr 15:55; flights depart LGW on 08 Jan).',
     destIndex: 11,
     tableDayId: 'Day-21'
   }
@@ -1903,22 +1903,29 @@ const itineraryData = [
   {
     "day": "Day 1",
     "date": "15 Dec 2026 (Tue)",
-    "city": "London ➔ Amsterdam",
+    "city": "Southampton ➔ London ➔ Amsterdam",
     "country": "Transit",
     "weather": {
       "icon": "🌥️",
       "high": "8°",
       "low": "3°C",
       "cond": "Cloudy & cool evening",
-      "note": "Damp 22:00 boarding · warm coat",
+      "note": "13:45 Soton coach · damp 22:00 boarding",
       "tone": "cloud",
       "city": "London",
       "url": "https://www.accuweather.com/en/gb/london/ec4a-2/december-weather/328328"
     },
     "badgeClass": "badge-transit",
     "cardHighlight": "highlight-transit",
-    "title": "Departure Across English Channel · FlixBus Route N824 (Confirmed)",
+    "title": "National Express 032 to London Victoria & FlixBus N824 Overnight (Confirmed)",
     "locations": [
+      {
+        "name": "Southampton Coach Station (Harbour Parade, SO15 1BA)",
+        "coords": [
+          50.9060,
+          -1.4089
+        ]
+      },
       {
         "name": "London Victoria Coach Station (164 Buckingham Palace Rd)",
         "coords": [
@@ -1935,24 +1942,25 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>London Victoria Coach Station</u> by 20:30 PM (60–90 min before departure).",
-      "• <u>FlixBus Route N824</u> departing at 22:00 (10:00 PM; Seats 11C & 11D · Booking Ref: 338 890 0447).",
-      "• Overnight sleeper coach transit via <u>Dover Port</u> and <u>Eurotunnel</u> into the Netherlands."
+      "• Arrive at <u>Southampton Coach Station (Harbour Parade)</u> by 13:35 (10+ min early) for <u>National Express Service 032</u> (Trip ALHD · Ticket: QTZBK0EX · 2x Adult Standard Fare, Lead: Avery Belleza).",
+      "• Depart 13:45 ➔ Arrive <u>London Victoria Coach Station (Arrivals Hall)</u> at 16:50 (3h 05m direct; 5h 10m layover before Amsterdam sleeper).",
+      "• Optional: Drop suitcases at <u>Victoria Coach Station Left Luggage</u> (open until 22:00) for a warm dinner nearby at <u>Eccleston Yards</u> or <u>Victoria Station</u> (5–7 min flat walk), then cross to Departures Hall by 20:45–21:00.",
+      "• Board <u>FlixBus Route N824</u> departing at 22:00 (10:00 PM; Seats 11C & 11D · Booking Ref: 338 890 0447) via <u>Dover Port</u> and <u>Eurotunnel</u> overnight into the Netherlands."
     ],
     "stayTitle": "Transit: FlixBus Route N824 Sleeper (Confirmed)",
-    "stayDesc": "164 Buckingham Palace Rd, London ➔ De Ruijterkade 153, Amsterdam Centraal (Seats 11C & 11D · Ref: 338 890 0447)",
-    "transitInfo": "🚌 FlixBus N824 (22:00–10:25+1d) · AUD $135.96 Paid · Seats 11C & 11D",
-    "walkInfo": "~1.2 km · Light (Coach boarding & station transfers)",
-    "keyTip": "Arrive by 21:00 (1h before departure). Keep passports in daypack ready for French border police (PAF) entry stamps at Dover/Eurotunnel.",
+    "stayDesc": "National Express 032 (Southampton 13:45 ➔ Victoria 16:50 · Ref: QTZBK0EX) + FlixBus N824 (Victoria 22:00 ➔ Amsterdam 10:25+1d · Seats 11C & 11D · Ref: 338 890 0447)",
+    "transitInfo": "🚌 National Express 032 (13:45–16:50 · Prepaid) + 🚌 FlixBus N824 (22:00–10:25+1d · AUD $135.96 Paid)",
+    "walkInfo": "~1.2 km · Light (Same-station Arrivals-to-Departures transfer at Victoria + dinner nearby)",
+    "keyTip": "Luggage overlap rule: National Express allows 1x 20 kg suitcase (75x50x32 cm) + 1 carry-on (45x35x20 cm); FlixBus allows 20 kg (80x50x30 cm). Pack within 75x50x30 cm & 20 kg so both coaches accept it smoothly. No hot food or alcohol on National Express; track live 2 hrs prior via Coach Tracker. Keep passports ready for French border police (PAF) at Dover/Eurotunnel.",
     "costs": {
       "sightseeing": "Free ($0 AUD)",
-      "transit": "AUD $135.96 (Prepaid)",
+      "transit": "National Express 032 (Prepaid) + FlixBus N824 AUD $135.96 (Prepaid)",
       "stay": "Included on Sleeper Coach",
       "transitPay": {
         "mode": "tap",
-        "badge": "✅ Prepaid Coach + TfL Direct Tap",
-        "apps": "FlixBus App + Citymapper / TfL Go",
-        "note": "FlixBus N824 is prepaid (show app QR). For London Tube/Bus to Victoria, tap Apple Pay or contactless card directly at gates (1 separate card/device per person)."
+        "badge": "✅ Both Coaches Prepaid (Zero Extra Rail)",
+        "apps": "National Express App (Coach Tracker) + FlixBus App + TfL Go",
+        "note": "Both Southampton ➔ London (National Express 032, Ref QTZBK0EX) and London ➔ Amsterdam (FlixBus N824) are prepaid (show offline QR tickets). Zero Tube required between coaches; if you ride London TfL bus/Tube during the evening layover, tap Apple Pay or contactless card directly (1 separate card/device per person)."
       },
       "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
@@ -3914,34 +3922,34 @@ const itineraryData = [
       "high": "8°",
       "low": "2°C",
       "cond": "Cloudy & crisp winter AM",
-      "note": "Chilly 05:25 arrival · warm layers",
+      "note": "05:25 arr · 13:00 coach to Soton",
       "tone": "cloud",
       "city": "London / Soton",
       "url": "https://www.accuweather.com/en/gb/london/ec4a-2/january-weather/328328"
     },
     "badgeClass": "badge-uk",
     "cardHighlight": "highlight-uk",
-    "title": "Arrival at London Victoria & Return to Southampton Residence",
+    "title": "Arrival at London Victoria & National Express 032 Return to Southampton (Confirmed)",
     "locations": [
       {
-        "name": "London Victoria Coach Station",
+        "name": "London Victoria Coach Station (164 Buckingham Palace Rd)",
         "coords": [
           51.4925,
           -0.1481
         ]
       },
       {
-        "name": "London Waterloo Station",
+        "name": "Victoria Station & Eccleston Yards (Breakfast & Left Luggage)",
         "coords": [
-          51.5031,
-          -0.1132
+          51.4952,
+          -0.1441
         ]
       },
       {
-        "name": "South Western Railway Train",
+        "name": "Southampton Coach Station (Harbour Parade, SO15 1BA)",
         "coords": [
-          51.2,
-          -0.75
+          50.9060,
+          -1.4089
         ]
       },
       {
@@ -3953,27 +3961,27 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>FlixBus Route N700</u> arrives at <u>London Victoria Coach Station</u> at 05:25 AM (flat 400m walk or quick Bus 11/211 to <u>Victoria Station</u>).",
-      "• Seated English breakfast & coffee at <u>Victoria Station</u>; take step-free <u>Victoria Line</u> + <u>Jubilee Line</u> lifts via <u>Green Park</u> to <u>London Waterloo Station</u> (avoiding stairs with luggage).",
-      "• <u>South Western Railway</u> mainline train (10:00 AM) direct to <u>Southampton Central</u> (11:15 AM).",
-      "• Arrive safely at <u>Southampton residence</u>; tour complete!"
+      "• <u>FlixBus Route N700</u> arrives at <u>London Victoria Coach Station</u> at 05:25 AM (same terminal complex as your Southampton coach, zero Tube transfer to Waterloo needed!).",
+      "• Relaxed seated English breakfast & hot tea at <u>Victoria Station</u> (400m flat walk) or <u>Eccleston Yards</u>; optionally drop bags at <u>Victoria Rail Station Excess Baggage</u> (opens 07:00) or <u>Victoria Coach Station Left Luggage</u> (opens 08:00) for a hands-free stroll past Westminster / Buckingham Palace.",
+      "• Return to <u>London Victoria Coach Station (Departures Hall)</u> by 12:45–12:50 (10+ min early) to board confirmed <u>National Express Service 032</u> (Trip AOZQ · Ticket: QTZBK0EX · 2x Adult Standard Fare).",
+      "• Depart 13:00 ➔ Arrive <u>Southampton Coach Station (Harbour Parade)</u> at 15:55 (2h 55m direct); return safely to <u>Southampton residence</u>. Tour complete!"
     ],
     "stayTitle": "UK Family Residence",
     "stayDesc": "Southampton, United Kingdom (Home sweet home!)",
-    "transitInfo": "🚆 Step-Free London Underground (Victoria & Jubilee via Green Park) + South Western Railway",
-    "walkInfo": "~1.5 km · Light (Step-free Victoria & Jubilee Line lifts via Green Park to Waterloo)",
-    "keyTip": "Contactless payment accepted on London Underground; Green Park interchange has step-free lifts between Victoria and Jubilee lines for easy suitcase transfer.",
+    "transitInfo": "🚌 FlixBus N700 (Arr 05:25) + 🚌 National Express 032 Direct (13:00–15:55 · Prepaid · Ref: QTZBK0EX)",
+    "walkInfo": "~0.8 km · Very Light (Same-terminal transfer at Victoria Coach Station; optional morning stroll)",
+    "keyTip": "Zero Waterloo Tube transfer or SWR train ticket needed! Track National Express 032 live 2 hours prior (11:00 AM) via Coach Tracker, arrive at Departures Hall by 12:50 PM, and finish hot food/coffee before boarding (hot food & alcohol are not permitted onboard).",
     "costs": {
       "sightseeing": "Free ($0 AUD)",
-      "transit": "£2.80 (Tube) + £16.00 – £22.00 (SWR Train)",
+      "transit": "Prepaid (FlixBus N700 + National Express 032)",
       "stay": "Free (Family Home)",
       "transitPay": {
-        "mode": "hybrid",
-        "badge": "✅ TfL Tap · ⚠️ Buy SWR Ticket (No Tap)",
-        "apps": "Citymapper / TfL Go (Tube) + SWR App / Trainline",
-        "note": "London Underground (Victoria/Jubilee) & Bus 11/211: direct Apple Pay or contactless card tap (1 card/device per person). IMPORTANT: Contactless PAYG is NOT valid to Southampton! Buy Waterloo ➔ Southampton tickets via SWR app / Trainline (Apple Pay) or Waterloo machines before boarding."
+        "mode": "tap",
+        "badge": "✅ Prepaid Return Coach (Zero Extra Rail)",
+        "apps": "National Express App (Coach Tracker) + Citymapper / TfL Go",
+        "note": "National Express 032 (13:00 Victoria ➔ 15:55 Southampton, Ref QTZBK0EX) is already prepaid (show offline QR ticket), skipping the Waterloo Tube transfer and saving separate rail fares. If you use optional London Tube/Bus during the 05:25–12:50 morning wait, tap Apple Pay or contactless card directly."
       },
-      "totalHighlight": "Tour Complete!"
+      "totalHighlight": "Prepaid Return · Tour Complete!"
     }
   }
 ];
@@ -4169,7 +4177,10 @@ const dayMapConfigs = {
 
 // Exact Google Maps deep-link query overrides for transit legs, hotels, temples, and multi-site pins
 const locationMapsOverrides = {
+  'Southampton Coach Station (Harbour Parade, SO15 1BA)': 'Southampton Coach Station, Harbour Parade, Southampton SO15 1BA, United Kingdom',
   'London Victoria Coach Station (164 Buckingham Palace Rd)': 'London Victoria Coach Station, 164 Buckingham Palace Rd, London',
+  'London Victoria Coach Station': 'London Victoria Coach Station, 164 Buckingham Palace Rd, London',
+  'Victoria Station & Eccleston Yards (Breakfast & Left Luggage)': 'Eccleston Yards, London Victoria, United Kingdom',
   'FlixBus Route N824 (Eurotunnel / Dover)': 'Port of Dover, United Kingdom',
   'Amsterdam Central Station (De Ruijterkade 153)': 'De Ruijterkade 153, Amsterdam, Netherlands',
   'Amsterdam Hostel Leidseplein (Korte Leidsedwarsstraat 79)': 'Amsterdam Hostel Leidseplein, Korte Leidsedwarsstraat 79, Amsterdam',
@@ -4273,8 +4284,7 @@ const locationMapsOverrides = {
   'Latin Quarter & Boulevard Saint-Michel': 'Boulevard Saint-Michel, Paris, France',
   'Paris Bercy Seine Coach Terminal (210 Quai de Bercy)': 'Gare Routière de Paris Bercy Seine, 210 Quai de Bercy, Paris, France',
   'FlixBus Route N700 (Direct Sleeper via Eurotunnel)': 'Eurotunnel Calais Terminal, France',
-  'South Western Railway Train': 'Southampton Central Station, United Kingdom',
-  'Southampton Residence': 'Southampton Central Station, United Kingdom'
+  'Southampton Residence': 'Southampton, United Kingdom'
 };
 
 function getLocationMapsUrl(loc, item) {
@@ -5146,7 +5156,7 @@ function initPageOutline() {
   const sectionTargets = [
     { id: 'interactiveMap', name: 'Route & Map', icon: '🗺️' },
     { id: 'itinerarySection', name: '21-Day Itinerary', icon: '📅' },
-    { id: 'flixbusReservationsDossier', name: 'FlixBus Bookings', icon: '🚌' },
+    { id: 'nationalExpressDossier', name: 'Coach Bookings', icon: '🚌' },
     { id: 'ldsTemplesSection', name: 'LDS Temples', icon: '🏛️' },
     { id: 'borderComplianceSection', name: 'Border Compliance', icon: '🛂' },
     { id: 'dossierBreakdownSection', name: 'Country Breakdown', icon: '📍' },
