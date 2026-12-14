@@ -5044,6 +5044,13 @@ function initApp() {
     console.error('Error setting up filter buttons:', e);
   }
 
+  // Render Free Paris Bonus Options (28 Verified Free Spots)
+  try {
+    initParisFreeOptions();
+  } catch (e) {
+    console.error('Error initializing Free Paris Bonus Options:', e);
+  }
+
   // Page Outline Navigation (Desktop Sidebar & Mobile Bottom Sheet)
   try {
     initPageOutline();
@@ -5149,6 +5156,407 @@ function initMobileDetection() {
 }
 
 /**
+ * Free Paris Bonus Options & Walkable Add-Ons (28 Verified Free Spots)
+ * Interactive category filtering + direct Google Maps links for every spot
+ */
+const parisFreeOptionsData = [
+  // Museums, Bookshop & Churches (7)
+  {
+    name: "Musée d'Art Moderne de Paris (Permanent Collection)",
+    icon: "🏛️",
+    category: "museums-churches",
+    categoryLabel: "Museum",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 17 (near Trocadéro) or Day 19/20",
+    metro: "Metro 9 (Iéna / Alma-Marceau)",
+    note: "Permanent collection is 100% free year-round (no booking). Temporary shows are paid. Closed Mondays & Fri 01 Jan (New Year's Day), so go on 30 Dec, 31 Dec, 02 Jan, or 03 Jan.",
+    mapsQuery: "Musée d'Art Moderne de Paris, 11 Avenue du Président Wilson, 75116 Paris, France"
+  },
+  {
+    name: "Fragonard Perfume Museum (Musée du Parfum)",
+    icon: "🌿",
+    category: "museums-churches",
+    categoryLabel: "Museum",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 19 (2 min from Galeries Lafayette!)",
+    metro: "Metro 3/7/8 (Opéra) · RER A (Auber)",
+    note: "Free walk-in entry for individuals with free QR audio guide/tour (30–45 min, open daily ~09:00–17:30). Only hands-on perfume workshops cost extra (€29–€95).",
+    mapsQuery: "Musée du Parfum Fragonard, 9 Rue Scribe, 75009 Paris, France"
+  },
+  {
+    name: "Cathédrale Notre-Dame de Paris",
+    icon: "⛪",
+    category: "museums-churches",
+    categoryLabel: "Cathedral",
+    status: "in-plan",
+    statusLabel: "✅ In Day 17",
+    bestPair: "Day 17 (NYE morning)",
+    metro: "Metro 4 (Cité) · RER B/C (Saint-Michel)",
+    note: "Main cathedral interior is free via free 2-day advance time slot (book midnight 29 Dec) or free standby queue. Towers (€16) & Treasury (€12) are separate paid add-ons.",
+    mapsQuery: "Cathédrale Notre-Dame de Paris, 6 Parvis Notre-Dame, 75004 Paris, France"
+  },
+  {
+    name: "Shakespeare and Company",
+    icon: "📚",
+    category: "museums-churches",
+    categoryLabel: "Bookshop",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 17 (2 min across bridge from Notre-Dame) or Day 20",
+    metro: "Metro 4 / RER B (Saint-Michel)",
+    note: "Free to browse this legendary English bookshop on the Left Bank (short queue outside is normal; no interior photography; café next door is paid if ordering).",
+    mapsQuery: "Shakespeare and Company, 37 Rue de la Bûcherie, 75005 Paris, France"
+  },
+  {
+    name: "Église Saint-Sulpice",
+    icon: "⛪",
+    category: "museums-churches",
+    categoryLabel: "Church",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 17 (beside Luxembourg Gardens) or Day 18 (Saint-Germain)",
+    metro: "Metro 4 (Saint-Sulpice) · Metro 10 (Mabillon)",
+    note: "Free entry to one of Paris's grandest churches, featuring Eugène Delacroix frescoes, the monumental pipe organ, and the astronomical brass gnomon line.",
+    mapsQuery: "Église Saint-Sulpice, 2 Rue Palatine, 75006 Paris, France"
+  },
+  {
+    name: "Église Saint-Eustache",
+    icon: "⛪",
+    category: "museums-churches",
+    categoryLabel: "Church",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 18 or Day 19 (right beside Rue Montorgueil)",
+    metro: "Metro 4 / RER A/B (Les Halles / Châtelet)",
+    note: "Free admission to this soaring Gothic-Renaissance masterpiece at Les Halles, famous for its acoustics and massive pipe organ.",
+    mapsQuery: "Église Saint-Eustache, 2 Impasse Saint-Eustache, 75001 Paris, France"
+  },
+  {
+    name: "La Madeleine Church (Église de la Madeleine)",
+    icon: "🕯️",
+    category: "museums-churches",
+    categoryLabel: "Church",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 19 (5 min from Concorde & Metro 14 Madeleine)",
+    metro: "Metro 8/12/14 (Madeleine, direct to hotel!)",
+    note: "Free main sanctuary inside the neoclassical Greek-temple colonnade (only ticketed evening classical concerts carry a fee).",
+    mapsQuery: "Église de la Madeleine, Place de la Madeleine, 75008 Paris, France"
+  },
+
+  // Parks & Gardens (8)
+  {
+    name: "Jardin des Tuileries",
+    icon: "🌿",
+    category: "parks",
+    categoryLabel: "Park",
+    status: "in-plan",
+    statusLabel: "✅ In Day 19",
+    bestPair: "Day 19 (flat walk right after Louvre)",
+    metro: "Metro 1 (Tuileries / Concorde)",
+    note: "Free historic royal gardens linking the Louvre to Place de la Concorde; winter holiday stalls along the edge are free to stroll (food & rides paid).",
+    mapsQuery: "Jardin des Tuileries, 75001 Paris, France"
+  },
+  {
+    name: "Jardin du Luxembourg",
+    icon: "🌸",
+    category: "parks",
+    categoryLabel: "Park",
+    status: "in-plan",
+    statusLabel: "✅ In Day 17",
+    bestPair: "Day 17 (right after Panthéon)",
+    metro: "RER B (Luxembourg) · Metro 4 (Saint-Sulpice)",
+    note: "Free French Senate palace gardens featuring the Medici Fountain, tree-lined promenades, and iconic green metal chairs.",
+    mapsQuery: "Jardin du Luxembourg, 75006 Paris, France"
+  },
+  {
+    name: "Palais-Royal Gardens & Colonnes de Buren",
+    icon: "🎭",
+    category: "parks",
+    categoryLabel: "Garden & Courtyard",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 19 (2 min north of Louvre exit!)",
+    metro: "Metro 1/7 (Palais Royal - Musée du Louvre)",
+    note: "Free quiet arcaded royal garden plus Daniel Buren's famous black-and-white striped courtyard columns right across from the Louvre.",
+    mapsQuery: "Jardin du Palais-Royal, 8 Rue de Montpensier, 75001 Paris, France"
+  },
+  {
+    name: "Parc des Buttes-Chaumont",
+    icon: "🌳",
+    category: "parks",
+    categoryLabel: "Park",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 18 or Day 20 (pair with Belleville & Canal Saint-Martin)",
+    metro: "Metro 7bis (Buttes Chaumont) · Metro 5 (Laumière)",
+    note: "Free hilly 19th-century park with rocky cliffs, a suspension footbridge, waterfall grotto, and Temple de la Sibylle lookout (note: closes during high-wind alerts).",
+    mapsQuery: "Parc des Buttes-Chaumont, 1 Rue Botzaris, 75019 Paris, France"
+  },
+  {
+    name: "Parc Monceau",
+    icon: "🌺",
+    category: "parks",
+    categoryLabel: "Park",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 19 (15 min walk from Arc de Triomphe)",
+    metro: "Metro 2 (Monceau)",
+    note: "Free romantic 18th-century neighborhood park ringed by gilded wrought-iron gates, classical Corinthian columns, and a stone bridge.",
+    mapsQuery: "Parc Monceau, 35 Boulevard de Courcelles, 75008 Paris, France"
+  },
+  {
+    name: "Parc de la Villette",
+    icon: "🌼",
+    category: "parks",
+    categoryLabel: "Park",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 18 or Day 20 (direct Metro 7 from hotel!)",
+    metro: "Metro 7 (Porte de la Villette) · Metro 5 (Porte de Pantin)",
+    note: "Free expansive modern urban park, Canal de l'Ourcq walkways, and bright red architectural follies (indoor museums like Cité des Sciences & Philharmonie are paid).",
+    mapsQuery: "Parc de la Villette, 211 Avenue Jean Jaurès, 75019 Paris, France"
+  },
+  {
+    name: "Promenade Plantée (Coulée Verte René-Dumont)",
+    icon: "🌾",
+    category: "parks",
+    categoryLabel: "Elevated Walk",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 18 (near Le Marais) or Day 20 (en route to Bercy!)",
+    metro: "Metro 1/5/8 (Bastille) · Metro 8 (Ledru-Rollin)",
+    note: "Free 4.7 km elevated garden promenade built atop a 19th-century railway viaduct (Paris's original High Line) right near Rue Crémieux and Gare de Lyon.",
+    mapsQuery: "Coulée Verte René-Dumont, 1 Coulée Verte René-Dumont, 75012 Paris, France"
+  },
+  {
+    name: "Bois de Boulogne",
+    icon: "🌳",
+    category: "parks",
+    categoryLabel: "Woodland Park",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 18 or Day 20 (daytime only)",
+    metro: "Metro 1 (Les Sablons / Porte Maillot)",
+    note: "Free vast western woods, lakes, and walking trails (attractions inside like Fondation Louis Vuitton & Jardin d'Acclimatation are paid). Best visited in daylight only (sunset ~17:00).",
+    mapsQuery: "Bois de Boulogne, 75016 Paris, France"
+  },
+
+  // Streets, Bridges, Squares & Street Art (13)
+  {
+    name: "13th Arrondissement Street Art Murals",
+    icon: "🖌️",
+    category: "streets-art",
+    categoryLabel: "Street Art",
+    status: "near-hotel",
+    statusLabel: "🏨 Near Your Hotel (13th)",
+    bestPair: "Any morning/afternoon (Steps from Break & Home Paris Italie!)",
+    metro: "Metro 6 (Nationale / Place d'Italie) · Metro 7 (Porte de Choisy)",
+    note: "Free open-air 'Street Art 13' trail featuring towering international murals along Boulevard Vincent-Auriol and charming village lanes in Butte-aux-Cailles right in your hotel district.",
+    mapsQuery: "Boulevard Vincent-Auriol Street Art, 75013 Paris, France"
+  },
+  {
+    name: "Belleville Colorful Street Art (Rue Dénoyez)",
+    icon: "🎨",
+    category: "streets-art",
+    categoryLabel: "Street Art",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 18 or Day 20 (pair with Buttes-Chaumont)",
+    metro: "Metro 2/11 (Belleville)",
+    note: "Free ever-changing graffiti murals covering Rue Dénoyez, plus a free panoramic skyline view of the Eiffel Tower from nearby Parc de Belleville.",
+    mapsQuery: "Rue Dénoyez, 75020 Paris, France"
+  },
+  {
+    name: "Louvre Courtyard & Glass Pyramid (Cour Napoléon)",
+    icon: "🏛️",
+    category: "streets-art",
+    categoryLabel: "Landmark Courtyard",
+    status: "in-plan",
+    statusLabel: "✅ In Day 19",
+    bestPair: "Day 19 (booked 09:30 inside) or dusk photo walk",
+    metro: "Metro 1/7 (Palais Royal - Musée du Louvre)",
+    note: "Walking through Cour Napoléon to photograph I.M. Pei's glass pyramid is 100% free (especially striking lit up after dark; inside galleries require your Day 19 ticket).",
+    mapsQuery: "Cour Napoléon, Musée du Louvre, 75001 Paris, France"
+  },
+  {
+    name: "Seine River Banks & Quays Walk (Rives de Seine)",
+    icon: "🌊",
+    category: "streets-art",
+    categoryLabel: "Riverfront Walk",
+    status: "in-plan",
+    statusLabel: "✅ In Days 17–20",
+    bestPair: "Days 17, 18, 19 & 20 (golden hour / evening)",
+    metro: "Central Seine bridges (Pont Neuf to Pont Alexandre III)",
+    note: "Free UNESCO-listed pedestrian riverbanks, historic green bouquinistes bookstalls, and illuminated bridge vistas along both the Left and Right Banks.",
+    mapsQuery: "Parc Rives de Seine, Quai de l'Hôtel de Ville, 75004 Paris, France"
+  },
+  {
+    name: "Pont Alexandre III",
+    icon: "🚶",
+    category: "streets-art",
+    categoryLabel: "Iconic Bridge",
+    status: "in-plan",
+    statusLabel: "✅ In Days 19 & 20",
+    bestPair: "Day 19 or Day 20 (Eiffel Tower framing)",
+    metro: "Metro 8/13 / RER C (Invalides)",
+    note: "Free crossing of Paris's most ornate Beaux-Arts bridge with gilded Pegasus columns and classic Eiffel Tower photo angles.",
+    mapsQuery: "Pont Alexandre III, 75008 Paris, France"
+  },
+  {
+    name: "Pont des Arts",
+    icon: "🌉",
+    category: "streets-art",
+    categoryLabel: "Footbridge",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 18 (Saint-Germain) or Day 19 (Louvre)",
+    metro: "Metro 1 (Louvre-Rivoli) · Metro 7 (Pont Neuf)",
+    note: "Free pedestrian iron footbridge linking the Louvre directly to Institut de France and Saint-Germain-des-Prés with open views toward Île de la Cité.",
+    mapsQuery: "Pont des Arts, 75006 Paris, France"
+  },
+  {
+    name: "Rue Crémieux",
+    icon: "📸",
+    category: "streets-art",
+    categoryLabel: "Photo Street",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 15 arrival (5 min from Gare de Lyon) or Day 20 near Bercy",
+    metro: "Metro 1/14 (Gare de Lyon)",
+    note: "Free pastel-painted cobblestone lane 5 minutes from Gare de Lyon. Please note it is a quiet residential street: keep voices low and avoid blocking doors or steps.",
+    mapsQuery: "Rue Crémieux, 75012 Paris, France"
+  },
+  {
+    name: "Hôtel de Ville Exterior",
+    icon: "🏰",
+    category: "streets-art",
+    categoryLabel: "Historic Plaza",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 17 (5 min from Notre-Dame) or Day 18 (Le Marais)",
+    metro: "Metro 1/11 (Hôtel de Ville)",
+    note: "Free grand Neo-Renaissance Paris City Hall facade and spacious pedestrian plaza, decorated festively for the winter holiday season.",
+    mapsQuery: "Hôtel de Ville, Place de l'Hôtel de Ville, 75004 Paris, France"
+  },
+  {
+    name: "Place de la Concorde",
+    icon: "⛲",
+    category: "streets-art",
+    categoryLabel: "Grand Square",
+    status: "in-plan",
+    statusLabel: "✅ In Day 19",
+    bestPair: "Day 19 (between Tuileries & Champs-Élysées)",
+    metro: "Metro 1/8/12 (Concorde)",
+    note: "Free monumental square anchoring the Historic Axis with the 3,300-year-old Luxor Obelisk and grand maritime fountains.",
+    mapsQuery: "Place de la Concorde, 75008 Paris, France"
+  },
+  {
+    name: "Canal Saint-Martin",
+    icon: "🕊️",
+    category: "streets-art",
+    categoryLabel: "Waterfront",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 18 or Day 20 (pair with Belleville / Buttes-Chaumont)",
+    metro: "Metro 5 (Jacques Bonsergent) · Metro 3/5/8/9/11 (République)",
+    note: "Free tree-lined canal walkways, arching Venetian-style iron footbridges, historic water locks, and local Parisian cafés along Quai de Valmy.",
+    mapsQuery: "Canal Saint-Martin, Quai de Valmy, 75010 Paris, France"
+  },
+  {
+    name: "Latin Quarter on Foot",
+    icon: "🚴",
+    category: "streets-art",
+    categoryLabel: "Neighborhood",
+    status: "in-plan",
+    statusLabel: "✅ In Days 17 & 20",
+    bestPair: "Day 17 (Panthéon) or Day 20 farewell afternoon",
+    metro: "Metro 10 (Cluny - La Sorbonne) · RER B (Saint-Michel)",
+    note: "Free medieval lanes around the Sorbonne, Rue Mouffetard, historic bookshops, and student cafés in Paris's 5th arrondissement.",
+    mapsQuery: "Quartier Latin, Boulevard Saint-Michel, 75005 Paris, France"
+  },
+  {
+    name: "Wander Le Marais",
+    icon: "🏘️",
+    category: "streets-art",
+    categoryLabel: "Neighborhood",
+    status: "in-plan",
+    statusLabel: "✅ In Day 18",
+    bestPair: "Day 18 (New Year's Day stroll)",
+    metro: "Metro 1 (Saint-Paul) · Metro 8 (Chemin Vert)",
+    note: "Free historic district filled with Place des Vosges arcades, hidden aristocratic mansion courtyards, and lively pedestrian boutiques.",
+    mapsQuery: "Le Marais, Place des Vosges, 75004 Paris, France"
+  },
+  {
+    name: "Rue Montorgueil",
+    icon: "🥐",
+    category: "streets-art",
+    categoryLabel: "Market Street",
+    status: "bonus",
+    statusLabel: "✨ Bonus Add-On",
+    bestPair: "Day 18 or Day 19 (steps from Église Saint-Eustache)",
+    metro: "Metro 3 (Sentier) · Metro 4 (Étienne Marcel)",
+    note: "Free lively cobbled pedestrian market street lined with classic patisseries (including Stohrer, est. 1730), cheese shops, and cafés (food paid).",
+    mapsQuery: "Rue Montorgueil, 75002 Paris, France"
+  }
+];
+
+function renderParisFreeOptions(filter = 'all') {
+  const grid = document.getElementById('parisFreeOptionsGrid');
+  if (!grid) return;
+
+  const filtered = parisFreeOptionsData.filter(item => {
+    if (filter === 'all') return true;
+    if (filter === 'bonus') return item.status !== 'in-plan';
+    return item.category === filter;
+  });
+
+  grid.innerHTML = filtered.map(item => {
+    const mapsUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(item.mapsQuery);
+    const statusClass = item.status === 'near-hotel'
+      ? 'paris-opt-status-hotel'
+      : (item.status === 'in-plan' ? 'paris-opt-status-plan' : 'paris-opt-status-bonus');
+    return `
+      <article class="paris-opt-card" data-category="${item.category}" data-status="${item.status}">
+        <div class="paris-opt-card-top">
+          <span class="paris-opt-cat-pill">${item.icon} ${item.categoryLabel} · €0</span>
+          <span class="paris-opt-status-pill ${statusClass}">${item.statusLabel}</span>
+        </div>
+        <h4 class="paris-opt-title">
+          <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="paris-opt-title-link" title="Open ${item.name.replace(/"/g, '&quot;')} in Google Maps">
+            ${item.name}
+          </a>
+        </h4>
+        <p class="paris-opt-note">${item.note}</p>
+        <div class="paris-opt-meta">
+          <div><strong>📅 Best Pair:</strong> ${item.bestPair}</div>
+          <div><strong>🚇 Nearest Transit:</strong> ${item.metro}</div>
+        </div>
+        <div class="paris-opt-footer">
+          <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="paris-opt-maps-btn">
+            <span>📍 Open in Google Maps</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>`;
+  }).join('');
+}
+
+function initParisFreeOptions() {
+  renderParisFreeOptions('all');
+  const filterBtns = document.querySelectorAll('#parisFreeFilterTabs .paris-opt-filter-btn');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderParisFreeOptions(btn.getAttribute('data-paris-filter') || 'all');
+    });
+  });
+}
+
+/**
  * Page Outline Navigation Controller
  * Manages Desktop floating outline sidebar and Mobile Bottom Sheet drawer with active ScrollSpy
  */
@@ -5156,6 +5564,7 @@ function initPageOutline() {
   const sectionTargets = [
     { id: 'interactiveMap', name: 'Route & Map', icon: '🗺️' },
     { id: 'itinerarySection', name: '21-Day Itinerary', icon: '📅' },
+    { id: 'parisFreeOptionsSection', name: 'Free Paris Options', icon: '🗼' },
     { id: 'nationalExpressDossier', name: 'Coach Bookings', icon: '🚌' },
     { id: 'ldsTemplesSection', name: 'LDS Temples', icon: '🏛️' },
     { id: 'borderComplianceSection', name: 'Border Compliance', icon: '🛂' },
