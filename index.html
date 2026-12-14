@@ -196,6 +196,12 @@
         <span class="stat-chip" style="background: #f5f3ff; color: #6d28d9; border-color: #ddd6fe;">🇫🇷 Paris: Citymapper + Bonjour RATP / IDFM</span>
         <span class="stat-chip" style="background: #f8fafc; color: #334155; border-color: #cbd5e1;">🇬🇧 UK: Citymapper + TfL Go + SWR App</span>
       </div>
+      <div class="summary-pay-strip">
+        <span class="summary-pay-strip-title">🌤️ AccuWeather Expected Outlook (Tap Any Day Card for Live Hourly/RealFeel):</span>
+        <span class="stat-chip" style="background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe;">🌧️ Cities (NL/DE/FR/UK): 2°–12°C · Cloudy &amp; Rain Shells</span>
+        <span class="stat-chip" style="background: #ecfeff; color: #0e7490; border-color: #67e8f9;">❄️ Swiss Valleys (25–28 Dec): -6° to 2°C · Snow &amp; Frost</span>
+        <span class="stat-chip" style="background: #eef2ff; color: #3730a3; border-color: #a5b4fc;">🏔️ Alpine Summits (Schilthorn/Jungfraujoch): -16° to -5°C · Thermals, Gloves &amp; UV Sunglasses</span>
+      </div>
     </div>
 
         
@@ -234,18 +240,29 @@
                 <table class="master-itinerary-table" id="masterItineraryTable">
           <thead>
             <tr>
-              <th style="width: 105px;">Day</th>
-              <th style="width: 290px;">Location (Exact Place · Tap for Google Maps)</th>
-              <th style="min-width: 420px;">Action / Activity</th>
-              <th style="width: 255px;">Cost &amp; Transit Pay</th>
+              <th style="width: 152px;">Day &amp; Weather</th>
+              <th style="width: 270px;">Location (Exact Place · Tap for Google Maps)</th>
+              <th style="min-width: 390px;">Action / Activity</th>
+              <th style="width: 250px;">Cost &amp; Transit Pay</th>
             </tr>
           </thead>
           <tbody id="itineraryTableBody">
             <tr class="itinerary-table-row row-badge-transit" data-country="Transit" id="tableRow-Day-1" data-day="Day 1">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 1</div>
-                <div class="table-date-str">15 Dec 2026 (Tue)</div>
-                <span class="badge-country badge-transit">Transit</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 1</div>
+                  <div class="table-date-str">15 Dec 2026 (Tue)</div>
+                  <span class="badge-country badge-transit">Transit</span>
+                </div>
+                <a href="https://www.accuweather.com/en/gb/london/ec4a-2/december-weather/328328" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-cloud" title="Open live AccuWeather forecast for London">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌥️</span>
+                    <span class="weather-temp">8° / 3°C</span>
+                  </div>
+                  <div class="weather-cond">Cloudy & cool evening</div>
+                  <div class="weather-note">Damp 22:00 boarding · warm coat</div>
+                  <div class="weather-source">AccuWeather · London ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 London ➔ Amsterdam</div>
@@ -303,9 +320,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-nl" data-country="Netherlands" id="tableRow-Day-2" data-day="Day 2">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 2</div>
-                <div class="table-date-str">16 Dec 2026 (Wed)</div>
-                <span class="badge-country badge-nl">Netherlands</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 2</div>
+                  <div class="table-date-str">16 Dec 2026 (Wed)</div>
+                  <span class="badge-country badge-nl">Netherlands</span>
+                </div>
+                <a href="https://www.accuweather.com/en/nl/amsterdam/249758/december-weather/249758" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for Amsterdam">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌧️</span>
+                    <span class="weather-temp">12° / 8°C</span>
+                  </div>
+                  <div class="weather-cond">Occasional showers / rain</div>
+                  <div class="weather-note">Waterproof jacket & umbrella</div>
+                  <div class="weather-source">AccuWeather · Amsterdam ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Amsterdam</div>
@@ -382,9 +410,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-nl" data-country="Netherlands" id="tableRow-Day-3" data-day="Day 3">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 3</div>
-                <div class="table-date-str">17 Dec 2026 (Thu)</div>
-                <span class="badge-country badge-nl">Netherlands</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 3</div>
+                  <div class="table-date-str">17 Dec 2026 (Thu)</div>
+                  <span class="badge-country badge-nl">Netherlands</span>
+                </div>
+                <a href="https://www.accuweather.com/en/nl/amsterdam/249758/december-weather/249758" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-cloud" title="Open live AccuWeather forecast for Amsterdam">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">☁️</span>
+                    <span class="weather-temp">10° / 6°C</span>
+                  </div>
+                  <div class="weather-cond">Mostly cloudy, breezy</div>
+                  <div class="weather-note">Windy by Zaanse Schans windmills</div>
+                  <div class="weather-source">AccuWeather · Amsterdam ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Amsterdam & Zaandam</div>
@@ -462,9 +501,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-nl" data-country="Netherlands" id="tableRow-Day-4" data-day="Day 4">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 4</div>
-                <div class="table-date-str">18 Dec 2026 (Fri)</div>
-                <span class="badge-country badge-nl">Netherlands</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 4</div>
+                  <div class="table-date-str">18 Dec 2026 (Fri)</div>
+                  <span class="badge-country badge-nl">Netherlands</span>
+                </div>
+                <a href="https://www.accuweather.com/en/nl/amsterdam/249758/december-weather/249758" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for The Hague / AMS">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌦️</span>
+                    <span class="weather-temp">9° / 5°C</span>
+                  </div>
+                  <div class="weather-cond">Overcast, light PM rain</div>
+                  <div class="weather-note">North Sea breeze · pack rain shell</div>
+                  <div class="weather-source">AccuWeather · The Hague / AMS ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 The Hague & Amsterdam</div>
@@ -540,9 +590,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-de" data-country="Germany" id="tableRow-Day-5" data-day="Day 5">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 5</div>
-                <div class="table-date-str">19 Dec 2026 (Sat)</div>
-                <span class="badge-country badge-de">Germany</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 5</div>
+                  <div class="table-date-str">19 Dec 2026 (Sat)</div>
+                  <span class="badge-country badge-de">Germany</span>
+                </div>
+                <a href="https://www.accuweather.com/en/de/cologne/168538/december-weather/168538" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for Cologne">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌧️</span>
+                    <span class="weather-temp">10° / 4°C</span>
+                  </div>
+                  <div class="weather-cond">Cloudy with light rain</div>
+                  <div class="weather-note">Rain shell for evening market</div>
+                  <div class="weather-source">AccuWeather · Cologne ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Amsterdam ➔ Cologne</div>
@@ -622,9 +683,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-de" data-country="Germany" id="tableRow-Day-6" data-day="Day 6">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 6</div>
-                <div class="table-date-str">20 Dec 2026 (Sun)</div>
-                <span class="badge-country badge-de">Germany</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 6</div>
+                  <div class="table-date-str">20 Dec 2026 (Sun)</div>
+                  <span class="badge-country badge-de">Germany</span>
+                </div>
+                <a href="https://www.accuweather.com/en/de/dusseldorf/162483/december-weather/162483" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-cloud" title="Open live AccuWeather forecast for Düsseldorf / CGN">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌥️</span>
+                    <span class="weather-temp">8° / 4°C</span>
+                  </div>
+                  <div class="weather-cond">Mostly cloudy, stray shower</div>
+                  <div class="weather-note">Warm inside Flora glasshouses</div>
+                  <div class="weather-source">AccuWeather · Düsseldorf / CGN ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Cologne & Düsseldorf</div>
@@ -703,9 +775,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-de" data-country="Germany" id="tableRow-Day-7" data-day="Day 7">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 7</div>
-                <div class="table-date-str">21 Dec 2026 (Mon)</div>
-                <span class="badge-country badge-de">Germany</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 7</div>
+                  <div class="table-date-str">21 Dec 2026 (Mon)</div>
+                  <span class="badge-country badge-de">Germany</span>
+                </div>
+                <a href="https://www.accuweather.com/en/de/frankfurt-am-main/184852/december-weather/184852" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for Frankfurt">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌧️</span>
+                    <span class="weather-temp">7° / 3°C</span>
+                  </div>
+                  <div class="weather-cond">Periods of rain, overcast</div>
+                  <div class="weather-note">Umbrella for Römerberg market</div>
+                  <div class="weather-source">AccuWeather · Frankfurt ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Cologne ➔ Frankfurt</div>
@@ -784,9 +867,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-de" data-country="Germany" id="tableRow-Day-8" data-day="Day 8">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 8</div>
-                <div class="table-date-str">22 Dec 2026 (Tue)</div>
-                <span class="badge-country badge-de">Germany</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 8</div>
+                  <div class="table-date-str">22 Dec 2026 (Tue)</div>
+                  <span class="badge-country badge-de">Germany</span>
+                </div>
+                <a href="https://www.accuweather.com/en/de/frankfurt-am-main/184852/december-weather/184852" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-cloud" title="Open live AccuWeather forecast for Frankfurt">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">☁️</span>
+                    <span class="weather-temp">7° / 3°C</span>
+                  </div>
+                  <div class="weather-cond">Remaining cloudy & chilly</div>
+                  <div class="weather-note">Crisp & dark after 16:25 sunset</div>
+                  <div class="weather-source">AccuWeather · Frankfurt ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Frankfurt & Friedrichsdorf</div>
@@ -861,9 +955,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-fr" data-country="France" id="tableRow-Day-9" data-day="Day 9">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 9</div>
-                <div class="table-date-str">23 Dec 2026 (Wed)</div>
-                <span class="badge-country badge-fr">France</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 9</div>
+                  <div class="table-date-str">23 Dec 2026 (Wed)</div>
+                  <span class="badge-country badge-fr">France</span>
+                </div>
+                <a href="https://www.accuweather.com/en/fr/strasbourg/137542/december-weather/137542" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for Strasbourg">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌧️</span>
+                    <span class="weather-temp">7° / 3°C</span>
+                  </div>
+                  <div class="weather-cond">Breezy with spells of rain</div>
+                  <div class="weather-note">Waterproof layer for Petite-France</div>
+                  <div class="weather-source">AccuWeather · Strasbourg ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Frankfurt ➔ Strasbourg & Kehl</div>
@@ -943,9 +1048,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-fr" data-country="France" id="tableRow-Day-10" data-day="Day 10">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 10</div>
-                <div class="table-date-str">24 Dec 2026 (Thu)</div>
-                <span class="badge-country badge-fr">France</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 10</div>
+                  <div class="table-date-str">24 Dec 2026 (Thu)</div>
+                  <span class="badge-country badge-fr">France</span>
+                </div>
+                <a href="https://www.accuweather.com/en/fr/colmar/138215/december-weather/138215" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-cloud" title="Open live AccuWeather forecast for Colmar">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">☁️</span>
+                    <span class="weather-temp">6° / 2°C</span>
+                  </div>
+                  <div class="weather-cond">Cloudy & cold (slight mix)</div>
+                  <div class="weather-note">Warm scarf & gloves for canals</div>
+                  <div class="weather-source">AccuWeather · Colmar ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Colmar (Alsace)</div>
@@ -1027,9 +1143,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-ch" data-country="Switzerland" id="tableRow-Day-11" data-day="Day 11">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 11</div>
-                <div class="table-date-str">25 Dec 2026 (Fri)</div>
-                <span class="badge-country badge-ch">Switzerland</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 11</div>
+                  <div class="table-date-str">25 Dec 2026 (Fri)</div>
+                  <span class="badge-country badge-ch">Switzerland</span>
+                </div>
+                <a href="https://www.accuweather.com/en/ch/lucerne/313524/december-weather/313524" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-snow" title="Open live AccuWeather forecast for Lucerne / Zurich">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">⛅</span>
+                    <span class="weather-temp">2° / -3°C</span>
+                  </div>
+                  <div class="weather-cond">Partly sunny, freezing night</div>
+                  <div class="weather-note">Sub-zero Alps arrival · thermals</div>
+                  <div class="weather-source">AccuWeather · Lucerne / Zurich ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Zurich & Lucerne ➔ Lauterbrunnen</div>
@@ -1111,9 +1238,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-ch" data-country="Switzerland" id="tableRow-Day-12" data-day="Day 12">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 12</div>
-                <div class="table-date-str">26 Dec 2026 (Sat)</div>
-                <span class="badge-country badge-ch">Switzerland</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 12</div>
+                  <div class="table-date-str">26 Dec 2026 (Sat)</div>
+                  <span class="badge-country badge-ch">Switzerland</span>
+                </div>
+                <a href="https://www.accuweather.com/en/ch/lauterbrunnen/313468/december-weather/313468" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-alpine" title="Open live AccuWeather forecast for Lauterbrunnen">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">❄️</span>
+                    <span class="weather-temp">1° / -6°C</span>
+                  </div>
+                  <div class="weather-cond">Cloudy · Mürren -1 to -7°C</div>
+                  <div class="weather-note">Schilthorn 2,970m: -5 to -12°C</div>
+                  <div class="weather-source">AccuWeather · Lauterbrunnen ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Lauterbrunnen, Mürren & Schilthorn</div>
@@ -1191,9 +1329,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-ch" data-country="Switzerland" id="tableRow-Day-13" data-day="Day 13">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 13</div>
-                <div class="table-date-str">27 Dec 2026 (Sun)</div>
-                <span class="badge-country badge-ch">Switzerland</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 13</div>
+                  <div class="table-date-str">27 Dec 2026 (Sun)</div>
+                  <span class="badge-country badge-ch">Switzerland</span>
+                </div>
+                <a href="https://www.accuweather.com/en/ch/lauterbrunnen/313468/december-weather/313468" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-alpine" title="Open live AccuWeather forecast for Lauterbrunnen">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌨️</span>
+                    <span class="weather-temp">1° / -6°C</span>
+                  </div>
+                  <div class="weather-cond">Clouds & AM snow flurries</div>
+                  <div class="weather-note">Jungfraujoch 3,454m: -9 to -16°C</div>
+                  <div class="weather-source">AccuWeather · Lauterbrunnen ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Wengen, Jungfraujoch & Grindelwald</div>
@@ -1272,9 +1421,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-ch" data-country="Switzerland" id="tableRow-Day-14" data-day="Day 14">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 14</div>
-                <div class="table-date-str">28 Dec 2026 (Mon)</div>
-                <span class="badge-country badge-ch">Switzerland</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 14</div>
+                  <div class="table-date-str">28 Dec 2026 (Mon)</div>
+                  <span class="badge-country badge-ch">Switzerland</span>
+                </div>
+                <a href="https://www.accuweather.com/en/ch/interlaken/313271/december-weather/313271" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-snow" title="Open live AccuWeather forecast for Interlaken / Valley">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌨️</span>
+                    <span class="weather-temp">0° / -5°C</span>
+                  </div>
+                  <div class="weather-cond">Sun/clouds, slight AM snow</div>
+                  <div class="weather-note">Interlaken lakes milder (5–7°C)</div>
+                  <div class="weather-source">AccuWeather · Interlaken / Valley ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Lake Brienz, Iseltwald, Sigriswil & Thun</div>
@@ -1352,9 +1512,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-fr" data-country="France" id="tableRow-Day-15" data-day="Day 15">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 15</div>
-                <div class="table-date-str">29 Dec 2026 (Tue)</div>
-                <span class="badge-country badge-fr">France</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 15</div>
+                  <div class="table-date-str">29 Dec 2026 (Tue)</div>
+                  <span class="badge-country badge-fr">France</span>
+                </div>
+                <a href="https://www.accuweather.com/en/ch/bern/314336/december-weather/314336" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for Bern">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌦️</span>
+                    <span class="weather-temp">8° / 3°C</span>
+                  </div>
+                  <div class="weather-cond">Cloudy, stray rain/snow mix</div>
+                  <div class="weather-note">Covered Bern arcades keep you dry</div>
+                  <div class="weather-source">AccuWeather · Bern ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Lauterbrunnen ➔ Bern ➔ Paris</div>
@@ -1434,9 +1605,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-fr" data-country="France" id="tableRow-Day-16" data-day="Day 16">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 16</div>
-                <div class="table-date-str">30 Dec 2026 (Wed)</div>
-                <span class="badge-country badge-fr">France</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 16</div>
+                  <div class="table-date-str">30 Dec 2026 (Wed)</div>
+                  <span class="badge-country badge-fr">France</span>
+                </div>
+                <a href="https://www.accuweather.com/en/fr/paris/623/december-weather/623" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for Paris / Versailles">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌧️</span>
+                    <span class="weather-temp">10° / 4°C</span>
+                  </div>
+                  <div class="weather-cond">Morning showers / rain</div>
+                  <div class="weather-note">Compact umbrella for palace terrace</div>
+                  <div class="weather-source">AccuWeather · Paris / Versailles ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Le Chesnay & Versailles</div>
@@ -1514,9 +1696,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-fr" data-country="France" id="tableRow-Day-17" data-day="Day 17">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 17</div>
-                <div class="table-date-str">31 Dec 2026 (Thu)</div>
-                <span class="badge-country badge-fr">France</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 17</div>
+                  <div class="table-date-str">31 Dec 2026 (Thu)</div>
+                  <span class="badge-country badge-fr">France</span>
+                </div>
+                <a href="https://www.accuweather.com/en/fr/paris/623/december-weather/623" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for Paris">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌦️</span>
+                    <span class="weather-temp">10° / 4°C</span>
+                  </div>
+                  <div class="weather-cond">Cloudy, light AM/PM showers</div>
+                  <div class="weather-note">Warm windproof coat for midnight</div>
+                  <div class="weather-source">AccuWeather · Paris ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Paris (New Year's Eve)</div>
@@ -1636,9 +1829,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-fr" data-country="France" id="tableRow-Day-18" data-day="Day 18">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 18</div>
-                <div class="table-date-str">01 Jan 2027 (Fri)</div>
-                <span class="badge-country badge-fr">France</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 18</div>
+                  <div class="table-date-str">01 Jan 2027 (Fri)</div>
+                  <span class="badge-country badge-fr">France</span>
+                </div>
+                <a href="https://www.accuweather.com/en/fr/paris/623/january-weather/623" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for Paris">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌧️</span>
+                    <span class="weather-temp">10° / 4°C</span>
+                  </div>
+                  <div class="weather-cond">Windy with periods of rain</div>
+                  <div class="weather-note">Waterproof shoes & warm café stops</div>
+                  <div class="weather-source">AccuWeather · Paris ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Paris (New Year's Day)</div>
@@ -1712,9 +1916,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-fr" data-country="France" id="tableRow-Day-19" data-day="Day 19">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 19</div>
-                <div class="table-date-str">02 Jan 2027 (Sat)</div>
-                <span class="badge-country badge-fr">France</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 19</div>
+                  <div class="table-date-str">02 Jan 2027 (Sat)</div>
+                  <span class="badge-country badge-fr">France</span>
+                </div>
+                <a href="https://www.accuweather.com/en/fr/paris/623/january-weather/623" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-rain" title="Open live AccuWeather forecast for Paris">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌧️</span>
+                    <span class="weather-temp">9° / 4°C</span>
+                  </div>
+                  <div class="weather-cond">Morning showers, PM rain</div>
+                  <div class="weather-note">Enter Louvre dry via Carrousel</div>
+                  <div class="weather-source">AccuWeather · Paris ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Paris (Louvre, Champs-Élysées & Arc)</div>
@@ -1793,9 +2008,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-transit" data-country="Transit" id="tableRow-Day-20" data-day="Day 20">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 20</div>
-                <div class="table-date-str">03 Jan 2027 (Sun)</div>
-                <span class="badge-country badge-transit">Transit</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 20</div>
+                  <div class="table-date-str">03 Jan 2027 (Sun)</div>
+                  <span class="badge-country badge-transit">Transit</span>
+                </div>
+                <a href="https://www.accuweather.com/en/fr/paris/623/january-weather/623" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-cloud" title="Open live AccuWeather forecast for Paris">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌦️</span>
+                    <span class="weather-temp">10° / 3°C</span>
+                  </div>
+                  <div class="weather-cond">Light morning rain, cloudy</div>
+                  <div class="weather-note">Dry coat for 21:00 Bercy coach</div>
+                  <div class="weather-source">AccuWeather · Paris ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 Paris ➔ London</div>
@@ -1870,9 +2096,20 @@
             </tr>
             <tr class="itinerary-table-row row-badge-uk" data-country="United Kingdom" id="tableRow-Day-21" data-day="Day 21">
               <td class="col-table-day">
-                <div class="table-day-badge">Day 21</div>
-                <div class="table-date-str">04 Jan 2027 (Mon)</div>
-                <span class="badge-country badge-uk">United Kingdom</span>
+                <div class="day-cell-top">
+                  <div class="table-day-badge">Day 21</div>
+                  <div class="table-date-str">04 Jan 2027 (Mon)</div>
+                  <span class="badge-country badge-uk">United Kingdom</span>
+                </div>
+                <a href="https://www.accuweather.com/en/gb/london/ec4a-2/january-weather/328328" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-cloud" title="Open live AccuWeather forecast for London / Soton">
+                  <div class="weather-top-row">
+                    <span class="weather-icon">🌥️</span>
+                    <span class="weather-temp">8° / 2°C</span>
+                  </div>
+                  <div class="weather-cond">Cloudy & crisp winter AM</div>
+                  <div class="weather-note">Chilly 05:25 arrival · warm layers</div>
+                  <div class="weather-source">AccuWeather · London / Soton ↗</div>
+                </a>
               </td>
               <td class="col-table-loc">
                 <div class="table-loc-city">📍 London ➔ Southampton</div>

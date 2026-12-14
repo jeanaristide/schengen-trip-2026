@@ -1020,13 +1020,21 @@ function updateCalendarDrawer(info) {
 
   const dateParts = info.dateKey.split('-');
   const dateFormatted = `${parseInt(dateParts[2], 10)} ${info.month === 'dec' ? 'Dec 2026' : 'Jan 2027'}`;
+  const itinMatch = (typeof itineraryData !== 'undefined' && Array.isArray(itineraryData))
+    ? itineraryData.find(d => d.day === info.dayLabel)
+    : null;
+  const w = itinMatch && itinMatch.weather ? itinMatch.weather : null;
+  const calWeatherHtml = w ? `
+          <a href="${w.url}" target="_blank" rel="noopener noreferrer" class="cal-drawer-weather weather-tone-${w.tone || 'cloud'}" title="Open live AccuWeather forecast for ${w.city}">
+            <span>${w.icon} <strong>${w.high} / ${w.low}</strong> · ${w.cond} (AccuWeather ↗)</span>
+          </a>` : '';
 
   drawerContent.innerHTML = `
     <div class="cal-drawer-inner">
       <div class="cal-drawer-info">
         <div class="cal-drawer-title-row">
           <span class="cal-drawer-tag badge-${getCountryBadgeSlug(info.country)}">${info.flag} ${info.dayLabel} · ${info.country}</span>
-          <span class="cal-drawer-title">${dateFormatted}: ${info.city}</span>
+          <span class="cal-drawer-title">${dateFormatted}: ${info.city}</span>${calWeatherHtml}
         </div>
         <div class="cal-drawer-desc">
           <strong>${info.title}:</strong> ${info.summary}
@@ -1897,6 +1905,16 @@ const itineraryData = [
     "date": "15 Dec 2026 (Tue)",
     "city": "London ➔ Amsterdam",
     "country": "Transit",
+    "weather": {
+      "icon": "🌥️",
+      "high": "8°",
+      "low": "3°C",
+      "cond": "Cloudy & cool evening",
+      "note": "Damp 22:00 boarding · warm coat",
+      "tone": "cloud",
+      "city": "London",
+      "url": "https://www.accuweather.com/en/gb/london/ec4a-2/december-weather/328328"
+    },
     "badgeClass": "badge-transit",
     "cardHighlight": "highlight-transit",
     "title": "Departure Across English Channel · FlixBus Route N824 (Confirmed)",
@@ -1944,6 +1962,16 @@ const itineraryData = [
     "date": "16 Dec 2026 (Wed)",
     "city": "Amsterdam",
     "country": "Netherlands",
+    "weather": {
+      "icon": "🌧️",
+      "high": "12°",
+      "low": "8°C",
+      "cond": "Occasional showers / rain",
+      "note": "Waterproof jacket & umbrella",
+      "tone": "rain",
+      "city": "Amsterdam",
+      "url": "https://www.accuweather.com/en/nl/amsterdam/249758/december-weather/249758"
+    },
     "badgeClass": "badge-nl",
     "cardHighlight": "highlight-nl",
     "title": "Canal Ring & Amsterdam Light Festival",
@@ -2028,6 +2056,16 @@ const itineraryData = [
     "date": "17 Dec 2026 (Thu)",
     "city": "Amsterdam & Zaandam",
     "country": "Netherlands",
+    "weather": {
+      "icon": "☁️",
+      "high": "10°",
+      "low": "6°C",
+      "cond": "Mostly cloudy, breezy",
+      "note": "Windy by Zaanse Schans windmills",
+      "tone": "cloud",
+      "city": "Amsterdam",
+      "url": "https://www.accuweather.com/en/nl/amsterdam/249758/december-weather/249758"
+    },
     "badgeClass": "badge-nl",
     "cardHighlight": "highlight-nl",
     "title": "Zaanse Schans Windmills, De Gooyer, Museumplein Grounds & Vondelpark",
@@ -2113,6 +2151,16 @@ const itineraryData = [
     "date": "18 Dec 2026 (Fri)",
     "city": "The Hague & Amsterdam",
     "country": "Netherlands",
+    "weather": {
+      "icon": "🌦️",
+      "high": "9°",
+      "low": "5°C",
+      "cond": "Overcast, light PM rain",
+      "note": "North Sea breeze · pack rain shell",
+      "tone": "rain",
+      "city": "The Hague / AMS",
+      "url": "https://www.accuweather.com/en/nl/amsterdam/249758/december-weather/249758"
+    },
     "badgeClass": "badge-nl",
     "cardHighlight": "highlight-nl",
     "title": "Sacred Temple Worship, Peace Palace & Street Markets",
@@ -2186,6 +2234,16 @@ const itineraryData = [
     "date": "19 Dec 2026 (Sat)",
     "city": "Amsterdam ➔ Cologne",
     "country": "Germany",
+    "weather": {
+      "icon": "🌧️",
+      "high": "10°",
+      "low": "4°C",
+      "cond": "Cloudy with light rain",
+      "note": "Rain shell for evening market",
+      "tone": "rain",
+      "city": "Cologne",
+      "url": "https://www.accuweather.com/en/de/cologne/168538/december-weather/168538"
+    },
     "badgeClass": "badge-de",
     "cardHighlight": "highlight-de",
     "title": "High-Speed Rail to Cologne & Rhine River Christmas Markets",
@@ -2285,6 +2343,16 @@ const itineraryData = [
     "date": "20 Dec 2026 (Sun)",
     "city": "Cologne & Düsseldorf",
     "country": "Germany",
+    "weather": {
+      "icon": "🌥️",
+      "high": "8°",
+      "low": "4°C",
+      "cond": "Mostly cloudy, stray shower",
+      "note": "Warm inside Flora glasshouses",
+      "tone": "cloud",
+      "city": "Düsseldorf / CGN",
+      "url": "https://www.accuweather.com/en/de/dusseldorf/162483/december-weather/162483"
+    },
     "badgeClass": "badge-de",
     "cardHighlight": "highlight-de",
     "title": "Sunday Worship, Flora Tropical Glasshouses & Düsseldorf Little Tokyo",
@@ -2371,6 +2439,16 @@ const itineraryData = [
     "date": "21 Dec 2026 (Mon)",
     "city": "Cologne ➔ Frankfurt",
     "country": "Germany",
+    "weather": {
+      "icon": "🌧️",
+      "high": "7°",
+      "low": "3°C",
+      "cond": "Periods of rain, overcast",
+      "note": "Umbrella for Römerberg market",
+      "tone": "rain",
+      "city": "Frankfurt",
+      "url": "https://www.accuweather.com/en/de/frankfurt-am-main/184852/december-weather/184852"
+    },
     "badgeClass": "badge-de",
     "cardHighlight": "highlight-de",
     "title": "High-Speed Rail to Frankfurt & Historic Römerberg Markets",
@@ -2463,6 +2541,16 @@ const itineraryData = [
     "date": "22 Dec 2026 (Tue)",
     "city": "Frankfurt & Friedrichsdorf",
     "country": "Germany",
+    "weather": {
+      "icon": "☁️",
+      "high": "7°",
+      "low": "3°C",
+      "cond": "Remaining cloudy & chilly",
+      "note": "Crisp & dark after 16:25 sunset",
+      "tone": "cloud",
+      "city": "Frankfurt",
+      "url": "https://www.accuweather.com/en/de/frankfurt-am-main/184852/december-weather/184852"
+    },
     "badgeClass": "badge-de",
     "cardHighlight": "highlight-de",
     "title": "Museumsufer, Zeil & Sacred Frankfurt Temple Session",
@@ -2535,6 +2623,16 @@ const itineraryData = [
     "date": "23 Dec 2026 (Wed)",
     "city": "Frankfurt ➔ Strasbourg & Kehl",
     "country": "France",
+    "weather": {
+      "icon": "🌧️",
+      "high": "7°",
+      "low": "3°C",
+      "cond": "Breezy with spells of rain",
+      "note": "Waterproof layer for Petite-France",
+      "tone": "rain",
+      "city": "Strasbourg",
+      "url": "https://www.accuweather.com/en/fr/strasbourg/137542/december-weather/137542"
+    },
     "badgeClass": "badge-fr",
     "cardHighlight": "highlight-fr",
     "title": "Cross-Border Coach to Alsace, Petite-France & Strasbourg Great Tree",
@@ -2636,6 +2734,16 @@ const itineraryData = [
     "date": "24 Dec 2026 (Thu)",
     "city": "Colmar (Alsace)",
     "country": "France",
+    "weather": {
+      "icon": "☁️",
+      "high": "6°",
+      "low": "2°C",
+      "cond": "Cloudy & cold (slight mix)",
+      "note": "Warm scarf & gloves for canals",
+      "tone": "cloud",
+      "city": "Colmar",
+      "url": "https://www.accuweather.com/en/fr/colmar/138215/december-weather/138215"
+    },
     "badgeClass": "badge-fr",
     "cardHighlight": "highlight-fr",
     "title": "Colmar Fairytale Day: Real-Life Beauty and the Beast Village",
@@ -2767,6 +2875,16 @@ const itineraryData = [
     "date": "25 Dec 2026 (Fri)",
     "city": "Zurich & Lucerne ➔ Lauterbrunnen",
     "country": "Switzerland",
+    "weather": {
+      "icon": "⛅",
+      "high": "2°",
+      "low": "-3°C",
+      "cond": "Partly sunny, freezing night",
+      "note": "Sub-zero Alps arrival · thermals",
+      "tone": "snow",
+      "city": "Lucerne / Zurich",
+      "url": "https://www.accuweather.com/en/ch/lucerne/313524/december-weather/313524"
+    },
     "badgeClass": "badge-ch",
     "cardHighlight": "highlight-ch",
     "title": "Zurich Morning & Lucerne Afternoon (Christmas Day) ➔ Lauterbrunnen",
@@ -2886,6 +3004,16 @@ const itineraryData = [
     "date": "26 Dec 2026 (Sat)",
     "city": "Lauterbrunnen, Mürren & Schilthorn",
     "country": "Switzerland",
+    "weather": {
+      "icon": "❄️",
+      "high": "1°",
+      "low": "-6°C",
+      "cond": "Cloudy · Mürren -1 to -7°C",
+      "note": "Schilthorn 2,970m: -5 to -12°C",
+      "tone": "alpine",
+      "city": "Lauterbrunnen",
+      "url": "https://www.accuweather.com/en/ch/lauterbrunnen/313468/december-weather/313468"
+    },
     "badgeClass": "badge-ch",
     "cardHighlight": "highlight-ch",
     "title": "Lauterbrunnen Valley & The Schilthorn / Mürren Ridge",
@@ -2983,6 +3111,16 @@ const itineraryData = [
     "date": "27 Dec 2026 (Sun)",
     "city": "Wengen, Jungfraujoch & Grindelwald",
     "country": "Switzerland",
+    "weather": {
+      "icon": "🌨️",
+      "high": "1°",
+      "low": "-6°C",
+      "cond": "Clouds & AM snow flurries",
+      "note": "Jungfraujoch 3,454m: -9 to -16°C",
+      "tone": "alpine",
+      "city": "Lauterbrunnen",
+      "url": "https://www.accuweather.com/en/ch/lauterbrunnen/313468/december-weather/313468"
+    },
     "badgeClass": "badge-ch",
     "cardHighlight": "highlight-ch",
     "title": "Jungfraujoch 'Top of Europe' & Grindelwald CLOY Reunion Sites",
@@ -3083,6 +3221,16 @@ const itineraryData = [
     "date": "28 Dec 2026 (Mon)",
     "city": "Lake Brienz, Iseltwald, Sigriswil & Thun",
     "country": "Switzerland",
+    "weather": {
+      "icon": "🌨️",
+      "high": "0°",
+      "low": "-5°C",
+      "cond": "Sun/clouds, slight AM snow",
+      "note": "Interlaken lakes milder (5–7°C)",
+      "tone": "snow",
+      "city": "Interlaken / Valley",
+      "url": "https://www.accuweather.com/en/ch/interlaken/313271/december-weather/313271"
+    },
     "badgeClass": "badge-ch",
     "cardHighlight": "highlight-ch",
     "title": "The Ultimate CLOY & Lakes Day: Iseltwald Pier, Sigriswil Bridge & Lake Thun",
@@ -3186,6 +3334,16 @@ const itineraryData = [
     "date": "29 Dec 2026 (Tue)",
     "city": "Lauterbrunnen ➔ Bern ➔ Paris",
     "country": "France",
+    "weather": {
+      "icon": "🌦️",
+      "high": "8°",
+      "low": "3°C",
+      "cond": "Cloudy, stray rain/snow mix",
+      "note": "Covered Bern arcades keep you dry",
+      "tone": "rain",
+      "city": "Bern",
+      "url": "https://www.accuweather.com/en/ch/bern/314336/december-weather/314336"
+    },
     "badgeClass": "badge-fr",
     "cardHighlight": "highlight-fr",
     "title": "Bern UNESCO Old Town, Zytglogge, Rosengarten & Journey to Paris",
@@ -3287,6 +3445,16 @@ const itineraryData = [
     "date": "30 Dec 2026 (Wed)",
     "city": "Le Chesnay & Versailles",
     "country": "France",
+    "weather": {
+      "icon": "🌧️",
+      "high": "10°",
+      "low": "4°C",
+      "cond": "Morning showers / rain",
+      "note": "Compact umbrella for palace terrace",
+      "tone": "rain",
+      "city": "Paris / Versailles",
+      "url": "https://www.accuweather.com/en/fr/paris/623/december-weather/623"
+    },
     "badgeClass": "badge-fr",
     "cardHighlight": "highlight-fr",
     "title": "Palace of Versailles Opening Wave & Paris France Temple Sacred Session",
@@ -3374,6 +3542,16 @@ const itineraryData = [
     "date": "31 Dec 2026 (Thu)",
     "city": "Paris (New Year's Eve)",
     "country": "France",
+    "weather": {
+      "icon": "🌦️",
+      "high": "10°",
+      "low": "4°C",
+      "cond": "Cloudy, light AM/PM showers",
+      "note": "Warm windproof coat for midnight",
+      "tone": "rain",
+      "city": "Paris",
+      "url": "https://www.accuweather.com/en/fr/paris/623/december-weather/623"
+    },
     "badgeClass": "badge-fr",
     "cardHighlight": "highlight-fr",
     "title": "Île de la Cité, Latin Quarter Panthéon & Champs-Élysées NYE",
@@ -3460,6 +3638,16 @@ const itineraryData = [
     "date": "01 Jan 2027 (Fri)",
     "city": "Paris (New Year's Day)",
     "country": "France",
+    "weather": {
+      "icon": "🌧️",
+      "high": "10°",
+      "low": "4°C",
+      "cond": "Windy with periods of rain",
+      "note": "Waterproof shoes & warm café stops",
+      "tone": "rain",
+      "city": "Paris",
+      "url": "https://www.accuweather.com/en/fr/paris/623/january-weather/623"
+    },
     "badgeClass": "badge-fr",
     "cardHighlight": "highlight-fr",
     "title": "Le Marais Historic Mansions, Place des Vosges & Saint-Germain",
@@ -3531,6 +3719,16 @@ const itineraryData = [
     "date": "02 Jan 2027 (Sat)",
     "city": "Paris (Louvre, Champs-Élysées & Arc)",
     "country": "France",
+    "weather": {
+      "icon": "🌧️",
+      "high": "9°",
+      "low": "4°C",
+      "cond": "Morning showers, PM rain",
+      "note": "Enter Louvre dry via Carrousel",
+      "tone": "rain",
+      "city": "Paris",
+      "url": "https://www.accuweather.com/en/fr/paris/623/january-weather/623"
+    },
     "badgeClass": "badge-fr",
     "cardHighlight": "highlight-fr",
     "title": "Musée du Louvre (Booked 09:30), Historic Axis, Arc de Triomphe Vista & Farewell Dinner",
@@ -3629,6 +3827,16 @@ const itineraryData = [
     "date": "03 Jan 2027 (Sun)",
     "city": "Paris ➔ London",
     "country": "Transit",
+    "weather": {
+      "icon": "🌦️",
+      "high": "10°",
+      "low": "3°C",
+      "cond": "Light morning rain, cloudy",
+      "note": "Dry coat for 21:00 Bercy coach",
+      "tone": "cloud",
+      "city": "Paris",
+      "url": "https://www.accuweather.com/en/fr/paris/623/january-weather/623"
+    },
     "badgeClass": "badge-transit",
     "cardHighlight": "highlight-transit",
     "title": "Final Seine River Promenade & Overnight FlixBus N700 to UK",
@@ -3701,6 +3909,16 @@ const itineraryData = [
     "date": "04 Jan 2027 (Mon)",
     "city": "London ➔ Southampton",
     "country": "United Kingdom",
+    "weather": {
+      "icon": "🌥️",
+      "high": "8°",
+      "low": "2°C",
+      "cond": "Cloudy & crisp winter AM",
+      "note": "Chilly 05:25 arrival · warm layers",
+      "tone": "cloud",
+      "city": "London / Soton",
+      "url": "https://www.accuweather.com/en/gb/london/ec4a-2/january-weather/328328"
+    },
     "badgeClass": "badge-uk",
     "cardHighlight": "highlight-uk",
     "title": "Arrival at London Victoria & Return to Southampton Residence",
@@ -4179,11 +4397,26 @@ function renderItineraryTable(filter = 'all') {
         ${costs.totalHighlight ? `<div class="cost-highlight-badge">${costs.totalHighlight}</div>` : ''}
       </div>`;
 
+    const w = item.weather;
+    const weatherCardHtml = w ? `
+      <a href="${w.url}" target="_blank" rel="noopener noreferrer" class="day-weather-card weather-tone-${w.tone || 'cloud'}" title="Open live AccuWeather forecast for ${w.city}">
+        <div class="weather-top-row">
+          <span class="weather-icon">${w.icon}</span>
+          <span class="weather-temp">${w.high} / ${w.low}</span>
+        </div>
+        <div class="weather-cond">${w.cond}</div>
+        ${w.note ? `<div class="weather-note">${w.note}</div>` : ''}
+        <div class="weather-source">AccuWeather · ${w.city} ↗</div>
+      </a>` : '';
+
     tr.innerHTML = `
       <td class="col-table-day">
-        <div class="table-day-badge">${item.day}</div>
-        <div class="table-date-str">${item.date}</div>
-        <span class="badge-country ${item.badgeClass}">${item.country}</span>
+        <div class="day-cell-top">
+          <div class="table-day-badge">${item.day}</div>
+          <div class="table-date-str">${item.date}</div>
+          <span class="badge-country ${item.badgeClass}">${item.country}</span>
+        </div>
+        ${weatherCardHtml}
       </td>
       <td class="col-table-loc">
         <div class="table-loc-city">📍 ${item.city}</div>
