@@ -2,7 +2,7 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Day 7 Cologne to Frankfurt ICE & Römerberg Christmas Market Itinerary Map</title>
+  <title>Day 7 Cologne CGN to Frankfurt FlixBus X68 &amp; Römerberg Christmas Market Itinerary Map</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet-polylinedecorator@1.6.0/dist/leaflet.polylineDecorator.js"></script>
@@ -196,22 +196,22 @@
   <div id="headerCard" class="map-card map-header-card">
     <button class="card-pill-btn" onclick="toggleCard('headerCard', true)" aria-label="Expand Overview">
       <span class="badge-day">Day 7</span>
-      <span class="pill-text">Cologne ➔ Frankfurt ICE & Römerberg</span>
+      <span class="pill-text">Cologne CGN ➔ Frankfurt FlixBus X68 &amp; Römerberg</span>
       <span class="pill-chevron">▾</span>
     </button>
     <div class="card-body">
       <div class="card-top-bar">
-        <h1><span class="badge-day">Day 7</span> Cologne ➔ Frankfurt ICE & Römerberg</h1>
+        <h1><span class="badge-day">Day 7</span> Cologne CGN ➔ Frankfurt FlixBus X68 &amp; Römerberg</h1>
         <button class="card-close-btn" onclick="toggleCard('headerCard', false)" title="Minimize" aria-label="Minimize">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
         </button>
       </div>
-      <div class="desc">Mon 21 Dec 2026 · Visits (1★ ➔ 9★)</div>
+      <div class="desc">Mon 21 Dec 2026 · Visits (1★ ➔ 8★)</div>
       <div class="meta-pills">
-        <div class="meta-pill">🚆 <strong>DB ICE Sprint:</strong> Köln Hbf ➔ Frankfurt Hbf (1h 05m at 300km/h)</div>
-        <div class="meta-pill">🏨 <strong>Premier Inn:</strong> Frankfurt City Centre (10:30 AM Bag Drop)</div>
-        <div class="meta-pill">🌺 <strong>Palmengarten:</strong> Historic Tropical Winter Biomes</div>
-        <div class="meta-pill">🎄 <strong>Römerberg:</strong> Timbered Altstadt &amp; Christmas Market</div>
+        <div class="meta-pill">🚌 <strong>FlixBus X68:</strong> Cologne Airport CGN (T2) ➔ Frankfurt Hbf (16:15–18:25 · Ref 340 359 9422)</div>
+        <div class="meta-pill">🏨 <strong>Premier Inn:</strong> Frankfurt City Centre (18:35 PM Direct Check-in)</div>
+        <div class="meta-pill">🎄 <strong>Römerberg &amp; Paulsplatz:</strong> Evening Christmas Market (Open until 21:00)</div>
+        <div class="meta-pill">🌉 <strong>Eiserner Steg &amp; Altstadt:</strong> Illuminated Skyline &amp; Timbered Courtyards</div>
       </div>
     </div>
   </div>
@@ -234,17 +234,17 @@
 
         <div class="legend-row">
           <div class="num-star-circle mini pin-rail">1★</div>
-          <span>ICE Terminal / Transport Hub</span>
+          <span>Coach Terminal / Transit Hub</span>
         </div>
 
         <div class="legend-row">
           <div class="legend-line line-gold"><span class="legend-arrow">▶</span></div>
-          <span>DB ICE High-Speed Line (300 km/h)</span>
+          <span>FlixBus Route X68 (CGN T2 ➔ Frankfurt Hbf)</span>
         </div>
 
         <div class="legend-row">
           <div class="legend-line line-blue"><span class="legend-arrow">▶</span></div>
-          <span>Frankfurt U-Bahn Line U4 / U5</span>
+          <span>Frankfurt Tram 11/12 / U-Bahn U4/U5</span>
         </div>
 
         <div class="legend-row">
@@ -365,25 +365,24 @@
       }).addTo(map);
     }
 
-    L.polyline([[50.1065, 8.6631], [50.113, 8.653], [50.12321, 8.65783]], { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
-    var routeLine0 = L.polyline([[50.1065, 8.6631], [50.113, 8.653], [50.12321, 8.65783]], { color: "#2563eb", weight: 4.5, opacity: 1.0 }).addTo(map);
+    L.polyline([[50.1045, 8.6626], [50.1068, 8.6653], [50.1095, 8.674], [50.11029, 8.68215]], { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    var routeLine0 = L.polyline([[50.1045, 8.6626], [50.1068, 8.6653], [50.1095, 8.674], [50.11029, 8.68215]], { color: "#2563eb", weight: 4.5, opacity: 1.0 }).addTo(map);
     addDirectionalArrows(routeLine0, "#2563eb", 9, 20, 50, "#ffffff");
-    L.polyline([[50.12321, 8.65783], [50.115, 8.667], [50.109, 8.675], [50.10811, 8.68213], [50.11066, 8.68542], [50.11066, 8.68371], [50.11029, 8.68215]], { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
-    var routeLine1 = L.polyline([[50.12321, 8.65783], [50.115, 8.667], [50.109, 8.675], [50.10811, 8.68213], [50.11066, 8.68542], [50.11066, 8.68371], [50.11029, 8.68215]], { color: "#ea580c", weight: 4.5, opacity: 1.0, dashArray: "6, 8" }).addTo(map);
-    addDirectionalArrows(routeLine1, "#ea580c", 8, 20, 45, "#ffffff");
+    L.polyline([[50.11029, 8.68215], [50.11066, 8.68371], [50.11066, 8.68542], [50.10811, 8.68213]], { color: "#ffffff", weight: 7, opacity: 0.95 }).addTo(map);
+    var routeLine1 = L.polyline([[50.11029, 8.68215], [50.11066, 8.68371], [50.11066, 8.68542], [50.10811, 8.68213]], { color: "#ea580c", weight: 4.5, opacity: 1.0, dashArray: "6, 8" }).addTo(map);
+    addDirectionalArrows(routeLine1, "#ea580c", 8, 16, 40, "#ffffff");
 
-    var bIcon0 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge">🚇 U-Bahn U4 (8 min)</div>', iconAnchor: [55, 10] });
-    L.marker([50.118, 8.659], { icon: bIcon0 }).addTo(map);
+    var bIcon0 = L.divIcon({ className: 'badge-div', html: '<div class="transit-badge">🚋 Tram 11/12 (6 min)</div>', iconAnchor: [55, 10] });
+    L.marker([50.109, 8.673], { icon: bIcon0 }).addTo(map);
 
-    addChronologicalPin(50.9348, 6.9205, "1", "Room in Cologne", "08:30 AM Check-out", "pin-arrival", 10, -22);
-    addChronologicalPin(50.9432, 6.9586, "2", "Köln Hbf ICE Track", "09:00 AM Dep", "pin-rail", -140, -20);
-    addChronologicalPin(50.1065, 8.6631, "3", "Frankfurt (Main) Hbf", "10:05 AM Arr", "pin-rail", -140, 10);
-    addChronologicalPin(50.1068, 8.6653, "4", "Premier Inn City Centre", "10:30 AM Drop", "pin-hostel", 12, -22);
-    addChronologicalPin(50.12321, 8.65783, "5", "Palmengarten Frankfurt", "11:45 AM Biomes", "pin-museum", 12, -20);
-    addChronologicalPin(50.10811, 8.68213, "6", "Eiserner Steg Footbridge", "14:30 PM Skyline", "", -140, 10);
-    addChronologicalPin(50.11066, 8.68542, "7", "Kaiserdom Cathedral", "15:30 PM", "pin-museum", 12, -22);
-    addChronologicalPin(50.11066, 8.68371, "8", "Neue Altstadt Courtyards", "16:30 PM", "", -140, -20);
-    addChronologicalPin(50.11029, 8.68215, "9", "Römerberg Christmas Market", "18:00 PM Glühwein", "", 12, 10);
+    addChronologicalPin(50.9348, 6.9205, "1", "Room in Cologne", "13:00 PM Check-out", "pin-arrival", 10, -22);
+    addChronologicalPin(50.8784, 7.1222, "2", "Cologne Airport CGN (T2)", "16:15 PM FlixBus X68", "pin-rail", -140, -20);
+    addChronologicalPin(50.1045, 8.6626, "3", "Frankfurt Hbf (Stuttgarter Str. 26)", "18:25 PM FlixBus Arr", "pin-rail", -140, 14);
+    addChronologicalPin(50.1068, 8.6653, "4", "Premier Inn City Centre", "18:35 PM Check-in", "pin-hostel", 12, -26);
+    addChronologicalPin(50.11029, 8.68215, "5", "Römerberg Christmas Market", "19:00 PM Glühwein", "", -140, -26);
+    addChronologicalPin(50.11066, 8.68371, "6", "Neue Altstadt Courtyards", "19:30 PM Evening Walk", "", 12, -32);
+    addChronologicalPin(50.11066, 8.68542, "7", "Kaiserdom Cathedral", "19:45 PM (Open to 20:00)", "pin-museum", 12, 8);
+    addChronologicalPin(50.10811, 8.68213, "8", "Eiserner Steg Footbridge", "20:15 PM Night Skyline", "", -140, 14);
 
     // Auto-collapse open cards on mobile when map surface is tapped
     map.on('click', function() {

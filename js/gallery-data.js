@@ -623,13 +623,13 @@ window.galleryData = [
     "dayNum": 5,
     "day": "Day 5",
     "date": "19 Dec 2026",
-    "city": "Amsterdam ➔ Cologne",
+    "city": "Amsterdam ➔ Düsseldorf ➔ Cologne",
     "country": "Germany",
     "countryFilter": "germany",
     "badgeClass": "badge-de",
-    "title": "High-Speed Rail to Cologne: Kölner Dom (Booked) & Rheinauhafen",
+    "title": "FlixBus 011 to Düsseldorf & RE Train to Cologne: Kölner Dom (Booked) & Rheinauhafen",
     "stay": "Airbnb: Room in Cologne (Brucknerstraße 3, Hosted by Ina · Night 1 of 2)",
-    "transit": "🚆 DB ICE Train Amsterdam ➔ Köln Hbf (2h 38m)",
+    "transit": "🚌 FlixBus 011 Amsterdam Sloterdijk ➔ Düsseldorf (07:45–10:55 · Ref: 340 359 5705) + 🚆 DB RE 1/5 to Köln Hbf",
     "coords": [
       50.9413,
       6.9583
@@ -1077,9 +1077,9 @@ window.galleryData = [
     "country": "Germany",
     "countryFilter": "germany",
     "badgeClass": "badge-de",
-    "title": "High-Speed Rail to Frankfurt: Römerberg Christmas Market & Altstadt",
+    "title": "FlixBus X68 from Cologne CGN to Frankfurt: Evening Römerberg Christmas Market & Altstadt",
     "stay": "Premier Inn Frankfurt City Centre (Night 1 of 2 · Confirmed: 6320.027.566)",
-    "transit": "🚆 DB ICE Train Köln ➔ Frankfurt Hbf (1h 05m)",
+    "transit": "🚌 FlixBus X68 Cologne Airport CGN (T2) ➔ Frankfurt Hbf (16:15–18:25 · Ref: 340 359 9422)",
     "coords": [
       50.1109,
       8.6821
@@ -1088,7 +1088,7 @@ window.galleryData = [
       {
         "name": "Eiserner Steg (Iron Footbridge)",
         "category": "🌉 Historic Footbridge & Skyline View",
-        "time": "Afternoon (14:30 – 15:30)",
+        "time": "Evening (20:00 – 20:30)",
         "location": "Main River, Frankfurt am Main",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Eiserner-Steg-2012-Ffm-977-8.jpg/1280px-Eiserner-Steg-2012-Ffm-977-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "admission": "Free ($0 AUD)",
@@ -1139,7 +1139,7 @@ window.galleryData = [
       {
         "name": "Römerberg & Frankfurt Christmas Market",
         "category": "🎄 Historic Market Square & Timbered Houses",
-        "time": "Afternoon & Evening (15:30 – 20:30)",
+        "time": "Evening (19:00 – 21:00)",
         "location": "Römerberg, Frankfurt am Main",
         "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Frankfurter_weihnachtsmarkt_nacht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "admission": "Free entry ($0 AUD)",
@@ -1190,7 +1190,7 @@ window.galleryData = [
       {
         "name": "Frankfurt Kaiserdom (Cathedral St. Bartholomäus)",
         "category": "⛪ Imperial Gothic Cathedral",
-        "time": "Late Afternoon (16:30 – 17:30)",
+        "time": "Evening (19:30 – 20:00)",
         "location": "Domplatz 1, Frankfurt am Main",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Frankfurter_Dom_Eiserner_Steg.jpg/1280px-Frankfurter_Dom_Eiserner_Steg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "admission": "Free ($0 AUD)",
@@ -1525,7 +1525,7 @@ window.galleryData = [
     "badgeClass": "badge-fr",
     "title": "Strasbourg Capital of Christmas · Christkindelsmärik & Petite France",
     "stay": "B&B Hotel Kehl (Base for Alsace · Night 1 of 2 · Confirmed: 5159.618.641)",
-    "transit": "🚌 FlixBus N13 Frankfurt ➔ Strasbourg (Booking Ref: 339 153 0857)",
+    "transit": "🚌 FlixBus N13 Frankfurt ➔ Strasbourg (04:35–08:35 · Ref: 339 153 0857 · Seats 3A/3B)",
     "coords": [
       48.5839,
       7.7455
@@ -1920,7 +1920,7 @@ window.galleryData = [
     "badgeClass": "badge-ch",
     "title": "Christmas Day in Zurich & Lucerne · Scenic Luzern-Interlaken Express",
     "stay": "Valley Hostel, Lauterbrunnen (Night 1 of 4 · Confirmed: 5275.904.352)",
-    "transit": "🚌 FlixBus N846 (04:05–07:10) + 🚆 SBB IR 70 (08:09) + 🚆 Luzern-Interlaken Express (17:06)",
+    "transit": "🚌 FlixBus N846 (04:05–07:10 · Ref: 339 152 8020 · Seats 11C/11D) + 🚆 SBB IR 70 (08:09) + 🚆 Luzern-Interlaken Express (18:06)",
     "coords": [
       46.5935,
       7.909
@@ -3896,7 +3896,7 @@ window.galleryData = [
     "badgeClass": "badge-fr",
     "title": "Final Parisian Highlights · Confirmed FlixBus Route N700 to London",
     "stay": "FlixBus Route N700 Sleeper to London Victoria",
-    "transit": "🚌 FlixBus Route N700 (Departs 21:00 / 9:00 PM)",
+    "transit": "🚌 FlixBus Route N700 (21:00–05:25+1d · Ref: 338 920 9866 · Seats 20C/20E · AUD $166.98)",
     "coords": [
       48.8639,
       2.3135

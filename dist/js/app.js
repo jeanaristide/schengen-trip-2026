@@ -733,9 +733,9 @@ const tripCalendarData = {
     country: 'Germany',
     countryClass: 'country-de',
     flag: '🇩🇪',
-    city: 'Cologne (Airbnb Base)',
-    title: 'DB ICE Train to Cologne, Kölner Dom & Rheinauhafen',
-    summary: 'DB ICE 123 train to Cologne, check into Airbnb (Brucknerstraße 3, 50931 Lindenthal · Night 1 of 2), booked Kölner Dom (Ref: DZBKKWSTJ2CR), Hohenzollern Bridge, KölnTriangle sunset deck, KVB Tram 1/7/9 Rhine return & Christmas markets.',
+    city: 'Düsseldorf & Cologne (Airbnb Base)',
+    title: 'FlixBus 011 to Düsseldorf, RE Train to Cologne & Kölner Dom',
+    summary: 'FlixBus Route 011 from Amsterdam Sloterdijk (07:45 AM ➔ 10:55 AM Düsseldorf ZOB · Ref: 340 359 5705 · Seats 11A/11B), direct DB RE 1/5 train to Köln Hbf, check into Airbnb (Brucknerstraße 3, 50931 Lindenthal · Night 1 of 2), booked Kölner Dom (Ref: DZBKKWSTJ2CR), Hohenzollern Bridge, KölnTriangle sunset deck & Alter Markt Christmas markets.',
     destIndex: 2,
     tableDayId: 'Day-5'
   },
@@ -764,8 +764,8 @@ const tripCalendarData = {
     countryClass: 'country-de',
     flag: '🇩🇪',
     city: 'Cologne ➔ Frankfurt',
-    title: 'ICE Train to Frankfurt Base & Historic Römerberg',
-    summary: 'Check out Cologne Airbnb, ICE train to Frankfurt, check into Premier Inn Frankfurt City Centre (Night 1 of 2), Palmengarten tropical glasshouses, U-Bahn U6/U7 to Eiserner Steg, Kaiserdom & Römerberg Christmas market.',
+    title: 'FlixBus X68 from CGN Airport to Frankfurt & Evening Römerberg Market',
+    summary: 'Relaxed morning in Cologne & 13:00 Airbnb checkout, S19/RE6 to Cologne Airport CGN (Terminal 2), FlixBus Route X68 (16:15 ➔ 18:25 Frankfurt Hbf · Ref: 340 359 9422 · Seats 11C/11D), direct check-in at Premier Inn Frankfurt City Centre (Night 1 of 2), evening Römerberg & Paulsplatz Christmas market, Neue Altstadt & illuminated Eiserner Steg.',
     destIndex: 3,
     tableDayId: 'Day-7'
   },
@@ -779,8 +779,8 @@ const tripCalendarData = {
     countryClass: 'country-de',
     flag: '🇩🇪',
     city: 'Frankfurt & Temple',
-    title: 'Frankfurt Germany LDS Temple & Museumsufer',
-    summary: 'Museumsufer stroll, S-Bahn S5 to Frankfurt Germany Temple in Friedrichsdorf for confirmed 6:00 PM session (arrive 5:15 PM), return Premier Inn (Night 2 of 2).',
+    title: 'Palmengarten Biomes, Museumsufer & Frankfurt Germany LDS Temple',
+    summary: 'Morning U-Bahn U4 to Palmengarten tropical glasshouses, U6/U7 to Kaiserdom, Eiserner Steg, Museumsufer & Zeil, then S-Bahn S5 to Frankfurt Germany Temple in Friedrichsdorf for confirmed 6:00 PM session (arrive 5:15 PM), return Premier Inn (Night 2 of 2).',
     destIndex: 3,
     tableDayId: 'Day-8'
   },
@@ -795,7 +795,7 @@ const tripCalendarData = {
     flag: '🇫🇷',
     city: 'Frankfurt ➔ Strasbourg',
     title: 'FlixBus N13 to Alsace & B&B Hotel Kehl Base',
-    summary: 'Board FlixBus Line N13 at Frankfurt central station (04:35 AM ➔ 08:35 AM Strasbourg), check in B&B Hotel Kehl base (Night 1 of 2), Place Kléber Great Tree & Petite-France.',
+    summary: 'Board FlixBus Line N13 at Frankfurt central station (04:35 AM ➔ 08:35 AM Strasbourg · Ref: 339 153 0857 · Seats 3A/3B), check in B&B Hotel Kehl base (Night 1 of 2), Place Kléber Great Tree & Petite-France.',
     destIndex: 4,
     tableDayId: 'Day-9'
   },
@@ -825,7 +825,7 @@ const tripCalendarData = {
     flag: '🇨🇭',
     city: 'Zurich & Lucerne ➔ Lauterbrunnen',
     title: 'Zurich Morning & Lucerne Afternoon (Christmas Day)',
-    summary: '07:10 AM arrival in Lucerne, SBB lockers & 08:09 AM IR 70 train to Zurich (Lindenhof CLOY, Lake Zurich), afternoon in Lucerne (Chapel Bridge, Lion Monument), scenic Luzern-Interlaken Express via Lake Lungern to Valley Hostel (Night 1 of 4).',
+    summary: 'FlixBus N846 (04:05 AM Strasbourg ➔ 07:10 AM Lucerne · Ref: 339 152 8020 · Seats 11C/11D), SBB lockers & 08:09 AM IR 70 train to Zurich (Lindenhof CLOY, Lake Zurich), afternoon in Lucerne (Chapel Bridge, Lion Monument), scenic Luzern-Interlaken Express via Lake Lungern to Valley Hostel (Night 1 of 4).',
     destIndex: 5,
     tableDayId: 'Day-11'
   },
@@ -962,7 +962,7 @@ const tripCalendarData = {
     flag: '🚌',
     city: 'Paris ➔ London (FlixBus N700)',
     title: 'Final Paris Walk & Overnight FlixBus N700 to UK',
-    summary: '09:30 AM checkout & bag storage at Break & Home Paris Italie, Pont Alexandre III Seine walk, Latin Quarter afternoon, board FlixBus Line N700 at Paris Bercy Seine (21:00 departure) to London Victoria (arr 05:25 AM).',
+    summary: '09:30 AM checkout & bag storage at Break & Home Paris Italie, Pont Alexandre III Seine walk, Latin Quarter afternoon, board FlixBus Line N700 at Paris Bercy Seine (21:00 departure · Ref: 338 920 9866 · Seats 20C/20E) to London Victoria (arr 05:25 AM).',
     destIndex: 11,
     tableDayId: 'Day-20'
   },
@@ -2240,21 +2240,21 @@ const itineraryData = [
   {
     "day": "Day 5",
     "date": "19 Dec 2026 (Sat)",
-    "city": "Amsterdam ➔ Cologne",
+    "city": "Amsterdam ➔ Düsseldorf ➔ Cologne",
     "country": "Germany",
     "weather": {
       "icon": "🌧️",
       "high": "10°",
       "low": "4°C",
       "cond": "Cloudy with light rain",
-      "note": "Rain shell for evening market",
+      "note": "07:45 coach · rain shell for market",
       "tone": "rain",
       "city": "Cologne",
       "url": "https://www.accuweather.com/en/de/cologne/168538/december-weather/168538"
     },
     "badgeClass": "badge-de",
     "cardHighlight": "highlight-de",
-    "title": "High-Speed Rail to Cologne & Rhine River Christmas Markets",
+    "title": "FlixBus 011 to Düsseldorf, RE Train to Cologne & Rhine River Christmas Markets",
     "locations": [
       {
         "name": "Amsterdam Hostel Leidseplein",
@@ -2264,10 +2264,17 @@ const itineraryData = [
         ]
       },
       {
-        "name": "DB ICE 123 Train (Amsterdam ➔ Köln Hbf)",
+        "name": "Amsterdam Sloterdijk (FlixBus 011 · Zone 1)",
         "coords": [
-          51.661,
-          5.929
+          52.3889,
+          4.8378
+        ]
+      },
+      {
+        "name": "Düsseldorf Central Bus Station (Worringer Str. 140) & RE 1/5 to Köln Hbf",
+        "coords": [
+          51.2229,
+          6.7945
         ]
       },
       {
@@ -2321,8 +2328,9 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>DB ICE 123</u> from <u>Amsterdam Centraal</u> (08:38 AM) direct to <u>Köln Hbf</u> (11:15 AM).",
-      "• <u>Room in Cologne</u> (<u>Brucknerstraße 3</u>, Lindenthal) check-in at 13:00 via <u>KVB Stadtbahn 1/7</u>.",
+      "• Check out of <u>Amsterdam Hostel Leidseplein</u> by 06:55 AM; ride direct <u>GVB Tram 19</u> (~20 min, tap OVpay) to <u>Amsterdam Sloterdijk</u> and follow \"Hatostraat\" signs to <u>Platform Zone 1 (Piarcoplein)</u> by 07:30 AM.",
+      "• Board confirmed <u>FlixBus Route 011</u> (07:45 AM – 10:55 AM · 3h 10m · Booking Ref: <b>340 359 5705</b> · Seats <b>11A &amp; 11B</b> · AUD $82.96 Paid) direct to <u>Düsseldorf Central Bus Station (Worringer Straße 140, Platform 1–8)</u>.",
+      "• Flat 6-min walk (550m) to <u>Düsseldorf Hbf</u>; board direct <u>DB Regional Express (RE 1 / RE 5)</u> (~30–35 min) to <u>Köln Hbf</u>, then <u>KVB Stadtbahn 1/7</u> to <u>Room in Cologne</u> (<u>Brucknerstraße 3</u>, Lindenthal) for 13:00 check-in.",
       "• <u>Cologne Cathedral (Kölner Dom)</u> (14:00 PM · <b>Booked Ticket Ref: DZBKKWSTJ2CR</b>, valid 10:00–17:45, last tourist entry 17:30): Gothic vaults & Shrine of the Three Kings.",
       "• Adjacent <u>Museum Ludwig</u> exterior & flat walk across <u>Hohenzollern Bridge</u> love locks (0.8 km) to <u>Cologne Triangle (KölnTriangle)</u> 103m sunset deck.",
       "• Ride <u>KVB Tram 1/7/9</u> (1 stop from <u>Bf Deutz/Messe</u> to <u>Heumarkt</u>; saves 2.0 km Rhine return walk) to <u>Rheinauhafen Waterfront Promenade</u> & <u>Chocolate Museum peninsula</u> exterior.",
@@ -2330,18 +2338,18 @@ const itineraryData = [
     ],
     "stayTitle": "Airbnb: Room in Cologne (Hosted by Ina)",
     "stayDesc": "Brucknerstraße 3, 50931 Cologne (Lindenthal) · Check-in 1:00 PM (13:00) / Checkout 1:00 PM · Night 1 of 2",
-    "transitInfo": "🚆 DB ICE 123 (2h 38m · Booked) + 🚋 KVB 24h Ticket (€9.00 · Stadtbahn 1/7/9)",
-    "walkInfo": "~5.5 km · Moderate (KVB Tram 1/7/9 Rhine return saves 2.0 km after KölnTriangle)",
-    "keyTip": "Cologne Cathedral ticket (Ref: DZBKKWSTJ2CR · €12.00) is valid 10:00–17:45 on 19.12.2026 (last tourist entry 17:30). Skip climbing the 533 cathedral spiral stairs since KölnTriangle has a fast elevator to 103m.",
+    "transitInfo": "🚌 FlixBus 011 (07:45–10:55 · Ref 340 359 5705 · AUD $82.96 Paid) + 🚆 DB RE 1/5 (Düsseldorf ➔ Köln) + 🚋 KVB 24h Ticket (€9.00)",
+    "walkInfo": "~6.0 km · Moderate (6-min flat walk Düsseldorf ZOB ➔ Hbf + KVB Tram 1/7/9 Rhine return saves 2.0 km)",
+    "keyTip": "At Amsterdam Sloterdijk, follow \"Hatostraat\" signs to Platform Zone 1 (Piarcoplein) 15 min before 07:45 boarding. Cologne Cathedral ticket (Ref: DZBKKWSTJ2CR · €12.00) is valid 10:00–17:45 on 19.12.2026 (last tourist entry 17:30); skip the 533 spire stairs since KölnTriangle has a fast elevator to 103m.",
     "costs": {
       "sightseeing": "Cologne Cathedral: €12.00 (Booked · DZBKKWSTJ2CR) · KölnTriangle: €5.00 · Rheinauhafen: Free",
-      "transit": "Booked · DB ICE 123 + €9.00 (KVB 24h Ticket)",
+      "transit": "AUD $82.96 (FlixBus 011 Paid) + €3.40 (GVB Tram 19) + ~€13–15 (RE 1/5) + €9.00 (KVB 24h)",
       "stay": "€85.00 / night (€170.00 total 2N)",
       "transitPay": {
-        "mode": "app",
-        "badge": "📱 No Gate Tap · App / Machine",
-        "apps": "DB Navigator (ICE + KVB tickets) + KVB App",
-        "note": "DB ICE 123 is prepaid. Cologne KVB trams have NO tap-in card gates (proof-of-payment): buy a KVB/VRS 24h ticket BEFORE boarding via DB Navigator or KVB app (Apple Pay) or station machines (card/Apple Pay)."
+        "mode": "hybrid",
+        "badge": "🔀 OVpay Tap (NL) + App/Machine (DE)",
+        "apps": "FlixBus App + 9292 (Tram 19) + DB Navigator / KVB App",
+        "note": "Tap Apple Pay/card (OVpay) on GVB Tram 19 to Sloterdijk. FlixBus 011 is prepaid (show QR). In Germany, there are NO tap-in gates: buy Düsseldorf ➔ Köln RE 1/5 (or eezy.nrw) and Cologne KVB/VRS 24h tickets BEFORE boarding via DB Navigator (Apple Pay), KVB app, or station machines."
       },
       "totalHighlight": "Paid Sightseeing: ~A$29 AUD (€17 · €12 Prepaid)"
     }
@@ -2452,14 +2460,14 @@ const itineraryData = [
       "high": "7°",
       "low": "3°C",
       "cond": "Periods of rain, overcast",
-      "note": "Umbrella for Römerberg market",
+      "note": "16:15 CGN coach · umbrella for market",
       "tone": "rain",
       "city": "Frankfurt",
       "url": "https://www.accuweather.com/en/de/frankfurt-am-main/184852/december-weather/184852"
     },
     "badgeClass": "badge-de",
     "cardHighlight": "highlight-de",
-    "title": "High-Speed Rail to Frankfurt & Historic Römerberg Markets",
+    "title": "Relaxed Cologne Morning, FlixBus X68 to Frankfurt & Evening Römerberg Market",
     "locations": [
       {
         "name": "Room in Cologne (Brucknerstraße 3, Lindenthal)",
@@ -2469,10 +2477,17 @@ const itineraryData = [
         ]
       },
       {
-        "name": "DB ICE Train (Köln ➔ Frankfurt Hbf)",
+        "name": "Cologne Airport CGN (Terminal 2 · FlixBus X68)",
         "coords": [
-          50.525,
-          7.82
+          50.8784,
+          7.1222
+        ]
+      },
+      {
+        "name": "Frankfurt Central Station (FlixBus X68 · Stuttgarter Str. 26)",
+        "coords": [
+          50.1045,
+          8.6626
         ]
       },
       {
@@ -2483,24 +2498,10 @@ const itineraryData = [
         ]
       },
       {
-        "name": "Palmengarten Frankfurt",
+        "name": "Römerberg",
         "coords": [
-          50.12321,
-          8.65783
-        ]
-      },
-      {
-        "name": "Eiserner Steg",
-        "coords": [
-          50.10811,
-          8.68213
-        ]
-      },
-      {
-        "name": "Frankfurt Cathedral (Kaiserdom)",
-        "coords": [
-          50.11066,
-          8.68542
+          50.11029,
+          8.68215
         ]
       },
       {
@@ -2511,37 +2512,43 @@ const itineraryData = [
         ]
       },
       {
-        "name": "Römerberg",
+        "name": "Frankfurt Cathedral (Kaiserdom)",
         "coords": [
-          50.11029,
-          8.68215
+          50.11066,
+          8.68542
+        ]
+      },
+      {
+        "name": "Eiserner Steg",
+        "coords": [
+          50.10811,
+          8.68213
         ]
       }
     ],
     "activities": [
-      "• <u>DB ICE Train</u> from <u>Köln Hbf</u> (09:00 AM) direct to <u>Frankfurt (Main) Hbf</u> (10:05 AM).",
-      "• <u>Premier Inn Frankfurt City Centre</u> luggage drop at 10:30 AM (Conf: 6320.027.566; 5-min flat walk).",
-      "• Ride <u>U-Bahn U4</u> (1 stop to <u>Bockenheimer Warte</u>) to <u>Palmengarten Frankfurt</u> tropical palm house & winter botanical glasshouses.",
-      "• Take <u>U-Bahn U6/U7</u> (<u>Westend</u> ➔ <u>Dom/Römer</u>, 5 min; replaces 3.1 km cross-city walk) directly to historic Old Town.",
-      "• Short loop (1.2 km total) covering <u>Eiserner Steg</u> iron footbridge, <u>Frankfurt Cathedral (Kaiserdom)</u> & <u>New Old Town (Neue Altstadt)</u>.",
-      "• <u>Römerberg</u> & <u>Frankfurt Christmas Market</u> across <u>Paulsplatz</u>, then <u>Tram 11/12</u> back to <u>Frankfurt Hbf</u>."
+      "• Relaxed morning & slow pack in Cologne; check out of <u>Room in Cologne (Brucknerstraße 3, Lindenthal)</u> at 13:00 PM (1:00 PM).",
+      "• Ride <u>KVB Stadtbahn 1/7</u> to central Cologne for lunch, then take direct <u>S-Bahn S19</u> / <u>RE 6</u> / <u>RB 27</u> from <u>Köln Hbf</u> (13–15 min) to <u>Köln/Bonn Flughafen</u> + 4-min covered walk to <u>Cologne Airport CGN (Terminal 2) Busbahnhof</u> (Bus platforms 1, 3, 5, 7, 9; arrive by 15:45 PM).",
+      "• Board confirmed <u>FlixBus Route X68</u> (16:15 – 18:25 · 2h 10m direct · Booking Ref: <b>340 359 9422</b> · Seats <b>11C &amp; 11D</b> · AUD $50.96 Paid) to <u>Frankfurt Central Train Station (Stuttgarter Straße 26)</u>.",
+      "• Flat 6-min walk straight to <u>Premier Inn Frankfurt City Centre</u> (Conf: 6320.027.566) for immediate 18:35 PM room check-in (no bag-drop wait).",
+      "• Ride <u>Tram 11/12</u> or <u>U-Bahn U4/U5</u> (4 min to <u>Dom/Römer</u>) for festive evening lights at <u>Römerberg</u> &amp; <u>Paulsplatz Frankfurt Christmas Market</u> (open until 21:00 — penultimate night!), strolling through <u>New Old Town (Neue Altstadt)</u>, <u>Kaiserdom</u> (open until 20:00) &amp; illuminated <u>Eiserner Steg</u> skyline bridge, then <u>Tram 11/12</u> back to <u>Frankfurt Hbf</u>."
     ],
     "stayTitle": "Premier Inn Frankfurt City Centre (Confirmed: 6320.027.566)",
-    "stayDesc": "Near Frankfurt Central Station · Check-in 15:00 / Drop 10:30 AM · Night 1 of 2",
-    "transitInfo": "🚆 DB ICE High-Speed Train (Booked) + 🚇 Frankfurt RMV Day Ticket (€6.65 · U4/U6/U7 & Tram 11/12)",
-    "walkInfo": "~4.8 km · Easy-Moderate (U-Bahn U6/U7 Westend ➔ Dom/Römer cuts 3.1 km gap)",
-    "keyTip": "Frankfurt Hbf is a 5-min flat walk to the hotel. Using U-Bahn U6/U7 between Palmengarten and Dom/Römer saves 3.1 km of walking before exploring Römerberg.",
+    "stayDesc": "Near Frankfurt Central Station · Direct Check-in ~18:35 PM (Stuttgarter Str. 26 is 6-min walk) · Night 1 of 2",
+    "transitInfo": "🚆 KVB + S19/RE6 to CGN Airport + 🚌 FlixBus X68 (16:15–18:25 · Ref 340 359 9422 · AUD $50.96 Paid) + 🚋 Tram 11/12",
+    "walkInfo": "~3.4 km · Easy (Same-evening market loop ~1.2 km after Tram 11/12 to Dom/Römer)",
+    "keyTip": "FlixBus X68 departs Cologne Airport CGN Terminal 2 (Bus platforms 1, 3, 5, 7, 9) at 16:15 and drops you at Frankfurt Hbf (Stuttgarter Str. 26)—also your Day 9 N13 departure stop, 6 min from Premier Inn! Palmengarten is shifted to Day 8 morning since winter daytime box offices close at 14:00.",
     "costs": {
-      "sightseeing": "Palmengarten: €7.00 · Altstadt, Cathedral, Römerberg: Free",
-      "transit": "Booked · DB ICE + €6.65 (RMV Day Ticket)",
+      "sightseeing": "Römerberg, Paulsplatz Market, Neue Altstadt, Kaiserdom, Eiserner Steg: Free ($0 AUD)",
+      "transit": "AUD $50.96 (FlixBus X68 Paid) + ~€3.50 (VRS to CGN) + €6.65 (RMV Day Ticket)",
       "stay": "€78.00 / night (€156.00 total 2N)",
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · App / Machine",
-        "apps": "DB Navigator (ICE + RMV Day Pass) + RMVgo",
-        "note": "DB ICE is prepaid. Frankfurt U-Bahn & trams have NO tap gates: buy an RMV Day Ticket (Tageskarte) BEFORE boarding in DB Navigator (Apple Pay), RMVgo app, or VGF station machines (Apple Pay/card)."
+        "apps": "FlixBus App + DB Navigator (VRS/S19 + RMV) + RMVgo",
+        "note": "FlixBus X68 is prepaid (show app QR). Buy Cologne VRS ticket to Köln/Bonn Flughafen (KVB + S19/RE6) and your Frankfurt RMV ticket BEFORE boarding via DB Navigator (Apple Pay), RMVgo app, or station machines."
       },
-      "totalHighlight": "Paid Sightseeing: ~A$12 AUD (€7)"
+      "totalHighlight": "Free Sightseeing ($0 AUD)"
     }
   },
   {
@@ -2561,8 +2568,15 @@ const itineraryData = [
     },
     "badgeClass": "badge-de",
     "cardHighlight": "highlight-de",
-    "title": "Museumsufer, Zeil & Sacred Frankfurt Temple Session",
+    "title": "Palmengarten Biomes, Museumsufer, Zeil & Sacred Frankfurt Temple Session",
     "locations": [
+      {
+        "name": "Palmengarten Frankfurt",
+        "coords": [
+          50.12321,
+          8.65783
+        ]
+      },
       {
         "name": "Museumsufer & Main Riverside",
         "coords": [
@@ -2602,28 +2616,29 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>Museumsufer</u> flat River Main promenade & banking skyline reflections (morning pace).",
-      "• <u>Zeil</u> pedestrian shopping boulevard & <u>MyZeil</u> glass wave facade, then <u>S-Bahn</u> from <u>Hauptwache</u> to <u>Frankfurt Hbf</u> (2 stops).",
+      "• Ride <u>U-Bahn U4</u> (1 stop from <u>Frankfurt Hbf</u> to <u>Bockenheimer Warte</u>, 09:30 AM) to <u>Palmengarten Frankfurt</u> heated tropical palm house &amp; winter botanical glasshouses (daytime entry 09:00–14:00 during Dec Winterlichter; covered by today's RMV Day Pass).",
+      "• Take <u>U-Bahn U6/U7</u> (<u>Westend</u> ➔ <u>Dom/Römer</u>, 5 min; saves 3.1 km walk) for daylight views along <u>Museumsufer</u> flat River Main promenade &amp; banking skyline reflections.",
+      "• <u>Zeil</u> pedestrian shopping boulevard &amp; <u>MyZeil</u> glass wave facade (plus final-day afternoon stroll past <u>Römerberg</u> if desired), then <u>S-Bahn</u> from <u>Hauptwache</u> to <u>Frankfurt Hbf</u> (2 stops).",
       "• Board <u>S-Bahn Line S5</u> from underground <u>Frankfurt Hbf (tief)</u> (tracks 101–104; target ~16:20–16:30 train, or board directly at <u>Hauptwache</u>): confirm headsign says <u>Friedrichsdorf</u> (29 min; every 30 min, skip trains ending at Bad Homburg; backup <u>RB15</u> from surface tracks).",
       "• <u>Frankfurt Germany Temple</u> arrival by 05:15 PM (10–12 min uphill walk from <u>Friedrichsdorf Bahnhof</u> via Google Maps in the dark, or local <u>Bus 53/56</u> to <u>Wachthaus</u>); Sacred Endowment Session (06:00 PM – 08:00 PM).",
       "• Check <u>DB Navigator</u> inside the temple foyer before walking out; return to <u>Premier Inn Frankfurt</u> via southbound <u>S-Bahn S5</u> for early rest before 03:30 AM departure."
     ],
     "stayTitle": "Premier Inn Frankfurt City Centre (Night 2 of 2)",
     "stayDesc": "Near Frankfurt Central Station (Night 2 of 2)",
-    "transitInfo": "🚇 Frankfurt RMV / S-Bahn S5 (Hbf tief ➔ Friedrichsdorf, 29m) Day Pass (€12.50)",
-    "walkInfo": "~4.2 km · Easy (Flat River Main promenade + S-Bahn S5; 10–12 min uphill walk or Bus 53/56)",
-    "keyTip": "Avoid relying on Google Maps for Frankfurt S-Bahn timings (misses delays & underground track swaps); use DB Navigator (live tracks + Apple Pay RMV ticket) and RMVgo (Bus 53/56), plus Google Maps for the dark walk. FlixBus stop (Stuttgarter Str. 26) is a 7 min walk from hotel.",
+    "transitInfo": "🚇 RMV Price Level 4 Day Pass (€12.50 · covers U4 Palmengarten, U6/U7 & S-Bahn S5 to Friedrichsdorf)",
+    "walkInfo": "~5.0 km · Easy-Moderate (U6/U7 cuts 3.1 km Palmengarten gap + flat River Main promenade + S5)",
+    "keyTip": "One RMV Price Level 4 Day Pass (€12.50) covers morning U4 to Palmengarten, U6/U7 to Dom/Römer, AND evening S-Bahn S5 to Friedrichsdorf! Use DB Navigator for live underground S5 tracks and RMVgo for Bus 53/56. Tomorrow's FlixBus N13 stop (Stuttgarter Str. 26) is a 6-min walk from Premier Inn.",
     "costs": {
-      "sightseeing": "Temple, Main River, Zeil: Free ($0 AUD)",
-      "transit": "€5.80 (S-Bahn) or €12.50 (RMV Day Pass)",
+      "sightseeing": "Palmengarten: €7.00 · Temple, Main River, Zeil: Free",
+      "transit": "€12.50 (RMV Day Pass Level 4 — covers U4/U6/U7 & S-Bahn S5)",
       "stay": "€78.00 / night (Night 2 of 2)",
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · App / Machine",
-        "apps": "DB Navigator (live S5 + RMV ticket) + RMVgo",
-        "note": "No tap-in gates on S-Bahn S5. Buy an RMV ticket or Day Pass (Price Level 4 covering Friedrichsdorf) BEFORE stepping onto the underground platform via DB Navigator (Apple Pay), RMVgo app, or Frankfurt Hbf ticket machines (Apple Pay/card)."
+        "apps": "DB Navigator (live S5 + RMV Day Pass) + RMVgo",
+        "note": "No tap-in gates on Frankfurt U-Bahn or S-Bahn S5. Buy an RMV Day Pass (Price Level 4 covering Frankfurt + Friedrichsdorf) BEFORE boarding U4 in the morning via DB Navigator (Apple Pay), RMVgo app, or Frankfurt Hbf ticket machines (Apple Pay/card)."
       },
-      "totalHighlight": "Free Sightseeing ($0 AUD)"
+      "totalHighlight": "Paid Sightseeing: ~A$12 AUD (€7)"
     }
   },
   {
@@ -2712,7 +2727,7 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>FlixBus Route N13</u> from <u>Frankfurt Hbf</u> (04:35 AM) to <u>Strasbourg</u> (08:35 AM; Booking Ref: 339 153 0857).",
+      "• <u>FlixBus Route N13</u> from <u>Frankfurt Central Station (Stuttgarter Str. 26)</u> (04:35 AM) to <u>Strasbourg Place de l'Étoile</u> (08:35 AM · Booking Ref: <b>339 153 0857</b> · Seats <b>3A &amp; 3B</b>).",
       "• <u>B&B Hotel Kehl</u> luggage drop at 09:30 AM via cross-border <u>CTS Tram Line D</u> (Conf: 5159.618.641; quick coffee/rest after dawn coach).",
       "• <u>Place Kléber</u> 30-meter Great Christmas Tree (<i>Grand Sapin</i>) & <u>Cathédrale Notre-Dame-de-Strasbourg</u> pink sandstone spire.",
       "• Flat stroll past <u>Palais Rohan</u> into <u>Petite-France</u> half-timbered canals (Disney <i>Beauty and the Beast</i> inspiration).",
@@ -2982,7 +2997,7 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• <u>FlixBus Route N846</u> arrives at <u>Luzern Landenberg</u> (07:10 AM); short hop to <u>Bahnhof Luzern</u> to lock bags in <u>SBB lockers</u>.",
+      "• <u>FlixBus Route N846</u> departs <u>Strasbourg Place de l'Étoile</u> (04:05 AM) &amp; arrives at <u>Luzern (Landenberg)</u> at 07:10 AM (Booking Ref: <b>339 152 8020</b> · Seats <b>11C &amp; 11D</b>); short hop to <u>Bahnhof Luzern</u> to lock bags in <u>SBB lockers</u>.",
       "• Direct <u>SBB IR 70 Train</u> to <u>Zürich HB</u> (08:09 AM – 08:55 AM) right at winter sunrise.",
       "• Flat stroll to <u>Lindenhof Hill</u> (<i>Crash Landing on You</i> opening title viewpoint) & <u>Münsterbrücke</u>, then <u>VBZ Tram 4/11</u> along <u>Lake Zurich (Zürichsee)</u> promenade (<u>Bürkliplatz</u> & <u>Bellevue</u>) and back to <u>Zürich HB</u>.",
       "• Return train to <u>Bahnhof Luzern</u> (arr 13:25); walk across <u>Chapel Bridge (Kapellbrücke)</u> & <u>Old Town Lucerne (Altstadt)</u> painted squares.",
@@ -3892,16 +3907,16 @@ const itineraryData = [
       "• Metro to <u>Invalides</u> for relaxed morning Seine walk across <u>Pont Alexandre III</u> & <u>Esplanade des Invalides</u> (10:15 AM).",
       "• Hop on <u>RER Line C</u> (<u>Invalides</u> ➔ <u>Saint-Michel Notre-Dame</u>, 2 stops / 5 min; replaces 3.4 km riverside walk) into <u>Latin Quarter</u> along <u>Boulevard Saint-Michel</u> & <u>Shakespeare and Company</u> for crêpes and souvenirs.",
       "• Collect stored bags (19:15 PM) & ride step-free automated <u>Metro Line 14</u> (with elevators for suitcases) to <u>Paris Bercy Seine Coach Terminal</u> (arrive 20:00 PM).",
-      "• <u>FlixBus Route N700</u> sleeper departing at 21:00 (9:00 PM) via <u>Eurotunnel</u> to <u>London Victoria</u>."
+      "• <u>FlixBus Route N700</u> sleeper departing at 21:00 (9:00 PM · Booking Ref: <b>338 920 9866</b> · Seats <b>20C &amp; 20E</b> · AUD $166.98 Paid) via <u>Eurotunnel</u> to <u>London Victoria Coach Station</u> (arr 05:25 AM)."
     ],
     "stayTitle": "Transit: FlixBus Route N700 Sleeper (Confirmed)",
-    "stayDesc": "Paris Bercy Seine ➔ London Victoria Coach Station (Departs 21:00 / 9:00 PM · Arrives 05:25 AM)",
-    "transitInfo": "🚆 RER Line C + 🚇 Step-Free Metro 14 + 🚌 FlixBus N700 (21:00–05:25+1d · AUD $169.98 Paid)",
+    "stayDesc": "Paris Bercy Seine ➔ London Victoria Coach Station (21:00 ➔ 05:25+1d · Ref: 338 920 9866 · Seats 20C & 20E)",
+    "transitInfo": "🚆 RER Line C + 🚇 Step-Free Metro 14 + 🚌 FlixBus N700 (21:00–05:25+1d · Ref 338 920 9866 · AUD $166.98 Paid)",
     "walkInfo": "~4.0 km · Easy (RER C Invalides ➔ Saint-Michel + step-free Metro 14 with luggage)",
-    "keyTip": "Arrive at Bercy terminal by 20:15 (45 min prior). Metro Line 14 is 100% elevator-equipped for suitcases; have passports ready for French exit & UK Border Force entry at Calais/Eurotunnel.",
+    "keyTip": "Arrive at Bercy terminal by 20:15 (45 min prior). Metro Line 14 is 100% elevator-equipped for suitcases; have passports & UK entry/ETA documentation ready for French exit & UK Border Force at Calais/Eurotunnel.",
     "costs": {
       "sightseeing": "Free ($0 AUD)",
-      "transit": "€7.65 (3 × €2.55 Metro/RER) + AUD $169.98 (FlixBus Paid)",
+      "transit": "€7.65 (3 × €2.55 Metro/RER) + AUD $166.98 (FlixBus N700 Paid)",
       "stay": "Included on Sleeper Coach",
       "transitPay": {
         "mode": "wallet",
@@ -4063,10 +4078,10 @@ const dayMapConfigs = {
   },
   'Day 5': {
     url: 'public/maps/day5_cologne_arrival_map.html',
-    title: 'Day 5 · Amsterdam ➔ Cologne ICE &amp; Cathedral Route Map',
+    title: 'Day 5 · Amsterdam ➔ Düsseldorf FlixBus 011 &amp; Cologne Cathedral Route Map',
     key: 'day5',
     img: 'public/img/day5_cologne_arrival_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    badge: '🗺️ Route Map (1★ ➔ 10★)'
   },
   'Day 6': {
     url: 'public/maps/day6_dusseldorf_cologne_map.html',
@@ -4077,17 +4092,17 @@ const dayMapConfigs = {
   },
   'Day 7': {
     url: 'public/maps/day7_frankfurt_arrival_map.html',
-    title: 'Day 7 · Cologne ➔ Frankfurt ICE &amp; Römerberg Route Map',
+    title: 'Day 7 · Cologne CGN ➔ Frankfurt FlixBus X68 &amp; Römerberg Market Route Map',
     key: 'day7',
     img: 'public/img/day7_frankfurt_arrival_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    badge: '🗺️ Route Map (1★ ➔ 8★)'
   },
   'Day 8': {
     url: 'public/maps/day8_frankfurt_temple_map.html',
-    title: 'Day 8 · Frankfurt Museumsufer &amp; Temple Route Map',
+    title: 'Day 8 · Frankfurt Palmengarten, Museumsufer &amp; Temple Route Map',
     key: 'day8',
     img: 'public/img/day8_frankfurt_temple_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 7★)'
+    badge: '🗺️ Route Map (1★ ➔ 8★)'
   },
   'Day 9': {
     url: 'public/maps/day9_colmar_strasbourg_map.html',
@@ -4196,7 +4211,8 @@ const locationMapsOverrides = {
   'Albert Cuyp Markt (Amsterdam)': 'Albert Cuyp Markt, Amsterdam, Netherlands',
   'Anne Frank House (Amsterdam)': 'Anne Frank House, Amsterdam, Netherlands',
   'The Hague Netherlands Temple (Osylaan 2, Zoetermeer)': 'The Hague Netherlands Temple, Osylaan 2, 2722 CV Zoetermeer, Netherlands',
-  'DB ICE 123 Train (Amsterdam ➔ Köln Hbf)': 'Köln Hauptbahnhof, Cologne, Germany',
+  'Amsterdam Sloterdijk (FlixBus 011 · Zone 1)': 'Amsterdam Sloterdijk, Piarcoplein, 1043 DW Amsterdam, Netherlands',
+  'Düsseldorf Central Bus Station (Worringer Str. 140) & RE 1/5 to Köln Hbf': 'Worringer Straße 140, 40210 Düsseldorf, Germany',
   'Room in Cologne (Brucknerstraße 3, Lindenthal)': 'Brucknerstraße 3, 50931 Cologne, Germany',
   'Old Town Cologne 1922 e.V.': 'Alter Markt, Cologne, Germany',
   'Sunday Worship (Cologne)': 'The Church of Jesus Christ of Latter-day Saints, Cologne, Germany',
@@ -4206,7 +4222,8 @@ const locationMapsOverrides = {
   'Classic Remise Düsseldorf (Optional)': 'Classic Remise Düsseldorf, Germany',
   'Rheinuferpromenade & Altstadt Markets': 'Rheinuferpromenade, Düsseldorf, Germany',
   'Little Tokyo Düsseldorf (Immermannstraße)': 'Immermannstraße, Düsseldorf, Germany',
-  'DB ICE Train (Köln ➔ Frankfurt Hbf)': 'Frankfurt (Main) Hauptbahnhof, Germany',
+  'Cologne Airport CGN (Terminal 2 · FlixBus X68)': 'Busbahnhof Flughafen Köln Bonn Terminal 2, 51147 Cologne, Germany',
+  'Frankfurt Central Station (FlixBus X68 · Stuttgarter Str. 26)': 'Stuttgarter Straße 26, 60329 Frankfurt am Main, Germany',
   'Premier Inn Frankfurt City Centre': 'Premier Inn Frankfurt City Centre, Frankfurt am Main, Germany',
   'Premier Inn Frankfurt': 'Premier Inn Frankfurt City Centre, Frankfurt am Main, Germany',
   'New Old Town (Neue Altstadt)': 'Neue Altstadt, Frankfurt am Main, Germany',
