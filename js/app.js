@@ -733,9 +733,9 @@ const tripCalendarData = {
     country: 'Germany',
     countryClass: 'country-de',
     flag: '🇩🇪',
-    city: 'Düsseldorf & Cologne (Airbnb Base)',
-    title: 'FlixBus 011 to Düsseldorf, RE Train to Cologne & Kölner Dom',
-    summary: 'FlixBus Route 011 from Amsterdam Sloterdijk (07:45 AM ➔ 10:55 AM Düsseldorf ZOB · Ref: 340 359 5705 · Seats 11A/11B), direct DB RE 1/5 train to Köln Hbf, check into Airbnb (Brucknerstraße 3, 50931 Lindenthal · Night 1 of 2), booked Kölner Dom (Ref: DZBKKWSTJ2CR), Hohenzollern Bridge, KölnTriangle sunset deck & Alter Markt Christmas markets.',
+    city: 'Düsseldorf ➔ Cologne Base',
+    title: 'FlixBus 011 to Düsseldorf, Benrath, Markets & Little Tokyo ➔ Cologne',
+    summary: 'FlixBus Route 011 from Amsterdam Sloterdijk (07:45 AM ➔ 10:55 AM Düsseldorf ZOB · Ref: 340 359 5705 · Seats 11A/11B), drop bags in Düsseldorf Hbf lockers, explore Schlosspark Benrath, optional Classic Remise, Königsallee & Altstadt Christmas markets, Little Tokyo ramen, then evening DB RE 1/5 to Köln Hbf & Cologne Airbnb check-in (Night 1 of 2).',
     destIndex: 2,
     tableDayId: 'Day-5'
   },
@@ -748,9 +748,9 @@ const tripCalendarData = {
     country: 'Germany',
     countryClass: 'country-de',
     flag: '🇩🇪',
-    city: 'Cologne & Düsseldorf',
-    title: 'Sunday Worship, Flora Glasshouses & Düsseldorf Little Tokyo',
-    summary: 'Cologne Sunday worship, free Flora tropical botanical glasshouses, direct RE 1/5 train to Düsseldorf-Benrath (Schlosspark Benrath first, optional Classic Remise, Altstadt Christmas markets & U78/U79 to Little Tokyo ramen), return to Cologne Airbnb (Night 2 of 2).',
+    city: 'Cologne (Full City Day)',
+    title: 'Sunday Worship, Flora Glasshouses, Kölner Dom & Rhine Markets',
+    summary: '100% Cologne local day (no extra rail to Düsseldorf!): Sunday worship, free Flora tropical botanical glasshouses, Kölner Dom at 13:30 Sunday tourist opening (request moving Ref DZBKKWSTJ2CR via tickets@koelner-dom.de, or Mon AM backup), Hohenzollern Bridge, KölnTriangle sunset deck, KVB Tram 1/7/9 to Rheinauhafen & Alter Markt Christmas markets (Night 2 of 2).',
     destIndex: 2,
     tableDayId: 'Day-6'
   },
@@ -2247,14 +2247,14 @@ const itineraryData = [
       "high": "10°",
       "low": "4°C",
       "cond": "Cloudy with light rain",
-      "note": "07:45 coach · rain shell for market",
+      "note": "07:45 coach · rain shell for markets",
       "tone": "rain",
-      "city": "Cologne",
-      "url": "https://www.accuweather.com/en/de/cologne/168538/december-weather/168538"
+      "city": "Düsseldorf",
+      "url": "https://www.accuweather.com/en/de/dusseldorf/162483/december-weather/162483"
     },
     "badgeClass": "badge-de",
     "cardHighlight": "highlight-de",
-    "title": "FlixBus 011 to Düsseldorf, RE Train to Cologne & Rhine River Christmas Markets",
+    "title": "FlixBus 011 to Düsseldorf, Benrath Palace, Altstadt Markets & Little Tokyo ➔ Cologne",
     "locations": [
       {
         "name": "Amsterdam Hostel Leidseplein",
@@ -2271,10 +2271,45 @@ const itineraryData = [
         ]
       },
       {
-        "name": "Düsseldorf Central Bus Station (Worringer Str. 140) & RE 1/5 to Köln Hbf",
+        "name": "Düsseldorf Central Bus Station (Worringer Str. 140) & Hbf Lockers",
         "coords": [
           51.2229,
           6.7945
+        ]
+      },
+      {
+        "name": "Schlosspark Benrath",
+        "coords": [
+          51.1581,
+          6.86687
+        ]
+      },
+      {
+        "name": "Classic Remise Düsseldorf (Optional)",
+        "coords": [
+          51.19503,
+          6.82381
+        ]
+      },
+      {
+        "name": "Rheinuferpromenade & Altstadt Markets",
+        "coords": [
+          51.22849,
+          6.77056
+        ]
+      },
+      {
+        "name": "Little Tokyo Düsseldorf (Immermannstraße)",
+        "coords": [
+          51.22374,
+          6.78803
+        ]
+      },
+      {
+        "name": "DB Regional Express (Düsseldorf Hbf ➔ Köln Hbf)",
+        "coords": [
+          51.2198,
+          6.7944
         ]
       },
       {
@@ -2282,6 +2317,68 @@ const itineraryData = [
         "coords": [
           50.9348,
           6.9205
+        ]
+      }
+    ],
+    "activities": [
+      "• Check out of <u>Amsterdam Hostel Leidseplein</u> by 06:55 AM; ride direct <u>GVB Tram 19</u> (~20 min, tap OVpay) to <u>Amsterdam Sloterdijk</u> and follow \"Hatostraat\" signs to <u>Platform Zone 1 (Piarcoplein)</u> by 07:30 AM.",
+      "• Board confirmed <u>FlixBus Route 011</u> (07:45 AM – 10:55 AM · 3h 10m · Booking Ref: <b>340 359 5705</b> · Seats <b>11A &amp; 11B</b> · AUD $82.96 Paid) direct to <u>Düsseldorf Central Bus Station (Worringer Straße 140, Platform 1–8)</u>.",
+      "• Flat 6-min walk (550m) to <u>Düsseldorf Hbf</u> to store suitcases in <u>DB station luggage lockers</u> (~€4–6/locker), focusing today on Düsseldorf while you're already here and eliminating a round-trip train tomorrow!",
+      "• Hop on direct <u>DB RE 1 / RE 5</u> or <u>S-Bahn S6</u> from <u>Düsseldorf Hbf</u> (10–14 min) to <u>Düsseldorf-Benrath</u> for <u>Schlosspark Benrath</u> pink baroque palace &amp; mirror pond (11:45 AM; flat 200m walk in peak daylight).",
+      "• Optional stop via <u>S-Bahn S6</u> (10 min): <u>Classic Remise Düsseldorf</u> historic locomotive roundhouse &amp; vintage cars (13:45 PM; skip if feet prefer extra rest).",
+      "• <u>S-Bahn / U-Bahn</u> into central Düsseldorf for <u>Königsallee</u> canal &amp; <u>Rheinuferpromenade</u> / <u>7 Themed Altstadt Christmas Markets</u> at twilight (15:30 PM).",
+      "• Ride <u>U-Bahn U78/U79</u> (2 stops from <u>Heinrich-Heine-Allee</u> to <u>Oststraße</u>) straight to <u>Little Tokyo Düsseldorf</u> along <u>Immermannstraße</u> for authentic ramen (17:45 PM), then 5-min walk to <u>Düsseldorf Hbf</u> to collect bags.",
+      "• Board direct <u>DB Regional Express (RE 1 / RE 5)</u> from <u>Düsseldorf Hbf</u> (~19:15 PM, 30–35 min) to <u>Köln Hbf</u>, then <u>KVB Stadtbahn 1/7</u> to <u>Room in Cologne</u> (<u>Brucknerstraße 3</u>, Lindenthal) for evening check-in (notify host Ina ahead)."
+    ],
+    "stayTitle": "Airbnb: Room in Cologne (Hosted by Ina)",
+    "stayDesc": "Brucknerstraße 3, 50931 Cologne (Lindenthal) · Evening check-in (from 13:00; notify host Ina) · Night 1 of 2",
+    "transitInfo": "🚌 FlixBus 011 (07:45–10:55 · Ref 340 359 5705 · Paid) + 🚆 Düsseldorf S6/U78 + 🚆 DB RE 1/5 (Düsseldorf ➔ Köln) + 🚋 KVB 1/7",
+    "walkInfo": "~5.8 km · Moderate (Zero backtracking! Drop bags at Düsseldorf Hbf lockers + U78/U79 to Little Tokyo)",
+    "keyTip": "Follow \"Hatostraat\" signs to Sloterdijk Zone 1 by 07:30. Exploring Düsseldorf immediately upon arrival saves a full ~€30 Cologne ⇄ Düsseldorf rail round-trip tomorrow! Store bags in Düsseldorf Hbf lockers (~€4–6, card/coins) and message host Ina to confirm evening check-in at Brucknerstraße 3.",
+    "costs": {
+      "sightseeing": "Schlosspark Benrath, Classic Remise, Altstadt Markets, Little Tokyo: Free ($0 AUD)",
+      "transit": "AUD $82.96 (FlixBus 011 Paid) + €3.40 (GVB Tram 19) + ~€15–18 (VRR + RE 1/5 to Köln) + ~€4–6 (Locker)",
+      "stay": "€85.00 / night (€170.00 total 2N)",
+      "transitPay": {
+        "mode": "hybrid",
+        "badge": "🔀 OVpay Tap (NL) + App/Machine (DE)",
+        "apps": "FlixBus App + 9292 (Tram 19) + DB Navigator · Opt: eezy.nrw",
+        "note": "Tap Apple Pay/card (OVpay) on GVB Tram 19 to Sloterdijk. FlixBus 011 is prepaid (show QR). In Germany, there are NO tap-in gates: buy Düsseldorf S6/U78 + RE 1/5 (Düsseldorf ➔ Köln) tickets BEFORE boarding in DB Navigator (Apple Pay), station machines, or eezy.nrw."
+      },
+      "totalHighlight": "Free Sightseeing ($0 AUD)"
+    }
+  },
+  {
+    "day": "Day 6",
+    "date": "20 Dec 2026 (Sun)",
+    "city": "Cologne (Full City Day)",
+    "country": "Germany",
+    "weather": {
+      "icon": "🌥️",
+      "high": "8°",
+      "low": "4°C",
+      "cond": "Mostly cloudy, stray shower",
+      "note": "Warm inside Flora & Kölner Dom",
+      "tone": "cloud",
+      "city": "Cologne",
+      "url": "https://www.accuweather.com/en/de/cologne/168538/december-weather/168538"
+    },
+    "badgeClass": "badge-de",
+    "cardHighlight": "highlight-de",
+    "title": "Sunday Worship, Flora Tropical Glasshouses, Kölner Dom & Rhine Christmas Markets",
+    "locations": [
+      {
+        "name": "Sunday Worship (Cologne)",
+        "coords": [
+          50.938,
+          6.955
+        ]
+      },
+      {
+        "name": "Flora und Botanischer Garten Köln",
+        "coords": [
+          50.95915,
+          6.97235
         ]
       },
       {
@@ -2328,126 +2425,29 @@ const itineraryData = [
       }
     ],
     "activities": [
-      "• Check out of <u>Amsterdam Hostel Leidseplein</u> by 06:55 AM; ride direct <u>GVB Tram 19</u> (~20 min, tap OVpay) to <u>Amsterdam Sloterdijk</u> and follow \"Hatostraat\" signs to <u>Platform Zone 1 (Piarcoplein)</u> by 07:30 AM.",
-      "• Board confirmed <u>FlixBus Route 011</u> (07:45 AM – 10:55 AM · 3h 10m · Booking Ref: <b>340 359 5705</b> · Seats <b>11A &amp; 11B</b> · AUD $82.96 Paid) direct to <u>Düsseldorf Central Bus Station (Worringer Straße 140, Platform 1–8)</u>.",
-      "• Flat 6-min walk (550m) to <u>Düsseldorf Hbf</u>; board direct <u>DB Regional Express (RE 1 / RE 5)</u> (~30–35 min) to <u>Köln Hbf</u>, then <u>KVB Stadtbahn 1/7</u> to <u>Room in Cologne</u> (<u>Brucknerstraße 3</u>, Lindenthal) for 13:00 check-in.",
-      "• <u>Cologne Cathedral (Kölner Dom)</u> (14:00 PM · <b>Booked Ticket Ref: DZBKKWSTJ2CR</b>, valid 10:00–17:45, last tourist entry 17:30): Gothic vaults & Shrine of the Three Kings.",
-      "• Adjacent <u>Museum Ludwig</u> exterior & flat walk across <u>Hohenzollern Bridge</u> love locks (0.8 km) to <u>Cologne Triangle (KölnTriangle)</u> 103m sunset deck.",
-      "• Ride <u>KVB Tram 1/7/9</u> (1 stop from <u>Bf Deutz/Messe</u> to <u>Heumarkt</u>; saves 2.0 km Rhine return walk) to <u>Rheinauhafen Waterfront Promenade</u> & <u>Chocolate Museum peninsula</u> exterior.",
-      "• Short stroll (400m) to <u>Old Town Cologne (Altstadt)</u> & <u>Heinzels Wintermärchen Christmas Market</u> at <u>Alter Markt</u>, then <u>KVB Stadtbahn 1/7</u> back to Lindenthal."
-    ],
-    "stayTitle": "Airbnb: Room in Cologne (Hosted by Ina)",
-    "stayDesc": "Brucknerstraße 3, 50931 Cologne (Lindenthal) · Check-in 1:00 PM (13:00) / Checkout 1:00 PM · Night 1 of 2",
-    "transitInfo": "🚌 FlixBus 011 (07:45–10:55 · Ref 340 359 5705 · AUD $82.96 Paid) + 🚆 DB RE 1/5 (Düsseldorf ➔ Köln) + 🚋 KVB 24h Ticket (€9.00)",
-    "walkInfo": "~6.0 km · Moderate (6-min flat walk Düsseldorf ZOB ➔ Hbf + KVB Tram 1/7/9 Rhine return saves 2.0 km)",
-    "keyTip": "At Amsterdam Sloterdijk, follow \"Hatostraat\" signs to Platform Zone 1 (Piarcoplein) 15 min before 07:45 boarding. Cologne Cathedral ticket (Ref: DZBKKWSTJ2CR · €12.00) is valid 10:00–17:45 on 19.12.2026 (last tourist entry 17:30); skip the 533 spire stairs since KölnTriangle has a fast elevator to 103m.",
-    "costs": {
-      "sightseeing": "Cologne Cathedral: €12.00 (Booked · DZBKKWSTJ2CR) · KölnTriangle: €5.00 · Rheinauhafen: Free",
-      "transit": "AUD $82.96 (FlixBus 011 Paid) + €3.40 (GVB Tram 19) + ~€13–15 (RE 1/5) + €9.00 (KVB 24h)",
-      "stay": "€85.00 / night (€170.00 total 2N)",
-      "transitPay": {
-        "mode": "hybrid",
-        "badge": "🔀 OVpay Tap (NL) + App/Machine (DE)",
-        "apps": "FlixBus App + 9292 (Tram 19) + DB Navigator / KVB App",
-        "note": "Tap Apple Pay/card (OVpay) on GVB Tram 19 to Sloterdijk. FlixBus 011 is prepaid (show QR). In Germany, there are NO tap-in gates: buy Düsseldorf ➔ Köln RE 1/5 (or eezy.nrw) and Cologne KVB/VRS 24h tickets BEFORE boarding via DB Navigator (Apple Pay), KVB app, or station machines."
-      },
-      "totalHighlight": "Paid Sightseeing: ~A$29 AUD (€17 · €12 Prepaid)"
-    }
-  },
-  {
-    "day": "Day 6",
-    "date": "20 Dec 2026 (Sun)",
-    "city": "Cologne & Düsseldorf",
-    "country": "Germany",
-    "weather": {
-      "icon": "🌥️",
-      "high": "8°",
-      "low": "4°C",
-      "cond": "Mostly cloudy, stray shower",
-      "note": "Warm inside Flora glasshouses",
-      "tone": "cloud",
-      "city": "Düsseldorf / CGN",
-      "url": "https://www.accuweather.com/en/de/dusseldorf/162483/december-weather/162483"
-    },
-    "badgeClass": "badge-de",
-    "cardHighlight": "highlight-de",
-    "title": "Sunday Worship, Flora Tropical Glasshouses & Düsseldorf Little Tokyo",
-    "locations": [
-      {
-        "name": "Sunday Worship (Cologne)",
-        "coords": [
-          50.938,
-          6.955
-        ]
-      },
-      {
-        "name": "Flora und Botanischer Garten Köln",
-        "coords": [
-          50.95915,
-          6.97235
-        ]
-      },
-      {
-        "name": "DB Regional Express (Köln Hbf ➔ Düsseldorf-Benrath)",
-        "coords": [
-          51.1614,
-          6.8794
-        ]
-      },
-      {
-        "name": "Schlosspark Benrath",
-        "coords": [
-          51.1581,
-          6.86687
-        ]
-      },
-      {
-        "name": "Classic Remise Düsseldorf (Optional)",
-        "coords": [
-          51.19503,
-          6.82381
-        ]
-      },
-      {
-        "name": "Rheinuferpromenade & Altstadt Markets",
-        "coords": [
-          51.22849,
-          6.77056
-        ]
-      },
-      {
-        "name": "Little Tokyo Düsseldorf (Immermannstraße)",
-        "coords": [
-          51.22374,
-          6.78803
-        ]
-      }
-    ],
-    "activities": [
       "• Morning church worship services in central <u>Cologne</u> (09:30 AM).",
-      "• <u>KVB Stadtbahn 18</u> to <u>Flora und Botanischer Garten Köln</u> year-round heated tropical glasshouses & camellia house (10:45 AM; free).",
-      "• <u>DB Regional Express (RE 1 / RE 5)</u> from <u>Köln Hbf</u> (12:15 PM) direct to <u>Düsseldorf-Benrath</u> (21 min; eliminates 15 km backtracking from Düsseldorf Hbf).",
-      "• <u>Schlosspark Benrath</u> pink baroque palace & mirror pond (12:45 PM; flat 200m walk from station in peak daylight).",
-      "• Optional stop via <u>S-Bahn S6</u> (10 min): <u>Classic Remise Düsseldorf</u> historic locomotive roundhouse & vintage cars (14:15 PM; skip if feet prefer extra rest).",
-      "• <u>S-Bahn / U-Bahn</u> into central Düsseldorf for <u>Königsallee</u> canal & <u>Rheinuferpromenade</u> / <u>Altstadt Christmas Markets</u> at twilight (15:45 PM).",
-      "• Hop on <u>U-Bahn U78/U79</u> (2 stops from <u>Heinrich-Heine-Allee</u> to <u>Oststraße</u>) straight to <u>Little Tokyo Düsseldorf</u> along <u>Immermannstraße</u> for authentic ramen (18:00 PM), then 5-min walk to <u>Düsseldorf Hbf</u> for RE return."
+      "• <u>KVB Stadtbahn 18</u> to <u>Flora und Botanischer Garten Köln</u> year-round heated tropical glasshouses &amp; camellia house (10:45 AM; free), followed by relaxed lunch near central Cologne.",
+      "• <u>Cologne Cathedral (Kölner Dom)</u> (13:30 PM · Sunday tourist hours 13:30–16:30, last entry 16:15 · Request shifting Ref <b>DZBKKWSTJ2CR</b> via <b>tickets@koelner-dom.de</b> or Mon 21 Dec AM backup 10:00–17:45): Gothic vaults &amp; Shrine of the Three Kings.",
+      "• Adjacent <u>Museum Ludwig</u> exterior &amp; flat walk across <u>Hohenzollern Bridge</u> love locks (0.8 km) to <u>Cologne Triangle (KölnTriangle)</u> 103m sunset deck.",
+      "• Ride <u>KVB Tram 1/7/9</u> (1 stop from <u>Bf Deutz/Messe</u> to <u>Heumarkt</u>; saves 2.0 km Rhine return walk) to <u>Rheinauhafen Waterfront Promenade</u> &amp; <u>Chocolate Museum peninsula</u> exterior.",
+      "• Short stroll (400m) to <u>Old Town Cologne (Altstadt)</u> &amp; <u>Heinzels Wintermärchen Christmas Market</u> at <u>Alter Markt</u>, then <u>KVB Stadtbahn 1/7</u> back to <u>Room in Cologne</u> (Night 2 of 2)."
     ],
     "stayTitle": "Airbnb: Room in Cologne (Hosted by Ina)",
     "stayDesc": "Brucknerstraße 3, 50931 Cologne (Lindenthal) · Night 2 of 2",
-    "transitInfo": "🚆 DB RE 1/5 (Köln Hbf ➔ Düsseldorf-Benrath, 21 min) + S6 & U-Bahn U78/U79",
-    "walkInfo": "~5.8 km · Moderate (RE 1/5 direct to Benrath first + U78/U79 to Little Tokyo; cut from ~12.5 km)",
-    "keyTip": "Alighting RE 1/5 directly at Düsseldorf-Benrath BEFORE Düsseldorf Hbf saves 15 km of rail backtracking and puts you 200m from the pink palace in bright midday light. Classic Remise is optional if you want an even easier foot day.",
+    "transitInfo": "🚋 Cologne KVB 24h Ticket (€9.00 · Stadtbahn Lines 1, 7, 9 & 18 — zero inter-city rail today!)",
+    "walkInfo": "~5.5 km · Moderate (100% Cologne local day; KVB Tram 1/7/9 Rhine return saves 2.0 km after KölnTriangle)",
+    "keyTip": "Sunday tourist entry at Cologne Cathedral is 13:30–16:30 (last entry 16:15) after morning masses—email tickets@koelner-dom.de to ask about shifting Ref DZBKKWSTJ2CR (or buy €12 Sunday/Monday entry; Mon 21 Dec 10:00–17:45 before 13:00 checkout is also open). Skip the 533 spire stairs since KölnTriangle has a fast elevator to 103m.",
     "costs": {
-      "sightseeing": "Flora Glasshouses, Classic Remise, Benrath, Markets: Free ($0 AUD)",
-      "transit": "€15.00 (Regional Return / VRS-VRR Ticket)",
+      "sightseeing": "Cologne Cathedral: €12.00 (Ref DZBKKWSTJ2CR — request shift to 20 Dec) · KölnTriangle: €5.00 · Flora & Rheinauhafen: Free",
+      "transit": "€9.00 (Cologne KVB 24h Ticket — saves €15+ regional rail!)",
       "stay": "€85.00 / night (Night 2 of 2)",
       "transitPay": {
         "mode": "app",
         "badge": "📱 No Gate Tap · App / Machine",
-        "apps": "DB Navigator (RE 1/5 + S6/U78) · Opt: eezy.nrw",
-        "note": "No direct card tap on German trains/trams. Buy your VRS/VRR & RE 1/5 ticket BEFORE boarding in DB Navigator app (Apple Pay) or station machines (card/Apple Pay). Optional: eezy.nrw app check-in/out (linked credit card/PayPal)."
+        "apps": "DB Navigator (KVB tickets) + KVB App",
+        "note": "100% local Cologne transit today (zero regional train to Düsseldorf needed!). Cologne KVB trams have NO tap-in card gates (proof-of-payment): buy a KVB/VRS 24h ticket (€9.00) BEFORE boarding via DB Navigator or KVB app (Apple Pay) or station machines."
       },
-      "totalHighlight": "Free Sightseeing ($0 AUD)"
+      "totalHighlight": "Paid Sightseeing: ~A$29 AUD (€17 · Cathedral €12 + Triangle €5)"
     }
   },
   {
@@ -4078,17 +4078,17 @@ const dayMapConfigs = {
   },
   'Day 5': {
     url: 'public/maps/day5_cologne_arrival_map.html',
-    title: 'Day 5 · Amsterdam ➔ Düsseldorf FlixBus 011 &amp; Cologne Cathedral Route Map',
+    title: 'Day 5 · Amsterdam ➔ Düsseldorf Full Day (FlixBus 011, Benrath &amp; Little Tokyo) ➔ Cologne Route Map',
     key: 'day5',
-    img: 'public/img/day5_cologne_arrival_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 10★)'
+    img: 'public/img/day6_dusseldorf_cologne_map.png',
+    badge: '🗺️ Route Map (1★ ➔ 9★)'
   },
   'Day 6': {
     url: 'public/maps/day6_dusseldorf_cologne_map.html',
-    title: 'Day 6 · Flora Glasshouses, Benrath &amp; Little Tokyo Route Map',
+    title: 'Day 6 · Full Cologne Day: Worship, Flora Glasshouses, Kölner Dom &amp; Markets Route Map',
     key: 'day6',
-    img: 'public/img/day6_dusseldorf_cologne_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 7★)'
+    img: 'public/img/day5_cologne_arrival_map.png',
+    badge: '🗺️ Route Map (1★ ➔ 8★)'
   },
   'Day 7': {
     url: 'public/maps/day7_frankfurt_arrival_map.html',
@@ -4212,7 +4212,8 @@ const locationMapsOverrides = {
   'Anne Frank House (Amsterdam)': 'Anne Frank House, Amsterdam, Netherlands',
   'The Hague Netherlands Temple (Osylaan 2, Zoetermeer)': 'The Hague Netherlands Temple, Osylaan 2, 2722 CV Zoetermeer, Netherlands',
   'Amsterdam Sloterdijk (FlixBus 011 · Zone 1)': 'Amsterdam Sloterdijk, Piarcoplein, 1043 DW Amsterdam, Netherlands',
-  'Düsseldorf Central Bus Station (Worringer Str. 140) & RE 1/5 to Köln Hbf': 'Worringer Straße 140, 40210 Düsseldorf, Germany',
+  'Düsseldorf Central Bus Station (Worringer Str. 140) & Hbf Lockers': 'Worringer Straße 140, 40210 Düsseldorf, Germany',
+  'DB Regional Express (Düsseldorf Hbf ➔ Köln Hbf)': 'Düsseldorf Hauptbahnhof, Düsseldorf, Germany',
   'Room in Cologne (Brucknerstraße 3, Lindenthal)': 'Brucknerstraße 3, 50931 Cologne, Germany',
   'Old Town Cologne 1922 e.V.': 'Alter Markt, Cologne, Germany',
   'Sunday Worship (Cologne)': 'The Church of Jesus Christ of Latter-day Saints, Cologne, Germany',

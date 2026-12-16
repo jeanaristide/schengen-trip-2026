@@ -627,231 +627,9 @@ window.galleryData = [
     "country": "Germany",
     "countryFilter": "germany",
     "badgeClass": "badge-de",
-    "title": "FlixBus 011 to Düsseldorf & RE Train to Cologne: Kölner Dom (Booked) & Rheinauhafen",
-    "stay": "Airbnb: Room in Cologne (Brucknerstraße 3, Hosted by Ina · Night 1 of 2)",
-    "transit": "🚌 FlixBus 011 Amsterdam Sloterdijk ➔ Düsseldorf (07:45–10:55 · Ref: 340 359 5705) + 🚆 DB RE 1/5 to Köln Hbf",
-    "coords": [
-      50.9413,
-      6.9583
-    ],
-    "sights": [
-      {
-        "name": "Cologne Cathedral (Kölner Dom)",
-        "category": "⛪ UNESCO Gothic Masterpiece",
-        "time": "Afternoon (14:00 – 15:15 · Booked)",
-        "location": "Domkloster 4, Cologne",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "admission": "€12.00 (~A$20 AUD · Booked Ref: DZBKKWSTJ2CR)",
-        "isPaid": true,
-        "hours": "Tourist Hours: 10:00–17:45 Mon–Sat (Booked 19.12.2026 · Last entry 17:30)",
-        "desc": "Germany's most visited architectural landmark: a colossal High Gothic twin-spire cathedral (157m tall) towering immediately over Cologne central station and the Rhine River.",
-        "mapsQuery": "Cologne Cathedral",
-        "coords": [
-          50.9413,
-          6.9583
-        ],
-        "aliases": [
-          "cologne cathedral",
-          "kölner dom",
-          "dom",
-          "domkloster"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral (Kölner Dom) - Featured Landmark View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-02.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral (Kölner Dom) - Wide-Angle Perspective"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Cologne_cathedrale_vue_sud.jpg/1280px-Cologne_cathedrale_vue_sud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral (Kölner Dom) - Architectural Detail"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cologne_Germany_Exterior-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral (Kölner Dom) - Atmospheric Angle"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cologne_Germany_Cologne-Cathedral-West-Facade-01.jpg/1280px-Cologne_Germany_Cologne-Cathedral-West-Facade-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral (Kölner Dom) - Alternate Vantage Point"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-02.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Cologne_cathedrale_vue_sud.jpg/1280px-Cologne_cathedrale_vue_sud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cologne_Germany_Exterior-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cologne_Germany_Cologne-Cathedral-West-Facade-01.jpg/1280px-Cologne_Germany_Cologne-Cathedral-West-Facade-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        ]
-      },
-      {
-        "name": "Hohenzollern Bridge (Hohenzollernbrücke)",
-        "category": "🌉 Historic Rail Bridge & Love Locks",
-        "time": "Afternoon (15:00 – 15:30)",
-        "location": "Hohenzollernbrücke, Cologne",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg/1280px-Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "admission": "Free ($0 AUD)",
-        "isPaid": false,
-        "hours": "Open 24/7",
-        "desc": "Iconic three-arch steel railway bridge crossing the Rhine River, renowned for hundreds of thousands of colorful padlocks placed by lovers.",
-        "mapsQuery": "Hohenzollern Bridge Cologne",
-        "coords": [
-          50.9416,
-          6.9658
-        ],
-        "aliases": [
-          "hohenzollern",
-          "hohenzollern bridge",
-          "hohenzollernbrücke",
-          "love locks"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg/1280px-Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Featured Landmark View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1877.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Wide-Angle Perspective"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1878.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Architectural Detail"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1879.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Atmospheric Angle"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1880.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Alternate Vantage Point"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg/1280px-Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1877.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1878.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1879.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1880.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        ]
-      },
-      {
-        "name": "Lindt Chocolate Museum (Schokoladenmuseum)",
-        "category": "🍫 Immersive Cultural Museum",
-        "time": "Afternoon (15:30 – 17:30)",
-        "location": "Am Schokoladenmuseum 1a, Cologne",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stollwerck-Imhoff-Schokoladenmuseum.JPG/1280px-Stollwerck-Imhoff-Schokoladenmuseum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "admission": "Free ($0 AUD) · Historic Rhine Peninsula & Harbor Facade",
-        "isPaid": false,
-        "hours": "Open Daily 10:00–18:00 (Dec Festive Season)",
-        "desc": "Fascinating museum situated on a Rhine peninsula exploring 5,000 years of cocoa history, complete with a working glass tropical conservatory and a 3-meter golden chocolate fountain.",
-        "mapsQuery": "Chocolate Museum Cologne",
-        "coords": [
-          50.9322,
-          6.9644
-        ],
-        "aliases": [
-          "chocolate museum",
-          "schokoladenmuseum",
-          "lindt"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stollwerck-Imhoff-Schokoladenmuseum.JPG/1280px-Stollwerck-Imhoff-Schokoladenmuseum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Featured Landmark View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Rheinauhafen_K%C3%B6ln_-_Malakow-Turm_und_Schokoladenmuseum.jpg/1280px-Rheinauhafen_K%C3%B6ln_-_Malakow-Turm_und_Schokoladenmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Wide-Angle Perspective"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Rheinauhafen_K%C3%B6ln_-_Drehbr%C3%BCcke_und_Schokoladenmuseum.jpg/1280px-Rheinauhafen_K%C3%B6ln_-_Drehbr%C3%BCcke_und_Schokoladenmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Architectural Detail"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hafenzollamt_K%C3%B6ln_-_Schokoladenmuseum-3075.jpg/1280px-Hafenzollamt_K%C3%B6ln_-_Schokoladenmuseum-3075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Atmospheric Angle"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/K%C3%B6ln%2C_Rhein_--_2014_--_1825.jpg/1280px-K%C3%B6ln%2C_Rhein_--_2014_--_1825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Alternate Vantage Point"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stollwerck-Imhoff-Schokoladenmuseum.JPG/1280px-Stollwerck-Imhoff-Schokoladenmuseum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Rheinauhafen_K%C3%B6ln_-_Malakow-Turm_und_Schokoladenmuseum.jpg/1280px-Rheinauhafen_K%C3%B6ln_-_Malakow-Turm_und_Schokoladenmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Rheinauhafen_K%C3%B6ln_-_Drehbr%C3%BCcke_und_Schokoladenmuseum.jpg/1280px-Rheinauhafen_K%C3%B6ln_-_Drehbr%C3%BCcke_und_Schokoladenmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hafenzollamt_K%C3%B6ln_-_Schokoladenmuseum-3075.jpg/1280px-Hafenzollamt_K%C3%B6ln_-_Schokoladenmuseum-3075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/K%C3%B6ln%2C_Rhein_--_2014_--_1825.jpg/1280px-K%C3%B6ln%2C_Rhein_--_2014_--_1825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        ]
-      },
-      {
-        "name": "Cologne Cathedral Christmas Market (Roncalliplatz)",
-        "category": "🎄 Fairytale Christmas Market",
-        "time": "Evening (17:30 – 21:00)",
-        "location": "Roncalliplatz, Cologne",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Weihnachtsmarkt_Dom_2011_2.jpg/1280px-Weihnachtsmarkt_Dom_2011_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "admission": "Free entry ($0 AUD)",
-        "isPaid": false,
-        "hours": "Open Daily 11:00–21:00 (Until 23 Dec)",
-        "desc": "Magical Christmas market beneath the towering south facade of Kölner Dom, centered around a 25-meter Nordmann fir draped under a glittering canopy of 50,000 starry lights.",
-        "mapsQuery": "Weihnachtsmarkt am Kölner Dom",
-        "coords": [
-          50.9405,
-          6.958
-        ],
-        "aliases": [
-          "cologne cathedral christmas market",
-          "roncalliplatz",
-          "weihnachtsmarkt am kölner dom",
-          "alter markt",
-          "heinzels wintermärchen"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Weihnachtsmarkt_Dom_2011_2.jpg/1280px-Weihnachtsmarkt_Dom_2011_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Featured Landmark View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Weihnachtsmarkt_Dom_2011_1.jpg/1280px-Weihnachtsmarkt_Dom_2011_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Wide-Angle Perspective"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Weihnachtsmarkt_am_K%C3%B6lner_Dom.jpg/1280px-Weihnachtsmarkt_am_K%C3%B6lner_Dom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Architectural Detail"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2025-11-30-Weihnachtsmarkt_Dom-060156.jpg/1280px-2025-11-30-Weihnachtsmarkt_Dom-060156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Atmospheric Angle"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dom-Hotel_K%C3%B6ln%2C_entkernt%2C_im_Wiederaufbau_-_Luftaufnahme-0268.jpg/1280px-Dom-Hotel_K%C3%B6ln%2C_entkernt%2C_im_Wiederaufbau_-_Luftaufnahme-0268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Alternate Vantage Point"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Weihnachtsmarkt_Dom_2011_2.jpg/1280px-Weihnachtsmarkt_Dom_2011_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Weihnachtsmarkt_Dom_2011_1.jpg/1280px-Weihnachtsmarkt_Dom_2011_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Weihnachtsmarkt_am_K%C3%B6lner_Dom.jpg/1280px-Weihnachtsmarkt_am_K%C3%B6lner_Dom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2025-11-30-Weihnachtsmarkt_Dom-060156.jpg/1280px-2025-11-30-Weihnachtsmarkt_Dom-060156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dom-Hotel_K%C3%B6ln%2C_entkernt%2C_im_Wiederaufbau_-_Luftaufnahme-0268.jpg/1280px-Dom-Hotel_K%C3%B6ln%2C_entkernt%2C_im_Wiederaufbau_-_Luftaufnahme-0268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-        ]
-      }
-    ]
-  },
-  {
-    "dayNum": 6,
-    "day": "Day 6",
-    "date": "20 Dec 2026",
-    "city": "Cologne & Düsseldorf",
-    "country": "Germany",
-    "countryFilter": "germany",
-    "badgeClass": "badge-de",
-    "title": "Sunday Worship, Cologne Flora Glasshouses & Düsseldorf Highlights",
-    "stay": "Airbnb: Room in Cologne (Brucknerstraße 3, Hosted by Ina · Night 2 of 2)",
-    "transit": "🚆 DB Regional Express Köln Hbf ➔ Düsseldorf Hbf (25 mins)",
+    "title": "FlixBus 011 to Düsseldorf: Benrath, Altstadt Markets & Little Tokyo ➔ Cologne",
+    "stay": "Airbnb: Room in Cologne (Brucknerstraße 3, Hosted by Ina · Evening Check-in · Night 1 of 2)",
+    "transit": "🚌 FlixBus 011 Amsterdam Sloterdijk ➔ Düsseldorf (07:45–10:55 · Ref: 340 359 5705) + 🚆 Evening DB RE 1/5 to Köln Hbf",
     "coords": [
       51.2277,
       6.7735
@@ -1065,6 +843,228 @@ window.galleryData = [
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/D%C3%BCsseldorf%2C_Immermannstra%C3%9Fe%2C_Immermann-Tower_%28Dommel-Hochhaus%29_%283%29.jpg/1280px-D%C3%BCsseldorf%2C_Immermannstra%C3%9Fe%2C_Immermann-Tower_%28Dommel-Hochhaus%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/D%C3%BCsseldorf%2C_Deutsch-Japanisches_Center%2C_Eingang_Immermannstra%C3%9Fe_43%2C_2014_%283%29.jpg/1280px-D%C3%BCsseldorf%2C_Deutsch-Japanisches_Center%2C_Eingang_Immermannstra%C3%9Fe_43%2C_2014_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/D%C3%BCsseldorf%2C_Immermannstra%C3%9Fe%2C_Juli_2018.jpg/1280px-D%C3%BCsseldorf%2C_Immermannstra%C3%9Fe%2C_Juli_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        ]
+      }
+    ]
+  },
+  {
+    "dayNum": 6,
+    "day": "Day 6",
+    "date": "20 Dec 2026",
+    "city": "Cologne (Full City Day)",
+    "country": "Germany",
+    "countryFilter": "germany",
+    "badgeClass": "badge-de",
+    "title": "Sunday Worship, Flora Glasshouses, Kölner Dom & Rhine Christmas Markets",
+    "stay": "Airbnb: Room in Cologne (Brucknerstraße 3, Hosted by Ina · Night 2 of 2)",
+    "transit": "🚋 Cologne KVB 24h Ticket (€9.00 · Stadtbahn 1, 7, 9 & 18 — Zero Inter-City Rail)",
+    "coords": [
+      50.9413,
+      6.9583
+    ],
+    "sights": [
+      {
+        "name": "Cologne Cathedral (Kölner Dom)",
+        "category": "⛪ UNESCO Gothic Masterpiece",
+        "time": "Afternoon (13:30 – 14:45 · Sun Tourist Opening)",
+        "location": "Domkloster 4, Cologne",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "admission": "€12.00 (~A$20 AUD · Ref: DZBKKWSTJ2CR — Request Date Shift)",
+        "isPaid": true,
+        "hours": "Sun Tourist Hours: 13:30–16:30 (Last entry 16:15) · Mon: 10:00–17:45",
+        "desc": "Germany's most visited architectural landmark: a colossal High Gothic twin-spire cathedral (157m tall) towering immediately over Cologne central station and the Rhine River.",
+        "mapsQuery": "Cologne Cathedral",
+        "coords": [
+          50.9413,
+          6.9583
+        ],
+        "aliases": [
+          "cologne cathedral",
+          "kölner dom",
+          "dom",
+          "domkloster"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral (Kölner Dom) - Featured Landmark View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-02.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral (Kölner Dom) - Wide-Angle Perspective"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Cologne_cathedrale_vue_sud.jpg/1280px-Cologne_cathedrale_vue_sud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral (Kölner Dom) - Architectural Detail"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cologne_Germany_Exterior-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral (Kölner Dom) - Atmospheric Angle"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cologne_Germany_Cologne-Cathedral-West-Facade-01.jpg/1280px-Cologne_Germany_Cologne-Cathedral-West-Facade-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral (Kölner Dom) - Alternate Vantage Point"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-02.jpg/1280px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Cologne_cathedrale_vue_sud.jpg/1280px-Cologne_cathedrale_vue_sud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cologne_Germany_Exterior-of-Cologne-Cathedral-01.jpg/1280px-Cologne_Germany_Exterior-of-Cologne-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cologne_Germany_Cologne-Cathedral-West-Facade-01.jpg/1280px-Cologne_Germany_Cologne-Cathedral-West-Facade-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        ]
+      },
+      {
+        "name": "Hohenzollern Bridge (Hohenzollernbrücke)",
+        "category": "🌉 Historic Rail Bridge & Love Locks",
+        "time": "Afternoon (15:00 – 15:30)",
+        "location": "Hohenzollernbrücke, Cologne",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg/1280px-Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "admission": "Free ($0 AUD)",
+        "isPaid": false,
+        "hours": "Open 24/7",
+        "desc": "Iconic three-arch steel railway bridge crossing the Rhine River, renowned for hundreds of thousands of colorful padlocks placed by lovers.",
+        "mapsQuery": "Hohenzollern Bridge Cologne",
+        "coords": [
+          50.9416,
+          6.9658
+        ],
+        "aliases": [
+          "hohenzollern",
+          "hohenzollern bridge",
+          "hohenzollernbrücke",
+          "love locks"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg/1280px-Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Featured Landmark View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1877.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Wide-Angle Perspective"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1878.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Architectural Detail"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1879.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Atmospheric Angle"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1880.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Hohenzollern Bridge (Hohenzollernbrücke) - Alternate Vantage Point"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg/1280px-Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1877.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1878.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1879.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1880.jpg/1280px-K%C3%B6ln%2C_Hohenzollernbr%C3%BCcke_--_2014_--_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        ]
+      },
+      {
+        "name": "Lindt Chocolate Museum (Schokoladenmuseum)",
+        "category": "🍫 Immersive Cultural Museum",
+        "time": "Afternoon (15:30 – 17:30)",
+        "location": "Am Schokoladenmuseum 1a, Cologne",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stollwerck-Imhoff-Schokoladenmuseum.JPG/1280px-Stollwerck-Imhoff-Schokoladenmuseum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "admission": "Free ($0 AUD) · Historic Rhine Peninsula & Harbor Facade",
+        "isPaid": false,
+        "hours": "Open Daily 10:00–18:00 (Dec Festive Season)",
+        "desc": "Fascinating museum situated on a Rhine peninsula exploring 5,000 years of cocoa history, complete with a working glass tropical conservatory and a 3-meter golden chocolate fountain.",
+        "mapsQuery": "Chocolate Museum Cologne",
+        "coords": [
+          50.9322,
+          6.9644
+        ],
+        "aliases": [
+          "chocolate museum",
+          "schokoladenmuseum",
+          "lindt"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stollwerck-Imhoff-Schokoladenmuseum.JPG/1280px-Stollwerck-Imhoff-Schokoladenmuseum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Featured Landmark View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Rheinauhafen_K%C3%B6ln_-_Malakow-Turm_und_Schokoladenmuseum.jpg/1280px-Rheinauhafen_K%C3%B6ln_-_Malakow-Turm_und_Schokoladenmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Wide-Angle Perspective"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Rheinauhafen_K%C3%B6ln_-_Drehbr%C3%BCcke_und_Schokoladenmuseum.jpg/1280px-Rheinauhafen_K%C3%B6ln_-_Drehbr%C3%BCcke_und_Schokoladenmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Architectural Detail"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hafenzollamt_K%C3%B6ln_-_Schokoladenmuseum-3075.jpg/1280px-Hafenzollamt_K%C3%B6ln_-_Schokoladenmuseum-3075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Atmospheric Angle"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/K%C3%B6ln%2C_Rhein_--_2014_--_1825.jpg/1280px-K%C3%B6ln%2C_Rhein_--_2014_--_1825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Lindt Chocolate Museum (Schokoladenmuseum) - Alternate Vantage Point"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stollwerck-Imhoff-Schokoladenmuseum.JPG/1280px-Stollwerck-Imhoff-Schokoladenmuseum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Rheinauhafen_K%C3%B6ln_-_Malakow-Turm_und_Schokoladenmuseum.jpg/1280px-Rheinauhafen_K%C3%B6ln_-_Malakow-Turm_und_Schokoladenmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Rheinauhafen_K%C3%B6ln_-_Drehbr%C3%BCcke_und_Schokoladenmuseum.jpg/1280px-Rheinauhafen_K%C3%B6ln_-_Drehbr%C3%BCcke_und_Schokoladenmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hafenzollamt_K%C3%B6ln_-_Schokoladenmuseum-3075.jpg/1280px-Hafenzollamt_K%C3%B6ln_-_Schokoladenmuseum-3075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/K%C3%B6ln%2C_Rhein_--_2014_--_1825.jpg/1280px-K%C3%B6ln%2C_Rhein_--_2014_--_1825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        ]
+      },
+      {
+        "name": "Cologne Cathedral Christmas Market (Roncalliplatz)",
+        "category": "🎄 Fairytale Christmas Market",
+        "time": "Evening (17:30 – 21:00)",
+        "location": "Roncalliplatz, Cologne",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Weihnachtsmarkt_Dom_2011_2.jpg/1280px-Weihnachtsmarkt_Dom_2011_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "admission": "Free entry ($0 AUD)",
+        "isPaid": false,
+        "hours": "Open Daily 11:00–21:00 (Until 23 Dec)",
+        "desc": "Magical Christmas market beneath the towering south facade of Kölner Dom, centered around a 25-meter Nordmann fir draped under a glittering canopy of 50,000 starry lights.",
+        "mapsQuery": "Weihnachtsmarkt am Kölner Dom",
+        "coords": [
+          50.9405,
+          6.958
+        ],
+        "aliases": [
+          "cologne cathedral christmas market",
+          "roncalliplatz",
+          "weihnachtsmarkt am kölner dom",
+          "alter markt",
+          "heinzels wintermärchen"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Weihnachtsmarkt_Dom_2011_2.jpg/1280px-Weihnachtsmarkt_Dom_2011_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Featured Landmark View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Weihnachtsmarkt_Dom_2011_1.jpg/1280px-Weihnachtsmarkt_Dom_2011_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Wide-Angle Perspective"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Weihnachtsmarkt_am_K%C3%B6lner_Dom.jpg/1280px-Weihnachtsmarkt_am_K%C3%B6lner_Dom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Architectural Detail"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2025-11-30-Weihnachtsmarkt_Dom-060156.jpg/1280px-2025-11-30-Weihnachtsmarkt_Dom-060156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Atmospheric Angle"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dom-Hotel_K%C3%B6ln%2C_entkernt%2C_im_Wiederaufbau_-_Luftaufnahme-0268.jpg/1280px-Dom-Hotel_K%C3%B6ln%2C_entkernt%2C_im_Wiederaufbau_-_Luftaufnahme-0268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Cologne Cathedral Christmas Market (Roncalliplatz) - Alternate Vantage Point"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Weihnachtsmarkt_Dom_2011_2.jpg/1280px-Weihnachtsmarkt_Dom_2011_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Weihnachtsmarkt_Dom_2011_1.jpg/1280px-Weihnachtsmarkt_Dom_2011_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Weihnachtsmarkt_am_K%C3%B6lner_Dom.jpg/1280px-Weihnachtsmarkt_am_K%C3%B6lner_Dom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2025-11-30-Weihnachtsmarkt_Dom-060156.jpg/1280px-2025-11-30-Weihnachtsmarkt_Dom-060156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dom-Hotel_K%C3%B6ln%2C_entkernt%2C_im_Wiederaufbau_-_Luftaufnahme-0268.jpg/1280px-Dom-Hotel_K%C3%B6ln%2C_entkernt%2C_im_Wiederaufbau_-_Luftaufnahme-0268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
         ]
       }
     ]

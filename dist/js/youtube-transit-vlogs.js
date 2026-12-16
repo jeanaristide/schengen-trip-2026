@@ -62,23 +62,9 @@ window.youtubeTransitVlogs = [
   {
     "dayNum": 5,
     "location": "Amsterdam ➔ Düsseldorf ➔ Cologne, Germany",
-    "title": "FlixBus Route 011 (Amsterdam Sloterdijk to Düsseldorf) & DB RE 1/5 to Cologne Cathedral",
-    "transportMode": "🚌 FlixBus Route 011 (07:45–10:55 · Ref 340 359 5705) + 🚆 DB RE 1/5 (30 min)",
-    "routeDetails": "Amsterdam Sloterdijk (Zone 1) ➔ Düsseldorf ZOB (Worringer Str. 140) ➔ Düsseldorf Hbf ➔ Köln Hbf",
-    "videoId": "ac0GwSpU7cU",
-    "videoUrl": "https://www.youtube.com/watch?v=ac0GwSpU7cU",
-    "embedUrl": "https://www.youtube.com/embed/ac0GwSpU7cU",
-    "videoTitle": "【ICE High-Speed Train 】EP.1 | Amsterdam to Cologne | Germany Rail Journey",
-    "channelName": "【ひとり旅】 ジョワTV",
-    "channelUrl": "https://www.youtube.com/@joietv",
-    "thumbnailUrl": "https://i.ytimg.com/vi/ac0GwSpU7cU/hqdefault.jpg"
-  },
-  {
-    "dayNum": 6,
-    "location": "Cologne & Düsseldorf, Germany",
-    "title": "DB Regional Express Train (RE) Köln to Düsseldorf Christmas Markets",
-    "transportMode": "🚆 DB Regional-Express (RE 1 / RE 5) · Düsseldorf U-Bahn",
-    "routeDetails": "Flora Köln ➔ Köln Hbf ➔ Düsseldorf Hbf (25 min RE) ➔ Classic Remise ➔ Benrath ➔ Königsallee & Little Tokyo",
+    "title": "FlixBus Route 011 to Düsseldorf Christmas Markets, Little Tokyo & Evening RE 1/5 to Cologne",
+    "transportMode": "🚌 FlixBus Route 011 (07:45–10:55 · Ref 340 359 5705) + 🚆 Düsseldorf S6/U78 & DB RE 1/5",
+    "routeDetails": "Amsterdam Sloterdijk (Zone 1) ➔ Düsseldorf ZOB & Hbf Lockers ➔ Benrath ➔ Altstadt Markets & Little Tokyo ➔ Köln Hbf",
     "videoId": "FtyWl3FJbfY",
     "videoUrl": "https://www.youtube.com/watch?v=FtyWl3FJbfY",
     "embedUrl": "https://www.youtube.com/embed/FtyWl3FJbfY",
@@ -86,6 +72,20 @@ window.youtubeTransitVlogs = [
     "channelName": "Cheryl & Jesse",
     "channelUrl": "https://www.youtube.com/@CherylJesse",
     "thumbnailUrl": "https://i.ytimg.com/vi/FtyWl3FJbfY/hqdefault.jpg"
+  },
+  {
+    "dayNum": 6,
+    "location": "Cologne (Full City Day), Germany",
+    "title": "Cologne KVB Stadtbahn Local Day: Flora Glasshouses, Cologne Cathedral & Rhine Markets",
+    "transportMode": "🚋 Cologne KVB 24h Ticket (Stadtbahn Lines 1, 7, 9 & 18)",
+    "routeDetails": "Sunday Worship ➔ Flora Köln Glasshouses ➔ Kölner Dom (13:30 Sun Opening) ➔ Hohenzollern Bridge ➔ KölnTriangle ➔ Alter Markt",
+    "videoId": "ac0GwSpU7cU",
+    "videoUrl": "https://www.youtube.com/watch?v=ac0GwSpU7cU",
+    "embedUrl": "https://www.youtube.com/embed/ac0GwSpU7cU",
+    "videoTitle": "【ICE High-Speed Train 】EP.1 | Amsterdam to Cologne | Germany Rail Journey",
+    "channelName": "【ひとり旅】 ジョワTV",
+    "channelUrl": "https://www.youtube.com/@joietv",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ac0GwSpU7cU/hqdefault.jpg"
   },
   {
     "dayNum": 7,
