@@ -156,34 +156,6 @@
     </div>
   </section>
 
-  <!-- SWITZERLAND OPTIMIZED 5-DAY INTERACTIVE SWISSTOPO MAP -->
-  <section class="container" id="switzerlandInteractiveMap" style="margin-top: 28px;">
-    <div class="map-container swiss-swisstopo-card">
-      <div class="section-header" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; margin-bottom: 14px;">
-        <div>
-          <div class="section-tag-blue">🇨🇭 Official Swisstopo Step-by-Step Maps</div>
-          <h2>🏔️ Switzerland Optimized 5-Day Interactive Map (Dec 25–29)</h2>
-          <p>Switch tabs across all 5 optimized Swiss days (<strong>No Zurich · 1 Locker · Flexible Days A / C / B · Strict 16:04 Bern ➔ Paris</strong>) and click <strong>◀ / ▶ / Play</strong> or any numbered pin to follow exact trains, cable cars &amp; Apple Pay ticket tips.</p>
-        </div>
-        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-          <a href="public/maps/switzerland_optimized_map.html" target="_blank" rel="noopener noreferrer" class="layer-btn active" style="text-decoration: none;">
-            🗺️ Open Fullscreen ↗
-          </a>
-        </div>
-      </div>
-      <div class="swiss-swisstopo-frame-wrap">
-        <iframe
-          id="swissOptimizedMapIframe"
-          src="public/maps/switzerland_optimized_map.html"
-          class="swiss-swisstopo-iframe"
-          title="Switzerland Optimized 5-Day Interactive Swisstopo Map"
-          loading="lazy"
-          allowfullscreen
-        ></iframe>
-      </div>
-    </div>
-  </section>
-
   <!-- DAY-BY-DAY MASTER ITINERARY (MASTER SCHEDULE) -->
   <section class="container" id="itinerarySection">
     <div class="section-header" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px;">
@@ -260,6 +232,18 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=London%20Victoria%20Coach%20Station%2C%20164%20Buckingham%20Palace%20Rd%2C%20London" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open London Victoria Coach Station (164 Buckingham Palace Rd) in Google Maps"><strong>London Victoria Coach Station (164 Buckingham Palace Rd)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Port%20of%20Dover%2C%20United%20Kingdom" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open FlixBus Route N824 (Eurotunnel / Dover) in Google Maps"><strong>FlixBus Route N824 (Eurotunnel / Dover)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day1', 'Day 1 (Dec 15) · Southampton ➔ London Victoria ➔ Eurotunnel Step Map', 'day1')" title="Click to open interactive route map">
+                  <div class="loc-map-thumb-img-wrap">
+                    <img src="public/img/step_day1_map.png" alt="Day 1 (Dec 15) · Southampton ➔ London Victoria ➔ Eurotunnel Step Map" loading="lazy" class="loc-map-thumb-img" />
+                    <div class="loc-map-thumb-overlay">
+                      <span class="loc-map-expand-btn">🔍 Interactive Map</span>
+                    </div>
+                  </div>
+                  <div class="loc-map-thumb-caption">
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ③)</span>
+                    <span class="loc-map-thumb-sub">Tap to explore ➔</span>
+                  </div>
+                </div>
               </td>
               <td class="col-table-plan">
                 <div class="table-plan-title">National Express 032 to London Victoria & FlixBus N824 Overnight (Confirmed)</div>
@@ -337,15 +321,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Begijnhof%2C%20Amsterdam%2C%20Netherlands" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Begijnhof in Google Maps"><strong>Begijnhof</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Leidseplein%2C%20Amsterdam%2C%20Netherlands" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Leidseplein in Google Maps"><strong>Leidseplein</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day2_amsterdam_city_map.html', 'Day 2 · Amsterdam Canal Ring &amp; Transit Route Map', 'day2')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day2', 'Day 2 (Dec 16) · Amsterdam Canal Ring &amp; Light Festival Step Map', 'day2')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day2_amsterdam_city_map.png" alt="Day 2 · Amsterdam Canal Ring &amp; Transit Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day2_map.png" alt="Day 2 (Dec 16) · Amsterdam Canal Ring &amp; Light Festival Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 6★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑤)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -427,15 +411,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Vondelpark%2C%20Amsterdam%2C%20Netherlands" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Vondelpark Pavilion & Entrance in Google Maps"><strong>Vondelpark Pavilion & Entrance</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Jordaan%2C%20Amsterdam%2C%20Netherlands" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Jordaan in Google Maps"><strong>Jordaan</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day3_zaanse_schans_museumplein_map.html', 'Day 3 · Zaanse Schans &amp; Museumplein Route Map', 'day3')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day3', 'Day 3 (Dec 17) · Zaanse Schans, Museumplein &amp; Jordaan Step Map', 'day3')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day3_zaanse_schans_museumplein_map.png" alt="Day 3 · Zaanse Schans &amp; Museumplein Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day3_map.png" alt="Day 3 (Dec 17) · Zaanse Schans, Museumplein &amp; Jordaan Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 9★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑤)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -516,15 +500,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Albert%20Cuyp%20Markt%2C%20Amsterdam%2C%20Netherlands" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Albert Cuyp Markt (Amsterdam) in Google Maps"><strong>Albert Cuyp Markt (Amsterdam)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Anne%20Frank%20House%2C%20Amsterdam%2C%20Netherlands" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Anne Frank House (Amsterdam) in Google Maps"><strong>Anne Frank House (Amsterdam)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day4_the_hague_rotterdam_map.html', 'Day 4 · The Hague Temple &amp; Courts Route Map', 'day4')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day4', 'Day 4 (Dec 18) · The Hague Temple, Peace Palace &amp; ICC Step Map', 'day4')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day4_the_hague_rotterdam_map.png" alt="Day 4 · The Hague Temple &amp; Courts Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day4_map.png" alt="Day 4 (Dec 18) · The Hague Temple, Peace Palace &amp; ICC Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 8★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑤)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -609,15 +593,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=D%C3%BCsseldorf%20Hauptbahnhof%2C%20D%C3%BCsseldorf%2C%20Germany" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open DB Regional Express (Düsseldorf Hbf ➔ Köln Hbf) in Google Maps"><strong>DB Regional Express (Düsseldorf Hbf ➔ Köln Hbf)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Brucknerstra%C3%9Fe%203%2C%2050931%20Cologne%2C%20Germany" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Room in Cologne (Brucknerstraße 3, Lindenthal) in Google Maps"><strong>Room in Cologne (Brucknerstraße 3, Lindenthal)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day5_cologne_arrival_map.html', 'Day 5 · Amsterdam ➔ Düsseldorf Full Day (FlixBus 011, Benrath &amp; Little Tokyo) ➔ Cologne Route Map', 'day5')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day5', 'Day 5 (Dec 19) · Düsseldorf (Benrath, Altstadt &amp; Little Tokyo) ➔ Cologne Step Map', 'day5')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day6_dusseldorf_cologne_map.png" alt="Day 5 · Amsterdam ➔ Düsseldorf Full Day (FlixBus 011, Benrath &amp; Little Tokyo) ➔ Cologne Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day5_map.png" alt="Day 5 (Dec 19) · Düsseldorf (Benrath, Altstadt &amp; Little Tokyo) ➔ Cologne Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 9★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ④)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -703,15 +687,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Rheinauhafen%20Waterfront%20Promenade%2C%20Cologne%2C%20Germany" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Rheinauhafen Waterfront Promenade in Google Maps"><strong>Rheinauhafen Waterfront Promenade</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Alter%20Markt%2C%20Cologne%2C%20Germany" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Old Town Cologne 1922 e.V. in Google Maps"><strong>Old Town Cologne 1922 e.V.</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day6_dusseldorf_cologne_map.html', 'Day 6 · Full Cologne Day: Worship, Flora Glasshouses, Kölner Dom &amp; Markets Route Map', 'day6')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day6', 'Day 6 (Dec 20) · Cologne Flora, Kölner Dom, Bridge &amp; Markets Step Map', 'day6')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day5_cologne_arrival_map.png" alt="Day 6 · Full Cologne Day: Worship, Flora Glasshouses, Kölner Dom &amp; Markets Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day6_map.png" alt="Day 6 (Dec 20) · Cologne Flora, Kölner Dom, Bridge &amp; Markets Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 8★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑦)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -795,15 +779,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Frankfurt%20Cathedral%2C%20Germany" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Frankfurt Cathedral (Kaiserdom) in Google Maps"><strong>Frankfurt Cathedral (Kaiserdom)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Eiserner%20Steg%2C%20Frankfurt%2C%20Germany" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Eiserner Steg in Google Maps"><strong>Eiserner Steg</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day7_frankfurt_arrival_map.html', 'Day 7 · Cologne CGN ➔ Frankfurt FlixBus X68 &amp; Römerberg Market Route Map', 'day7')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day7', 'Day 7 (Dec 21) · Cologne CGN ➔ Frankfurt FlixBus X68 &amp; Markets Step Map', 'day7')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day7_frankfurt_arrival_map.png" alt="Day 7 · Cologne CGN ➔ Frankfurt FlixBus X68 &amp; Römerberg Market Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day7_map.png" alt="Day 7 (Dec 21) · Cologne CGN ➔ Frankfurt FlixBus X68 &amp; Markets Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 8★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ③)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -884,15 +868,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Frankfurt%20Germany%20Temple%2C%20Talstra%C3%9Fe%2010%2C%2061381%20Friedrichsdorf%2C%20Germany" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Frankfurt Germany Temple (Talstraße 10, 61381 Friedrichsdorf) in Google Maps"><strong>Frankfurt Germany Temple (Talstraße 10, 61381 Friedrichsdorf)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span><span class="table-pin-culture-badge badge-temple">✨ Sacred LDS Temple Appointment</span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Premier%20Inn%20Frankfurt%20City%20Centre%2C%20Frankfurt%20am%20Main%2C%20Germany" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Premier Inn Frankfurt in Google Maps"><strong>Premier Inn Frankfurt</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day8_frankfurt_temple_map.html', 'Day 8 · Frankfurt Palmengarten, Museumsufer &amp; Temple Route Map', 'day8')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day8', 'Day 8 (Dec 22) · Frankfurt Palmengarten, Zeil &amp; Temple Step Map', 'day8')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day8_frankfurt_temple_map.png" alt="Day 8 · Frankfurt Palmengarten, Museumsufer &amp; Temple Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day8_map.png" alt="Day 8 (Dec 22) · Frankfurt Palmengarten, Zeil &amp; Temple Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 8★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ④)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -977,15 +961,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Barrage%20Vauban%2C%20Strasbourg%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Barrage Vauban in Google Maps"><strong>Barrage Vauban</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Place%20Broglie%2C%20Strasbourg%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Christkindelsmärik (Place Broglie) in Google Maps"><strong>Christkindelsmärik (Place Broglie)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day9_colmar_strasbourg_map.html', 'Day 9 · Alsace Arrival &amp; Petite-France Route Map', 'day9')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day9', 'Day 9 (Dec 23) · Kehl, Strasbourg Cathedral &amp; Petite-France Step Map', 'day9')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day9_colmar_strasbourg_map.png" alt="Day 9 · Alsace Arrival &amp; Petite-France Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day9_map.png" alt="Day 9 (Dec 23) · Kehl, Strasbourg Cathedral &amp; Petite-France Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 9★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑥)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -1072,15 +1056,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=La%20Petite%20Venise%2C%20Colmar%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open La Petite Venise in Google Maps"><strong>La Petite Venise</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span><span class="table-pin-culture-badge badge-disney">🥀 Beauty and the Beast: Fairytale Canal Quarter</span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=B%26B%20HOTEL%20Kehl%2C%20Allensteiner%20Str.%2015%2C%2077694%20Kehl%2C%20Germany" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open B&B Hotel Kehl in Google Maps"><strong>B&B Hotel Kehl</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day10_strasbourg_christmas_map.html', 'Day 10 · Colmar Fairytale Christmas Eve Route Map', 'day10')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day10', 'Day 10 (Dec 24) · Colmar Beauty &amp; the Beast Fairytale Step Map', 'day10')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day10_strasbourg_christmas_map.png" alt="Day 10 · Colmar Fairytale Christmas Eve Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day10_map.png" alt="Day 10 (Dec 24) · Colmar Beauty &amp; the Beast Fairytale Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 9★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑤)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -1164,19 +1148,18 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Interlaken%20Ost%2C%20Switzerland" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Interlaken Ost (13:05 BOB Lauterbrunnen Carriage) in Google Maps"><strong>Interlaken Ost (13:05 BOB Lauterbrunnen Carriage)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Valley%20Hostel%2C%20Fuhren%20423%2C%203822%20Lauterbrunnen%2C%20Switzerland" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Valley Hostel (Fuhren 423, Lauterbrunnen) & Staubbach Falls in Google Maps"><strong>Valley Hostel (Fuhren 423, Lauterbrunnen) & Staubbach Falls</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                
-    <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/switzerland_optimized_map.html?day=dec25', 'Day 11 (Dec 25) · Lucerne &amp; Midday Brünig Express Swisstopo Map', 'day11')" title="Click to open interactive route map">
-      <div class="loc-map-thumb-img-wrap">
-        <img src="public/img/swiss_dec25_map.png" alt="Day 11 (Dec 25) · Lucerne &amp; Midday Brünig Express Swisstopo Map" loading="lazy" class="loc-map-thumb-img" />
-        <div class="loc-map-thumb-overlay">
-          <span class="loc-map-expand-btn">🔍 Interactive Map</span>
-        </div>
-      </div>
-      <div class="loc-map-thumb-caption">
-        <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ④)</span>
-        <span class="loc-map-thumb-sub">Tap to explore ➔</span>
-      </div>
-    </div>
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day11', 'Day 11 (Dec 25) · Lucerne &amp; Midday Brünig Express Swisstopo Map', 'day11')" title="Click to open interactive route map">
+                  <div class="loc-map-thumb-img-wrap">
+                    <img src="public/img/step_day11_map.png" alt="Day 11 (Dec 25) · Lucerne &amp; Midday Brünig Express Swisstopo Map" loading="lazy" class="loc-map-thumb-img" />
+                    <div class="loc-map-thumb-overlay">
+                      <span class="loc-map-expand-btn">🔍 Interactive Map</span>
+                    </div>
+                  </div>
+                  <div class="loc-map-thumb-caption">
+                    <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ④)</span>
+                    <span class="loc-map-thumb-sub">Tap to explore ➔</span>
+                  </div>
+                </div>
               </td>
               <td class="col-table-plan">
                 <div class="table-plan-title">Optimized Christmas Day: Lucerne Morning (1 Locker) & Midday Daylight Express ➔ Lauterbrunnen</div>
@@ -1255,19 +1238,18 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Ice%20Palace%20Jungfraujoch%2C%20Switzerland" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Ice Palace (Eispalast) in Google Maps"><strong>Ice Palace (Eispalast)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Valley%20Hostel%2C%20Fuhren%20423%2C%203822%20Lauterbrunnen%2C%20Switzerland" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Valley Hostel (Lauterbrunnen — Same Way Back) in Google Maps"><strong>Valley Hostel (Lauterbrunnen — Same Way Back)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                
-    <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/switzerland_optimized_map.html?day=dayA', 'Day 12 (Flex Day A) · Wengen &amp; Jungfraujoch Same-Way-Back Map', 'day12')" title="Click to open interactive route map">
-      <div class="loc-map-thumb-img-wrap">
-        <img src="public/img/swiss_dayA_map.png" alt="Day 12 (Flex Day A) · Wengen &amp; Jungfraujoch Same-Way-Back Map" loading="lazy" class="loc-map-thumb-img" />
-        <div class="loc-map-thumb-overlay">
-          <span class="loc-map-expand-btn">🔍 Interactive Map</span>
-        </div>
-      </div>
-      <div class="loc-map-thumb-caption">
-        <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ④)</span>
-        <span class="loc-map-thumb-sub">Tap to explore ➔</span>
-      </div>
-    </div>
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day12', 'Day 12 (Flex Day A) · Wengen &amp; Jungfraujoch Same-Way-Back Swisstopo Map', 'day12')" title="Click to open interactive route map">
+                  <div class="loc-map-thumb-img-wrap">
+                    <img src="public/img/step_day12_map.png" alt="Day 12 (Flex Day A) · Wengen &amp; Jungfraujoch Same-Way-Back Swisstopo Map" loading="lazy" class="loc-map-thumb-img" />
+                    <div class="loc-map-thumb-overlay">
+                      <span class="loc-map-expand-btn">🔍 Interactive Map</span>
+                    </div>
+                  </div>
+                  <div class="loc-map-thumb-caption">
+                    <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ④)</span>
+                    <span class="loc-map-thumb-sub">Tap to explore ➔</span>
+                  </div>
+                </div>
               </td>
               <td class="col-table-plan">
                 <div class="table-plan-title">Flexible Day A (Clearest Sky #1): Jungfraujoch 'Top of Europe' & Wengen — Same Way Back</div>
@@ -1346,19 +1328,18 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Iseltwald%20Landing%20Stage%2C%20Switzerland" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Iseltwald Pier / Landing Stage (PostBus 103) in Google Maps"><strong>Iseltwald Pier / Landing Stage (PostBus 103)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span><span class="table-pin-culture-badge badge-cloy">🎬 CLOY: Captain Ri's Iconic Piano Jetty!</span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Valley%20Hostel%2C%20Fuhren%20423%2C%203822%20Lauterbrunnen%2C%20Switzerland" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Valley Hostel (Home Early by 16:30 PM!) in Google Maps"><strong>Valley Hostel (Home Early by 16:30 PM!)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                
-    <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/switzerland_optimized_map.html?day=dayC', 'Day 13 (Flex Day C) · Grindelwald First &amp; Iseltwald Pier CLOY Map', 'day13')" title="Click to open interactive route map">
-      <div class="loc-map-thumb-img-wrap">
-        <img src="public/img/swiss_dayC_map.png" alt="Day 13 (Flex Day C) · Grindelwald First &amp; Iseltwald Pier CLOY Map" loading="lazy" class="loc-map-thumb-img" />
-        <div class="loc-map-thumb-overlay">
-          <span class="loc-map-expand-btn">🔍 Interactive Map</span>
-        </div>
-      </div>
-      <div class="loc-map-thumb-caption">
-        <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ⑥)</span>
-        <span class="loc-map-thumb-sub">Tap to explore ➔</span>
-      </div>
-    </div>
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day13', 'Day 13 (Flex Day C) · Grindelwald First &amp; Iseltwald Pier CLOY Swisstopo Map', 'day13')" title="Click to open interactive route map">
+                  <div class="loc-map-thumb-img-wrap">
+                    <img src="public/img/step_day13_map.png" alt="Day 13 (Flex Day C) · Grindelwald First &amp; Iseltwald Pier CLOY Swisstopo Map" loading="lazy" class="loc-map-thumb-img" />
+                    <div class="loc-map-thumb-overlay">
+                      <span class="loc-map-expand-btn">🔍 Interactive Map</span>
+                    </div>
+                  </div>
+                  <div class="loc-map-thumb-caption">
+                    <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ⑥)</span>
+                    <span class="loc-map-thumb-sub">Tap to explore ➔</span>
+                  </div>
+                </div>
               </td>
               <td class="col-table-plan">
                 <div class="table-plan-title">Flexible Day C (Low-Fatigue Recovery): 09:00 Start · Grindelwald First & Iseltwald Pier (CLOY)</div>
@@ -1437,19 +1418,18 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Stechelberg%20Schilthornbahn%2C%20Switzerland" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Stechelberg Direct Cable Car (<4 min · Least Tiring!) in Google Maps"><strong>Stechelberg Direct Cable Car (<4 min · Least Tiring!)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Staubbach%20Falls%2C%20Lauterbrunnen%2C%20Switzerland" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open PostBus 141 (FREE w/ Guest Card · past Staubbach Falls) in Google Maps"><strong>PostBus 141 (FREE w/ Guest Card · past Staubbach Falls)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                
-    <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/switzerland_optimized_map.html?day=dayB', 'Day 14 (Flex Day B) · Mürren &amp; Schilthorn 2,970m Loop Map', 'day14')" title="Click to open interactive route map">
-      <div class="loc-map-thumb-img-wrap">
-        <img src="public/img/swiss_dayB_map.png" alt="Day 14 (Flex Day B) · Mürren &amp; Schilthorn 2,970m Loop Map" loading="lazy" class="loc-map-thumb-img" />
-        <div class="loc-map-thumb-overlay">
-          <span class="loc-map-expand-btn">🔍 Interactive Map</span>
-        </div>
-      </div>
-      <div class="loc-map-thumb-caption">
-        <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ⑦)</span>
-        <span class="loc-map-thumb-sub">Tap to explore ➔</span>
-      </div>
-    </div>
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day14', 'Day 14 (Flex Day B) · Mürren &amp; Schilthorn 2,970m Loop Swisstopo Map', 'day14')" title="Click to open interactive route map">
+                  <div class="loc-map-thumb-img-wrap">
+                    <img src="public/img/step_day14_map.png" alt="Day 14 (Flex Day B) · Mürren &amp; Schilthorn 2,970m Loop Swisstopo Map" loading="lazy" class="loc-map-thumb-img" />
+                    <div class="loc-map-thumb-overlay">
+                      <span class="loc-map-expand-btn">🔍 Interactive Map</span>
+                    </div>
+                  </div>
+                  <div class="loc-map-thumb-caption">
+                    <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ⑦)</span>
+                    <span class="loc-map-thumb-sub">Tap to explore ➔</span>
+                  </div>
+                </div>
               </td>
               <td class="col-table-plan">
                 <div class="table-plan-title">Flexible Day B (Clearest Sky #2): Schilthorn (2,970m) & Mürren Loop — Free PostBus 141</div>
@@ -1530,19 +1510,18 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Paris%20Gare%20de%20Lyon%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open TGV Lyria 9780 (18:23 Genève Plat 7 ➔ Paris 21:42) in Google Maps"><strong>TGV Lyria 9780 (18:23 Genève Plat 7 ➔ Paris 21:42)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span><span class="table-pin-culture-badge badge-cloy">🚄 Ref LQWENR · Coach 17 · Seats 780/781</span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Break%20%26%20Home%20Paris%20Italie%2C%20Porte%20de%20Choisy%2C%20Paris%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Break & Home Paris Italie (~22:15 PM Arrival) in Google Maps"><strong>Break & Home Paris Italie (~22:15 PM Arrival)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                
-    <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/switzerland_optimized_map.html?day=dec29', 'Day 15 (Dec 29) · Bern Temple, Genève IR 2526 &amp; TGV 9780 Map', 'day15')" title="Click to open interactive route map">
-      <div class="loc-map-thumb-img-wrap">
-        <img src="public/img/swiss_dec29_map.png" alt="Day 15 (Dec 29) · Bern Temple, Genève IR 2526 &amp; TGV 9780 Map" loading="lazy" class="loc-map-thumb-img" />
-        <div class="loc-map-thumb-overlay">
-          <span class="loc-map-expand-btn">🔍 Interactive Map</span>
-        </div>
-      </div>
-      <div class="loc-map-thumb-caption">
-        <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ④)</span>
-        <span class="loc-map-thumb-sub">Tap to explore ➔</span>
-      </div>
-    </div>
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day15', 'Day 15 (Dec 29) · Bern Temple, Genève IR 2526 &amp; TGV 9780 Swisstopo Map', 'day15')" title="Click to open interactive route map">
+                  <div class="loc-map-thumb-img-wrap">
+                    <img src="public/img/step_day15_map.png" alt="Day 15 (Dec 29) · Bern Temple, Genève IR 2526 &amp; TGV 9780 Swisstopo Map" loading="lazy" class="loc-map-thumb-img" />
+                    <div class="loc-map-thumb-overlay">
+                      <span class="loc-map-expand-btn">🔍 Interactive Map</span>
+                    </div>
+                  </div>
+                  <div class="loc-map-thumb-caption">
+                    <span class="loc-map-thumb-badge">🗺️ Swisstopo Step Map (① ➔ ④)</span>
+                    <span class="loc-map-thumb-sub">Tap to explore ➔</span>
+                  </div>
+                </div>
               </td>
               <td class="col-table-plan">
                 <div class="table-plan-title">Bern Temple, UNESCO Old Town & STRICT 16:04 IR 2526 + 18:23 TGV Lyria 9780 ➔ Paris</div>
@@ -1622,15 +1601,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Paris%20France%20Temple%2C%2046%20Boulevard%20Saint-Antoine%2C%2078150%20Le%20Chesnay-Rocquencourt%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Temple Reflection Gardens & Patron Courtyard in Google Maps"><strong>Temple Reflection Gardens & Patron Courtyard</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Gare%20de%20Versailles%20Ch%C3%A2teau%20Rive%20Gauche%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Versailles Château Rive Gauche (RER C Return) in Google Maps"><strong>Versailles Château Rive Gauche (RER C Return)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day16_paris_temple_city_map.html', 'Day 16 · Paris France Temple &amp; Palace of Versailles Route Map', 'day16')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day16', 'Day 16 (Dec 30) · Palace of Versailles &amp; Paris France Temple Step Map', 'day16')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day16_paris_temple_city_map.png" alt="Day 16 · Paris France Temple &amp; Palace of Versailles Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day16_map.png" alt="Day 16 (Dec 30) · Palace of Versailles &amp; Paris France Temple Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 9★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑤)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -1713,15 +1692,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Esplanade%20du%20Trocad%C3%A9ro%2C%20Paris%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Espl. du Trocadéro in Google Maps"><strong>Espl. du Trocadéro</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Avenue%20des%20Champs-%C3%89lys%C3%A9es%2C%20Paris%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Champs-Élysées NYE Countdown in Google Maps"><strong>Champs-Élysées NYE Countdown</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day17_paris_monuments_nye_map.html', 'Day 17 · Île de la Cité, Panthéon &amp; NYE Countdown Route Map', 'day17')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day17', 'Day 17 (Dec 31) · Île de la Cité, Panthéon &amp; Champs-Élysées NYE Step Map', 'day17')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day17_paris_monuments_nye_map.png" alt="Day 17 · Île de la Cité, Panthéon &amp; NYE Countdown Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day17_map.png" alt="Day 17 (Dec 31) · Île de la Cité, Panthéon &amp; Champs-Élysées NYE Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 7★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑥)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -1843,15 +1822,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Quai%20de%20Conti%2C%20Paris%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Musée d'Orsay / Left Bank Quays (Quai de Conti) in Google Maps"><strong>Musée d'Orsay / Left Bank Quays (Quai de Conti)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span><span class="table-pin-culture-badge badge-swift">🎶 Taylor Swift: 'Begin Again' Seine Quays</span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20La%20Palette%2C%2043%20Rue%20de%20Seine%2C%20Paris%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Saint-Germain-des-Prés (Place de Furstemberg & Café La Palette) in Google Maps"><strong>Saint-Germain-des-Prés (Place de Furstemberg & Café La Palette)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span><span class="table-pin-culture-badge badge-swift">🎶 Taylor Swift: 'Begin Again' Bike & Café Scene!</span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day18_paris_louvre_montmartre_map.html', 'Day 18 · Le Marais &amp; Saint-Germain Begin Again Route Map', 'day18')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day18', 'Day 18 (Jan 1) · Le Marais, Place des Vosges &amp; Saint-Germain Step Map', 'day18')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day18_paris_louvre_montmartre_map.png" alt="Day 18 · Le Marais &amp; Saint-Germain Begin Again Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day18_map.png" alt="Day 18 (Jan 1) · Le Marais, Place des Vosges &amp; Saint-Germain Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 7★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑤)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -1934,15 +1913,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Galeries%20Lafayette%20Haussmann%2C%20Paris%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Galeries Lafayette Haussmann in Google Maps"><strong>Galeries Lafayette Haussmann</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span><span class="table-pin-culture-badge badge-swift">🎶 Taylor Swift: 'Begin Again' Rooftop Scene!</span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Latin%20Quarter%2C%20Paris%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Parisian Farewell Dinner (Central Paris) in Google Maps"><strong>Parisian Farewell Dinner (Central Paris)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day19_versailles_champs_elysees_map.html', 'Day 19 · Musée du Louvre, Historic Axis &amp; Arc de Triomphe Route Map', 'day19')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day19', 'Day 19 (Jan 2) · Louvre, Historic Axis, Arc &amp; Galeries Lafayette Step Map', 'day19')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day19_versailles_champs_elysees_map.png" alt="Day 19 · Musée du Louvre, Historic Axis &amp; Arc de Triomphe Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day19_map.png" alt="Day 19 (Jan 2) · Louvre, Historic Axis, Arc &amp; Galeries Lafayette Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 9★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ⑥)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -2023,15 +2002,15 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Gare%20Routi%C3%A8re%20de%20Paris%20Bercy%20Seine%2C%20210%20Quai%20de%20Bercy%2C%20Paris%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Paris Bercy Seine Coach Terminal (210 Quai de Bercy) in Google Maps"><strong>Paris Bercy Seine Coach Terminal (210 Quai de Bercy)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Eurotunnel%20Calais%20Terminal%2C%20France" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open FlixBus Route N700 (Direct Sleeper via Eurotunnel) in Google Maps"><strong>FlixBus Route N700 (Direct Sleeper via Eurotunnel)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
-                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/day20_paris_to_london_transit_map.html', 'Day 20 · Paris Farewell &amp; FlixBus N700 Cross-Channel Route Map', 'day20')" title="Click to open interactive route map">
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day20', 'Day 20 (Jan 3) · Final Seine Walk, Latin Quarter &amp; FlixBus N700 Step Map', 'day20')" title="Click to open interactive route map">
                   <div class="loc-map-thumb-img-wrap">
-                    <img src="public/img/day20_paris_to_london_transit_map.png" alt="Day 20 · Paris Farewell &amp; FlixBus N700 Cross-Channel Route Map" loading="lazy" class="loc-map-thumb-img" />
+                    <img src="public/img/step_day20_map.png" alt="Day 20 (Jan 3) · Final Seine Walk, Latin Quarter &amp; FlixBus N700 Step Map" loading="lazy" class="loc-map-thumb-img" />
                     <div class="loc-map-thumb-overlay">
                       <span class="loc-map-expand-btn">🔍 Interactive Map</span>
                     </div>
                   </div>
                   <div class="loc-map-thumb-caption">
-                    <span class="loc-map-thumb-badge">🗺️ Route Map (1★ ➔ 7★)</span>
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ④)</span>
                     <span class="loc-map-thumb-sub">Tap to explore ➔</span>
                   </div>
                 </div>
@@ -2110,6 +2089,18 @@
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Southampton%20Coach%20Station%2C%20Harbour%20Parade%2C%20Southampton%20SO15%201BA%2C%20United%20Kingdom" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Southampton Coach Station (Harbour Parade, SO15 1BA) in Google Maps"><strong>Southampton Coach Station (Harbour Parade, SO15 1BA)</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
 <li class="table-pin-item"><span class="pin-name-text"><a href="https://www.google.com/maps/search/?api=1&query=Southampton%2C%20United%20Kingdom" target="_blank" rel="noopener noreferrer" class="pin-maps-link" title="Open Southampton Residence in Google Maps"><strong>Southampton Residence</strong><span class="pin-maps-ext" aria-hidden="true">↗</span></a></span></li>
                 </ul>
+                <div class="loc-map-thumb-card" onclick="openRouteMapModal('public/maps/trip_interactive_map.html?day=day21', 'Day 21 (Jan 4) · London Victoria ➔ Southampton Return Coach Step Map', 'day21')" title="Click to open interactive route map">
+                  <div class="loc-map-thumb-img-wrap">
+                    <img src="public/img/step_day21_map.png" alt="Day 21 (Jan 4) · London Victoria ➔ Southampton Return Coach Step Map" loading="lazy" class="loc-map-thumb-img" />
+                    <div class="loc-map-thumb-overlay">
+                      <span class="loc-map-expand-btn">🔍 Interactive Map</span>
+                    </div>
+                  </div>
+                  <div class="loc-map-thumb-caption">
+                    <span class="loc-map-thumb-badge">🗺️ Interactive Step Map (① ➔ ②)</span>
+                    <span class="loc-map-thumb-sub">Tap to explore ➔</span>
+                  </div>
+                </div>
               </td>
               <td class="col-table-plan">
                 <div class="table-plan-title">Arrival at London Victoria & National Express 032 Return to Southampton (Confirmed)</div>
@@ -3286,10 +3277,6 @@
           <span class="outline-item-icon">🗺️</span>
           <span class="outline-item-label">Route &amp; Map</span>
         </a>
-        <a href="#switzerlandInteractiveMap" class="outline-item" data-target="switzerlandInteractiveMap">
-          <span class="outline-item-icon">🇨🇭</span>
-          <span class="outline-item-label">Swiss Swisstopo Map</span>
-        </a>
         <a href="#itinerarySection" class="outline-item" data-target="itinerarySection">
           <span class="outline-item-icon">📅</span>
           <span class="outline-item-label">21-Day Itinerary</span>
@@ -3370,14 +3357,6 @@
             <div class="item-text-box">
               <span class="item-name">Route &amp; Interactive Map</span>
               <span class="item-meta">12 Stops · 5 Countries · Live Reviews</span>
-            </div>
-            <span class="item-chevron">➔</span>
-          </a>
-          <a href="#switzerlandInteractiveMap" class="sheet-nav-item" data-target="switzerlandInteractiveMap">
-            <span class="item-icon-box">🇨🇭</span>
-            <div class="item-text-box">
-              <span class="item-name">Switzerland Swisstopo Map</span>
-              <span class="item-meta">5 Optimized Days · ◀ / ▶ / Play Step Tour</span>
             </div>
             <span class="item-chevron">➔</span>
           </a>
@@ -3495,10 +3474,10 @@
   <!-- Leaflet Map JS -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <!-- Gallery Dataset -->
-  <script src="js/gallery-data.js?v=20261223a"></script>
+  <script src="js/gallery-data.js?v=20261223b"></script>
   <!-- YouTube Transit Vlogs Dataset -->
-  <script src="js/youtube-transit-vlogs.js?v=20261223a"></script>
+  <script src="js/youtube-transit-vlogs.js?v=20261223b"></script>
   <!-- Custom App JS -->
-  <script src="js/app.js?v=20261223a"></script>
+  <script src="js/app.js?v=20261223b"></script>
 </body>
 </html>

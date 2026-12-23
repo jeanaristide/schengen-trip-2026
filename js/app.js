@@ -3862,140 +3862,154 @@ function focusDayOnMap(item) {
   }
 }
 
-// Helper for Day Route Map Thumbnail in Location Column
+// Helper for Day Route Map Thumbnail in Location Column (Unified Interactive Step-by-Step Maps — All 21 Days)
 const dayMapConfigs = {
+  'Day 1': {
+    url: 'public/maps/trip_interactive_map.html?day=day1',
+    title: 'Day 1 (Dec 15) · Southampton ➔ London Victoria ➔ Eurotunnel Step Map',
+    key: 'day1',
+    img: 'public/img/step_day1_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ③)'
+  },
   'Day 2': {
-    url: 'public/maps/day2_amsterdam_city_map.html',
-    title: 'Day 2 · Amsterdam Canal Ring &amp; Transit Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day2',
+    title: 'Day 2 (Dec 16) · Amsterdam Canal Ring &amp; Light Festival Step Map',
     key: 'day2',
-    img: 'public/img/day2_amsterdam_city_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 6★)'
+    img: 'public/img/step_day2_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑤)'
   },
   'Day 3': {
-    url: 'public/maps/day3_zaanse_schans_museumplein_map.html',
-    title: 'Day 3 · Zaanse Schans &amp; Museumplein Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day3',
+    title: 'Day 3 (Dec 17) · Zaanse Schans, Museumplein &amp; Jordaan Step Map',
     key: 'day3',
-    img: 'public/img/day3_zaanse_schans_museumplein_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    img: 'public/img/step_day3_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑤)'
   },
   'Day 4': {
-    url: 'public/maps/day4_the_hague_rotterdam_map.html',
-    title: 'Day 4 · The Hague Temple &amp; Courts Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day4',
+    title: 'Day 4 (Dec 18) · The Hague Temple, Peace Palace &amp; ICC Step Map',
     key: 'day4',
-    img: 'public/img/day4_the_hague_rotterdam_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 8★)'
+    img: 'public/img/step_day4_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑤)'
   },
   'Day 5': {
-    url: 'public/maps/day5_cologne_arrival_map.html',
-    title: 'Day 5 · Amsterdam ➔ Düsseldorf Full Day (FlixBus 011, Benrath &amp; Little Tokyo) ➔ Cologne Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day5',
+    title: 'Day 5 (Dec 19) · Düsseldorf (Benrath, Altstadt &amp; Little Tokyo) ➔ Cologne Step Map',
     key: 'day5',
-    img: 'public/img/day6_dusseldorf_cologne_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    img: 'public/img/step_day5_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ④)'
   },
   'Day 6': {
-    url: 'public/maps/day6_dusseldorf_cologne_map.html',
-    title: 'Day 6 · Full Cologne Day: Worship, Flora Glasshouses, Kölner Dom &amp; Markets Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day6',
+    title: 'Day 6 (Dec 20) · Cologne Flora, Kölner Dom, Bridge &amp; Markets Step Map',
     key: 'day6',
-    img: 'public/img/day5_cologne_arrival_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 8★)'
+    img: 'public/img/step_day6_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑦)'
   },
   'Day 7': {
-    url: 'public/maps/day7_frankfurt_arrival_map.html',
-    title: 'Day 7 · Cologne CGN ➔ Frankfurt FlixBus X68 &amp; Römerberg Market Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day7',
+    title: 'Day 7 (Dec 21) · Cologne CGN ➔ Frankfurt FlixBus X68 &amp; Markets Step Map',
     key: 'day7',
-    img: 'public/img/day7_frankfurt_arrival_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 8★)'
+    img: 'public/img/step_day7_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ③)'
   },
   'Day 8': {
-    url: 'public/maps/day8_frankfurt_temple_map.html',
-    title: 'Day 8 · Frankfurt Palmengarten, Museumsufer &amp; Temple Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day8',
+    title: 'Day 8 (Dec 22) · Frankfurt Palmengarten, Zeil &amp; Temple Step Map',
     key: 'day8',
-    img: 'public/img/day8_frankfurt_temple_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 8★)'
+    img: 'public/img/step_day8_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ④)'
   },
   'Day 9': {
-    url: 'public/maps/day9_colmar_strasbourg_map.html',
-    title: 'Day 9 · Alsace Arrival &amp; Petite-France Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day9',
+    title: 'Day 9 (Dec 23) · Kehl, Strasbourg Cathedral &amp; Petite-France Step Map',
     key: 'day9',
-    img: 'public/img/day9_colmar_strasbourg_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    img: 'public/img/step_day9_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑥)'
   },
   'Day 10': {
-    url: 'public/maps/day10_strasbourg_christmas_map.html',
-    title: 'Day 10 · Colmar Fairytale Christmas Eve Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day10',
+    title: 'Day 10 (Dec 24) · Colmar Beauty &amp; the Beast Fairytale Step Map',
     key: 'day10',
-    img: 'public/img/day10_strasbourg_christmas_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    img: 'public/img/step_day10_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑤)'
   },
   'Day 11': {
-    url: 'public/maps/switzerland_optimized_map.html?day=dec25',
+    url: 'public/maps/trip_interactive_map.html?day=day11',
     title: 'Day 11 (Dec 25) · Lucerne &amp; Midday Brünig Express Swisstopo Map',
     key: 'day11',
-    img: 'public/img/swiss_dec25_map.png',
+    img: 'public/img/step_day11_map.png',
     badge: '🗺️ Swisstopo Step Map (① ➔ ④)'
   },
   'Day 12': {
-    url: 'public/maps/switzerland_optimized_map.html?day=dayA',
-    title: 'Day 12 (Flex Day A) · Wengen &amp; Jungfraujoch Same-Way-Back Map',
+    url: 'public/maps/trip_interactive_map.html?day=day12',
+    title: 'Day 12 (Flex Day A) · Wengen &amp; Jungfraujoch Same-Way-Back Swisstopo Map',
     key: 'day12',
-    img: 'public/img/swiss_dayA_map.png',
+    img: 'public/img/step_day12_map.png',
     badge: '🗺️ Swisstopo Step Map (① ➔ ④)'
   },
   'Day 13': {
-    url: 'public/maps/switzerland_optimized_map.html?day=dayC',
-    title: 'Day 13 (Flex Day C) · Grindelwald First &amp; Iseltwald Pier CLOY Map',
+    url: 'public/maps/trip_interactive_map.html?day=day13',
+    title: 'Day 13 (Flex Day C) · Grindelwald First &amp; Iseltwald Pier CLOY Swisstopo Map',
     key: 'day13',
-    img: 'public/img/swiss_dayC_map.png',
+    img: 'public/img/step_day13_map.png',
     badge: '🗺️ Swisstopo Step Map (① ➔ ⑥)'
   },
   'Day 14': {
-    url: 'public/maps/switzerland_optimized_map.html?day=dayB',
-    title: 'Day 14 (Flex Day B) · Mürren &amp; Schilthorn 2,970m Loop Map',
+    url: 'public/maps/trip_interactive_map.html?day=day14',
+    title: 'Day 14 (Flex Day B) · Mürren &amp; Schilthorn 2,970m Loop Swisstopo Map',
     key: 'day14',
-    img: 'public/img/swiss_dayB_map.png',
+    img: 'public/img/step_day14_map.png',
     badge: '🗺️ Swisstopo Step Map (① ➔ ⑦)'
   },
   'Day 15': {
-    url: 'public/maps/switzerland_optimized_map.html?day=dec29',
-    title: 'Day 15 (Dec 29) · Bern Temple, Genève IR 2526 &amp; TGV 9780 Map',
+    url: 'public/maps/trip_interactive_map.html?day=day15',
+    title: 'Day 15 (Dec 29) · Bern Temple, Genève IR 2526 &amp; TGV 9780 Swisstopo Map',
     key: 'day15',
-    img: 'public/img/swiss_dec29_map.png',
+    img: 'public/img/step_day15_map.png',
     badge: '🗺️ Swisstopo Step Map (① ➔ ④)'
   },
   'Day 16': {
-    url: 'public/maps/day16_paris_temple_city_map.html',
-    title: 'Day 16 · Paris France Temple &amp; Palace of Versailles Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day16',
+    title: 'Day 16 (Dec 30) · Palace of Versailles &amp; Paris France Temple Step Map',
     key: 'day16',
-    img: 'public/img/day16_paris_temple_city_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    img: 'public/img/step_day16_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑤)'
   },
   'Day 17': {
-    url: 'public/maps/day17_paris_monuments_nye_map.html',
-    title: 'Day 17 · Île de la Cité, Panthéon &amp; NYE Countdown Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day17',
+    title: 'Day 17 (Dec 31) · Île de la Cité, Panthéon &amp; Champs-Élysées NYE Step Map',
     key: 'day17',
-    img: 'public/img/day17_paris_monuments_nye_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 7★)'
+    img: 'public/img/step_day17_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑥)'
   },
   'Day 18': {
-    url: 'public/maps/day18_paris_louvre_montmartre_map.html',
-    title: 'Day 18 · Le Marais &amp; Saint-Germain Begin Again Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day18',
+    title: 'Day 18 (Jan 1) · Le Marais, Place des Vosges &amp; Saint-Germain Step Map',
     key: 'day18',
-    img: 'public/img/day18_paris_louvre_montmartre_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 7★)'
+    img: 'public/img/step_day18_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑤)'
   },
   'Day 19': {
-    url: 'public/maps/day19_versailles_champs_elysees_map.html',
-    title: 'Day 19 · Musée du Louvre, Historic Axis &amp; Arc de Triomphe Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day19',
+    title: 'Day 19 (Jan 2) · Louvre, Historic Axis, Arc &amp; Galeries Lafayette Step Map',
     key: 'day19',
-    img: 'public/img/day19_versailles_champs_elysees_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    img: 'public/img/step_day19_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ⑥)'
   },
   'Day 20': {
-    url: 'public/maps/day20_paris_to_london_transit_map.html',
-    title: 'Day 20 · Paris Farewell &amp; FlixBus N700 Cross-Channel Route Map',
+    url: 'public/maps/trip_interactive_map.html?day=day20',
+    title: 'Day 20 (Jan 3) · Final Seine Walk, Latin Quarter &amp; FlixBus N700 Step Map',
     key: 'day20',
-    img: 'public/img/day20_paris_to_london_transit_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 7★)'
+    img: 'public/img/step_day20_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ④)'
+  },
+  'Day 21': {
+    url: 'public/maps/trip_interactive_map.html?day=day21',
+    title: 'Day 21 (Jan 4) · London Victoria ➔ Southampton Return Coach Step Map',
+    key: 'day21',
+    img: 'public/img/step_day21_map.png',
+    badge: '🗺️ Interactive Step Map (① ➔ ②)'
   }
 };
 
@@ -4716,10 +4730,8 @@ function openRouteMapModal(mapUrl, title, dayKey) {
   if (subtitleEl) {
     const isSwissStepMap = ['day11', 'day12', 'day13', 'day14', 'day15'].includes(dayKey);
     subtitleEl.textContent = isSwissStepMap
-      ? 'Official Swisstopo Interactive Step-by-Step Map (Use ◀ / ▶ / Play or Switch All 5 Swiss Days)'
-      : (dayKey === 'day2'
-        ? 'Interactive Amsterdam Canal Ring & Transit Navigation'
-        : (dayKey === 'day3' ? 'Interactive Zaanse Schans & Museumplein Navigation' : 'Interactive Day Route Map'));
+      ? 'Official Swisstopo Interactive Step-by-Step Map (Use ◀ / ▶ / Play or Switch Any Day & Region)'
+      : 'Interactive True-GPS Step-by-Step Map (Use ◀ / ▶ / Play or Switch Any Day & Region)';
   }
   if (newTabBtn) newTabBtn.href = mapUrl;
 
@@ -5392,7 +5404,6 @@ function initParisFreeOptions() {
 function initPageOutline() {
   const sectionTargets = [
     { id: 'interactiveMap', name: 'Route & Map', icon: '🗺️' },
-    { id: 'switzerlandInteractiveMap', name: 'Swiss Swisstopo Map', icon: '🇨🇭' },
     { id: 'itinerarySection', name: '21-Day Itinerary', icon: '📅' },
     { id: 'parisFreeOptionsSection', name: 'Free Paris Options', icon: '🗼' },
     { id: 'nationalExpressDossier', name: 'Coach Bookings', icon: '🚌' },
