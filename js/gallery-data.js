@@ -1914,13 +1914,13 @@ window.galleryData = [
     "dayNum": 11,
     "day": "Day 11",
     "date": "25 Dec 2026",
-    "city": "Strasbourg ➔ Lucerne & Zurich ➔ Lauterbrunnen",
+    "city": "Lucerne ➔ Lauterbrunnen (No Zurich)",
     "country": "Switzerland",
     "countryFilter": "switzerland",
     "badgeClass": "badge-ch",
-    "title": "Christmas Day in Zurich & Lucerne · Scenic Luzern-Interlaken Express",
+    "title": "Christmas Morning in Lucerne (1 Locker) & Midday Daylight Brünig Express",
     "stay": "Valley Hostel, Lauterbrunnen (Night 1 of 4 · Confirmed: 5275.904.352)",
-    "transit": "🚌 FlixBus N846 (04:05–07:10 · Ref: 339 152 8020 · Seats 11C/11D) + 🚆 SBB IR 70 (08:09) + 🚆 Luzern-Interlaken Express (18:06)",
+    "transit": "🚌 FlixBus N846 (Paid) + 🚆 11:06 Luzern–Interlaken Express + 🚆 13:05 BOB (Half Fare 1/2)",
     "coords": [
       46.5935,
       7.909
@@ -1929,7 +1929,7 @@ window.galleryData = [
       {
         "name": "Zentralbahn Scenic Brünig Pass & Lucerne",
         "category": "🚆 Alpine Panoramic Railway",
-        "time": "Afternoon & Evening (15:10 – 18:55)",
+        "time": "Midday Daylight (11:06 – 12:54)",
         "location": "Lucerne to Interlaken Ost, Switzerland",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kapellbruecke_mit_Wasserturm_Herbst_2020.jpg/1280px-Kapellbruecke_mit_Wasserturm_Herbst_2020.jpg",
         "admission": "Free with valid rail ticket",
@@ -1984,7 +1984,7 @@ window.galleryData = [
       {
         "name": "Staubbach Falls Viewpoint (Lauterbrunnen)",
         "category": "🌊 Glacial Waterfall & Frozen Mist",
-        "time": "Evening Floodlit View (19:30 – 20:30)",
+        "time": "Afternoon Flat Stroll (14:30 – 16:00)",
         "location": "Staubbachfall, 3822 Lauterbrunnen, Switzerland",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lauterbrunnen_-_Staubbachfall.jpg/1280px-Lauterbrunnen_-_Staubbachfall.jpg",
         "admission": "Free ($0 AUD)",
@@ -2039,7 +2039,7 @@ window.galleryData = [
       {
         "name": "Valley Hostel Lauterbrunnen (Communal Kitchen)",
         "category": "🏨 Alpine Hostel Base",
-        "time": "Evening (17:00 – 20:30)",
+        "time": "Early Arrival & Rest (13:25 PM)",
         "location": "Fuhren 423, 3822 Lauterbrunnen, Switzerland",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Staubbachfall_in_Lauterbrunnen_BE.jpg/1280px-Staubbachfall_in_Lauterbrunnen_BE.jpg",
         "admission": "Free (Hostel amenity)",
@@ -2094,16 +2094,335 @@ window.galleryData = [
     "dayNum": 12,
     "day": "Day 12",
     "date": "26 Dec 2026",
-    "city": "Lauterbrunnen, Mürren & Schilthorn",
+    "city": "Wengen, Kleine Scheidegg & Jungfraujoch (Flex Day A)",
     "country": "Switzerland",
     "countryFilter": "switzerland",
     "badgeClass": "badge-ch",
-    "title": "Valley of 72 Waterfalls, Car-Free Mürren & Schilthorn 2,970m Summit",
+    "title": "Flex Day A (Sky #1): Wengen, Kleine Scheidegg & Jungfraujoch — Same Way Back",
     "stay": "Valley Hostel, Lauterbrunnen (Night 2 of 4 · Confirmed: 5275.904.352)",
-    "transit": "🚠 Grütschalp Cable Car + 🚂 BLM Mountain Rail + 🚠 Schilthorn Aerial Cableway",
+    "transit": "🚂 Wengernalpbahn + 🚂 Jungfraubahn (Same Way Back · ~1h 41m · Half Fare 1/2)",
     "coords": [
-      46.5592,
-      7.8354
+      46.5483,
+      7.9806
+    ],
+    "sights": [
+      {
+        "name": "Kleine Scheidegg High Alpine Pass (CLOY Filming Location)",
+        "category": "🚂 Historic Cogwheel Pass (2,061m)",
+        "time": "Morning (09:00 – 10:15 · En Route to Jungfraujoch)",
+        "location": "Kleine Scheidegg, 3823 Lauterbrunnen, Switzerland",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg/1280px-Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg",
+        "admission": "Included in transit / cogwheel rail",
+        "isPaid": false,
+        "hours": "Wengernalpbahn active daily",
+        "desc": "High alpine pass at 2,061m directly below the sheer Eiger North Face, where Captain Ri and Yoon Se-ri watched paragliders cruise over snowy Swiss peaks in Crash Landing on You.",
+        "mapsQuery": "Kleine Scheidegg Switzerland",
+        "coords": [
+          46.5853,
+          7.9609
+        ],
+        "aliases": [
+          "kleine scheidegg",
+          "cloy",
+          "crash landing on you",
+          "paragliders",
+          "cogwheel train",
+          "wengernalpbahn",
+          "scheidegg",
+          "high pass",
+          "mountain pass",
+          "high mountain pass"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg/1280px-Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg",
+            "caption": "Kleine Scheidegg High Pass directly beneath Eiger North Face - Featured View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg/1280px-Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg",
+            "caption": "Historic Cogwheel Rail Station at Kleine Scheidegg - Alpine Platform"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Eiger-KleineScheidegg.jpg/1280px-Eiger-KleineScheidegg.jpg",
+            "caption": "Kleine Scheidegg Alpine Meadows & Glacial Slopes - CLOY Panorama"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/HPS_Kleine_Scheidegg_03.JPG/1280px-HPS_Kleine_Scheidegg_03.JPG",
+            "caption": "Wengernalpbahn Mountain Train climbing to Kleine Scheidegg Pass"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20060704.Kleine_Scheidegg.-024.jpg/1280px-20060704.Kleine_Scheidegg.-024.jpg",
+            "caption": "Kleine Scheidegg Grand Mountain Hotel & Alpine Crossroads"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg/1280px-Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg/1280px-Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Eiger-KleineScheidegg.jpg/1280px-Eiger-KleineScheidegg.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/HPS_Kleine_Scheidegg_03.JPG/1280px-HPS_Kleine_Scheidegg_03.JPG",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20060704.Kleine_Scheidegg.-024.jpg/1280px-20060704.Kleine_Scheidegg.-024.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "dayNum": 13,
+    "day": "Day 13",
+    "date": "27 Dec 2026",
+    "city": "Grindelwald First & Iseltwald Pier (Flex Day C)",
+    "country": "Switzerland",
+    "countryFilter": "switzerland",
+    "badgeClass": "badge-ch",
+    "title": "Flex Day C (Low-Fatigue Recovery): 09:00 Start · Grindelwald First & Iseltwald Pier (CLOY)",
+    "stay": "Valley Hostel, Lauterbrunnen (Night 3 of 4 · Confirmed: 5275.904.352)",
+    "transit": "🚆 BOB Trains + 🚠 Firstbahn Gondola + 🚌 PostBus 103 · Home by 16:30 PM",
+    "coords": [
+      46.6608,
+      8.0536
+    ],
+    "sights": [
+      {
+        "name": "First Cliff Walk by Tissot (Mount First, 2,168m)",
+        "category": "🏔️ Alpine Suspension Walkway",
+        "time": "Morning (09:50 – 12:00 · Zero Hiking)",
+        "location": "First 2168m, 3818 Grindelwald, Switzerland",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/First_Cliff_Walk_Felsen.jpg/1280px-First_Cliff_Walk_Felsen.jpg",
+        "admission": "Free walkway (Gondola ticket required)",
+        "isPaid": false,
+        "hours": "08:30–16:30 (Daily in winter)",
+        "desc": "Thrilling steel walkway curving around the dramatic limestone cliff face of Mount First (2,168m) with a 45m cantilever bridge directly facing the iconic snowy Eiger North Face.",
+        "mapsQuery": "First Cliff Walk by Tissot Grindelwald",
+        "coords": [
+          46.6588,
+          8.0538
+        ],
+        "aliases": [
+          "first cliff walk",
+          "cliff walk",
+          "tissot",
+          "first gondola",
+          "mount first",
+          "cliff walkway",
+          "suspension bridge",
+          "eiger north face",
+          "cantilever abyss",
+          "suspended first cliff walk"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/First_Cliff_Walk_Felsen.jpg/1280px-First_Cliff_Walk_Felsen.jpg",
+            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Featured Landmark View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/First_Cliff_Walk.jpg/1280px-First_Cliff_Walk.jpg",
+            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Wide-Angle Perspective"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/First_Cliff_Walk_Steg.jpg/1280px-First_Cliff_Walk_Steg.jpg",
+            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Architectural Detail"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/First_Cliff_Walk_Br%C3%BCcke.jpg/1280px-First_Cliff_Walk_Br%C3%BCcke.jpg",
+            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Atmospheric Angle"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg/1280px-Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg",
+            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Alternate Vantage Point"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/First_Cliff_Walk_Felsen.jpg/1280px-First_Cliff_Walk_Felsen.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/First_Cliff_Walk.jpg/1280px-First_Cliff_Walk.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/First_Cliff_Walk_Steg.jpg/1280px-First_Cliff_Walk_Steg.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/First_Cliff_Walk_Br%C3%BCcke.jpg/1280px-First_Cliff_Walk_Br%C3%BCcke.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg/1280px-Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg"
+        ]
+      },
+      {
+        "name": "Grindelwald Alpine Valley & Eiger North Face",
+        "category": "🏡 Swiss Alpine Village & Peaks",
+        "time": "Morning & 1-Hr Sit-Down Lunch (09:40 – 13:15)",
+        "location": "Dorfstrasse, 3818 Grindelwald, Switzerland",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
+        "admission": "Free ($0 AUD)",
+        "isPaid": false,
+        "hours": "Open 24/7",
+        "desc": "Fairytale glacier village nestled beneath the sheer 1,800m north face of the Eiger, dotted with traditional timber chalets and scenic snowy slopes.",
+        "mapsQuery": "Grindelwald Switzerland",
+        "coords": [
+          46.6242,
+          8.0414
+        ],
+        "aliases": [
+          "grindelwald",
+          "eiger",
+          "eiger north face",
+          "grindelwald village",
+          "alpine valley",
+          "chalets",
+          "swiss chalets"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Featured Landmark View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg/1280px-Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Wide-Angle Perspective"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg/1280px-Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Architectural Detail"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg/1280px-Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Atmospheric Angle"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swisstopo_Eiger_-_Grindelwald.jpg/1280px-Swisstopo_Eiger_-_Grindelwald.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Alternate Vantage Point"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg/1280px-Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg/1280px-Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg/1280px-Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swisstopo_Eiger_-_Grindelwald.jpg/1280px-Swisstopo_Eiger_-_Grindelwald.jpg"
+        ]
+      },
+      {
+        "name": "Lake Brienz Turquoise Shoreline & Mountain Reflections",
+        "category": "🌊 Glacial Alpine Lake",
+        "time": "Afternoon (13:55 – 15:45 · PostBus 103)",
+        "location": "Lake Brienz, 3807 Iseltwald, Switzerland",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
+        "admission": "Free ($0 AUD)",
+        "isPaid": false,
+        "hours": "Open 24/7 (PostBus 103 hourly)",
+        "desc": "Breathtaking glacial lake famous for its luminous turquoise waters and sheer mountain slopes reflecting snow-capped peaks along PostBus Route 103.",
+        "mapsQuery": "Lake Brienz Switzerland",
+        "coords": [
+          46.7115,
+          7.9628
+        ],
+        "aliases": [
+          "lake brienz",
+          "brienzersee",
+          "turquoise shoreline",
+          "postbus 103",
+          "lake brienz shoreline",
+          "mountain reflections",
+          "shoreline"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
+            "caption": "Lake Brienz Shoreline & Alpine Peaks - Featured Panoramic View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/5505_-_Iseltwald_-_Brienzersee.JPG/1280px-5505_-_Iseltwald_-_Brienzersee.JPG",
+            "caption": "Turquoise Glacial Water along Lake Brienz - Lakeshore Road"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/5506_-_Iseltwald_-_Brienzersee.JPG/1280px-5506_-_Iseltwald_-_Brienzersee.JPG",
+            "caption": "Snow-Kissed Mountains Rising above Lake Brienz - Reflections"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/5507_-_Iseltwald_-_Brienzersee.JPG/1280px-5507_-_Iseltwald_-_Brienzersee.JPG",
+            "caption": "PostBus 103 Route wrapping around Lake Brienz - Coastal Vista"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/5508_-_Iseltwald_-_Brienzersee.JPG/1280px-5508_-_Iseltwald_-_Brienzersee.JPG",
+            "caption": "Winter Atmosphere on Lake Brienz - Serene Alpine Shoreline"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/5505_-_Iseltwald_-_Brienzersee.JPG/1280px-5505_-_Iseltwald_-_Brienzersee.JPG",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/5506_-_Iseltwald_-_Brienzersee.JPG/1280px-5506_-_Iseltwald_-_Brienzersee.JPG",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/5507_-_Iseltwald_-_Brienzersee.JPG/1280px-5507_-_Iseltwald_-_Brienzersee.JPG",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/5508_-_Iseltwald_-_Brienzersee.JPG/1280px-5508_-_Iseltwald_-_Brienzersee.JPG"
+        ]
+      },
+      {
+        "name": "Iseltwald Landing Stage (Lake Brienz CLOY Pier)",
+        "category": "🎬 Scenic Lake Landmark",
+        "time": "Afternoon (14:05 – 15:25 · Captain Ri Piano Jetty)",
+        "location": "Am Strand 1, 3807 Iseltwald, Switzerland",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
+        "admission": "5 CHF (~A$9 AUD)",
+        "isPaid": true,
+        "hours": "Open 24/7 (Card turnstile access)",
+        "desc": "Iconic wooden jetty extending into the pristine, mirror-like turquoise waters of Lake Brienz made world-famous by the drama series Crash Landing on You.",
+        "mapsQuery": "Iseltwald Landing Stage Lake Brienz",
+        "coords": [
+          46.7118,
+          7.9628
+        ],
+        "aliases": [
+          "iseltwald",
+          "lake brienz",
+          "cloy",
+          "cloy pier",
+          "landing stage",
+          "pier",
+          "crash landing on you",
+          "crash landing",
+          "brienz",
+          "pier crash landing on you",
+          "dock",
+          "piano theme",
+          "piano pier",
+          "turnstile"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
+            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Featured Landmark View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/5505_-_Iseltwald_-_Brienzersee.JPG/1280px-5505_-_Iseltwald_-_Brienzersee.JPG",
+            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Wide-Angle Perspective"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/5506_-_Iseltwald_-_Brienzersee.JPG/1280px-5506_-_Iseltwald_-_Brienzersee.JPG",
+            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Architectural Detail"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/5507_-_Iseltwald_-_Brienzersee.JPG/1280px-5507_-_Iseltwald_-_Brienzersee.JPG",
+            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Atmospheric Angle"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/5508_-_Iseltwald_-_Brienzersee.JPG/1280px-5508_-_Iseltwald_-_Brienzersee.JPG",
+            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Alternate Vantage Point"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/5505_-_Iseltwald_-_Brienzersee.JPG/1280px-5505_-_Iseltwald_-_Brienzersee.JPG",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/5506_-_Iseltwald_-_Brienzersee.JPG/1280px-5506_-_Iseltwald_-_Brienzersee.JPG",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/5507_-_Iseltwald_-_Brienzersee.JPG/1280px-5507_-_Iseltwald_-_Brienzersee.JPG",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/5508_-_Iseltwald_-_Brienzersee.JPG/1280px-5508_-_Iseltwald_-_Brienzersee.JPG"
+        ]
+      }
+    ]
+  },
+  {
+    "dayNum": 14,
+    "day": "Day 14",
+    "date": "28 Dec 2026",
+    "city": "Lauterbrunnen, Mürren & Schilthorn (Flex Day B)",
+    "country": "Switzerland",
+    "countryFilter": "switzerland",
+    "badgeClass": "badge-ch",
+    "title": "Flex Day B (Sky #2): Car-Free Mürren, Schilthorn 2,970m & Free PostBus 141",
+    "stay": "Valley Hostel, Lauterbrunnen (Night 4 of 4 · Confirmed: 5275.904.352)",
+    "transit": "🚠 Grütschalp + 🚂 BLM Rail + 🚠 Schilthorn Direct (<4m) + 🚌 FREE PostBus 141",
+    "coords": [
+      46.5594,
+      7.8927
     ],
     "sights": [
       {
@@ -2220,330 +2539,11 @@ window.galleryData = [
           "https://upload.wikimedia.org/wikipedia/commons/e/eb/Piz_Gloria%2C_Schilthorn_%28_Ank_Kumar%29_04.jpg",
           "https://upload.wikimedia.org/wikipedia/commons/8/89/Piz_Gloria%2C_The_revolving_restaurant_at_Schilthorn%2C_Swiss_Alps_%28Ank_Kumar%29_01.jpg"
         ]
-      }
-    ]
-  },
-  {
-    "dayNum": 13,
-    "day": "Day 13",
-    "date": "27 Dec 2026",
-    "city": "Wengen, Jungfraujoch & Grindelwald",
-    "country": "Switzerland",
-    "countryFilter": "switzerland",
-    "badgeClass": "badge-ch",
-    "title": "Kleine Scheidegg, Jungfraujoch Top of Europe & Grindelwald First Cliff Walk",
-    "stay": "Valley Hostel, Lauterbrunnen (Night 3 of 4 · Confirmed: 5275.904.352)",
-    "transit": "🚂 Wengernalpbahn (07:55) + Jungfraubahn + 🚡 Eiger Express 3S + First Gondola",
-    "coords": [
-      46.5853,
-      7.9609
-    ],
-    "sights": [
-      {
-        "name": "Kleine Scheidegg High Alpine Pass (CLOY Filming Location)",
-        "category": "🚂 Historic Cogwheel Pass (2,061m)",
-        "time": "Morning (09:30 – 10:45 · En Route to Jungfraujoch)",
-        "location": "Kleine Scheidegg, 3823 Lauterbrunnen, Switzerland",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg/1280px-Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg",
-        "admission": "Included in transit / cogwheel rail",
-        "isPaid": false,
-        "hours": "Wengernalpbahn active daily",
-        "desc": "High alpine pass at 2,061m directly below the sheer Eiger North Face, where Captain Ri and Yoon Se-ri watched paragliders cruise over snowy Swiss peaks in Crash Landing on You.",
-        "mapsQuery": "Kleine Scheidegg Switzerland",
-        "coords": [
-          46.5853,
-          7.9609
-        ],
-        "aliases": [
-          "kleine scheidegg",
-          "cloy",
-          "crash landing on you",
-          "paragliders",
-          "cogwheel train",
-          "wengernalpbahn",
-          "scheidegg",
-          "high pass",
-          "mountain pass",
-          "high mountain pass"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg/1280px-Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg",
-            "caption": "Kleine Scheidegg High Pass directly beneath Eiger North Face - Featured View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg/1280px-Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg",
-            "caption": "Historic Cogwheel Rail Station at Kleine Scheidegg - Alpine Platform"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Eiger-KleineScheidegg.jpg/1280px-Eiger-KleineScheidegg.jpg",
-            "caption": "Kleine Scheidegg Alpine Meadows & Glacial Slopes - CLOY Panorama"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/HPS_Kleine_Scheidegg_03.JPG/1280px-HPS_Kleine_Scheidegg_03.JPG",
-            "caption": "Wengernalpbahn Mountain Train climbing to Kleine Scheidegg Pass"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20060704.Kleine_Scheidegg.-024.jpg/1280px-20060704.Kleine_Scheidegg.-024.jpg",
-            "caption": "Kleine Scheidegg Grand Mountain Hotel & Alpine Crossroads"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg/1280px-Kleine_Scheidegg_Eiger_Nordwand_%285057057931%29.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg/1280px-Jungfraubahn_train_at_the_Kleine_Scheidegg_railway_station.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Eiger-KleineScheidegg.jpg/1280px-Eiger-KleineScheidegg.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/HPS_Kleine_Scheidegg_03.JPG/1280px-HPS_Kleine_Scheidegg_03.JPG",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20060704.Kleine_Scheidegg.-024.jpg/1280px-20060704.Kleine_Scheidegg.-024.jpg"
-        ]
       },
       {
-        "name": "Grindelwald Alpine Valley & Eiger North Face",
-        "category": "🏡 Swiss Alpine Village & Peaks",
-        "time": "Afternoon (13:30 – 14:15 · Eiger Express Descent)",
-        "location": "Dorfstrasse, 3818 Grindelwald, Switzerland",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
-        "admission": "Free ($0 AUD)",
-        "isPaid": false,
-        "hours": "Open 24/7",
-        "desc": "Fairytale glacier village nestled beneath the sheer 1,800m north face of the Eiger, dotted with traditional timber chalets and scenic snowy slopes.",
-        "mapsQuery": "Grindelwald Switzerland",
-        "coords": [
-          46.6242,
-          8.0414
-        ],
-        "aliases": [
-          "grindelwald",
-          "eiger",
-          "eiger north face",
-          "grindelwald village",
-          "alpine valley",
-          "chalets",
-          "swiss chalets"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Featured Landmark View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg/1280px-Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Wide-Angle Perspective"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg/1280px-Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Architectural Detail"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg/1280px-Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Atmospheric Angle"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swisstopo_Eiger_-_Grindelwald.jpg/1280px-Swisstopo_Eiger_-_Grindelwald.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Alternate Vantage Point"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg/1280px-Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg/1280px-Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg/1280px-Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swisstopo_Eiger_-_Grindelwald.jpg/1280px-Swisstopo_Eiger_-_Grindelwald.jpg"
-        ]
-      },
-      {
-        "name": "First Cliff Walk by Tissot (Mount First, 2,168m)",
-        "category": "🏔️ Alpine Suspension Walkway",
-        "time": "Afternoon (14:15 – 16:00 · Before 16:00 Last Ascent)",
-        "location": "First 2168m, 3818 Grindelwald, Switzerland",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/First_Cliff_Walk_Felsen.jpg/1280px-First_Cliff_Walk_Felsen.jpg",
-        "admission": "Free walkway (Gondola ticket required)",
-        "isPaid": false,
-        "hours": "08:30–16:30 (Daily in winter)",
-        "desc": "Thrilling steel walkway curving around the dramatic limestone cliff face of Mount First (2,168m) with a 45m cantilever bridge directly facing the iconic snowy Eiger North Face.",
-        "mapsQuery": "First Cliff Walk by Tissot Grindelwald",
-        "coords": [
-          46.6588,
-          8.0538
-        ],
-        "aliases": [
-          "first cliff walk",
-          "cliff walk",
-          "tissot",
-          "first gondola",
-          "mount first",
-          "cliff walkway",
-          "suspension bridge",
-          "eiger north face",
-          "cantilever abyss",
-          "suspended first cliff walk"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/First_Cliff_Walk_Felsen.jpg/1280px-First_Cliff_Walk_Felsen.jpg",
-            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Featured Landmark View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/First_Cliff_Walk.jpg/1280px-First_Cliff_Walk.jpg",
-            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Wide-Angle Perspective"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/First_Cliff_Walk_Steg.jpg/1280px-First_Cliff_Walk_Steg.jpg",
-            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Architectural Detail"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/First_Cliff_Walk_Br%C3%BCcke.jpg/1280px-First_Cliff_Walk_Br%C3%BCcke.jpg",
-            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Atmospheric Angle"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg/1280px-Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg",
-            "caption": "First Cliff Walk by Tissot (Mount First, 2,168m) - Alternate Vantage Point"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/First_Cliff_Walk_Felsen.jpg/1280px-First_Cliff_Walk_Felsen.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/First_Cliff_Walk.jpg/1280px-First_Cliff_Walk.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/First_Cliff_Walk_Steg.jpg/1280px-First_Cliff_Walk_Steg.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/First_Cliff_Walk_Br%C3%BCcke.jpg/1280px-First_Cliff_Walk_Br%C3%BCcke.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg/1280px-Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg"
-        ]
-      }
-    ]
-  },
-  {
-    "dayNum": 14,
-    "day": "Day 14",
-    "date": "28 Dec 2026",
-    "city": "Lake Brienz, Iseltwald, Sigriswil & Thun",
-    "country": "Switzerland",
-    "countryFilter": "switzerland",
-    "badgeClass": "badge-ch",
-    "title": "CLOY Lake Brienz Piano Pier, Panoramabrücke Sigriswil & Lake Thun",
-    "stay": "Valley Hostel, Lauterbrunnen (Night 4 of 4 · Confirmed: 5275.904.352)",
-    "transit": "🚆 BOB Train + 🚌 PostBus 103 (Iseltwald) + 🚌 STI Bus 21 / 25 (Sigriswil & Thun)",
-    "coords": [
-      46.7115,
-      7.9628
-    ],
-    "sights": [
-      {
-        "name": "Lake Brienz Turquoise Shoreline & Mountain Reflections",
-        "category": "🌊 Glacial Alpine Lake",
-        "time": "Morning (08:35 – 10:00)",
-        "location": "Lake Brienz, 3807 Iseltwald, Switzerland",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
-        "admission": "Free ($0 AUD)",
-        "isPaid": false,
-        "hours": "Open 24/7 (PostBus 103 hourly)",
-        "desc": "Breathtaking glacial lake famous for its luminous turquoise waters and sheer mountain slopes reflecting snow-capped peaks along PostBus Route 103.",
-        "mapsQuery": "Lake Brienz Switzerland",
-        "coords": [
-          46.7115,
-          7.9628
-        ],
-        "aliases": [
-          "lake brienz",
-          "brienzersee",
-          "turquoise shoreline",
-          "postbus 103",
-          "lake brienz shoreline",
-          "mountain reflections",
-          "shoreline"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
-            "caption": "Lake Brienz Shoreline & Alpine Peaks - Featured Panoramic View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/5505_-_Iseltwald_-_Brienzersee.JPG/1280px-5505_-_Iseltwald_-_Brienzersee.JPG",
-            "caption": "Turquoise Glacial Water along Lake Brienz - Lakeshore Road"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/5506_-_Iseltwald_-_Brienzersee.JPG/1280px-5506_-_Iseltwald_-_Brienzersee.JPG",
-            "caption": "Snow-Kissed Mountains Rising above Lake Brienz - Reflections"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/5507_-_Iseltwald_-_Brienzersee.JPG/1280px-5507_-_Iseltwald_-_Brienzersee.JPG",
-            "caption": "PostBus 103 Route wrapping around Lake Brienz - Coastal Vista"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/5508_-_Iseltwald_-_Brienzersee.JPG/1280px-5508_-_Iseltwald_-_Brienzersee.JPG",
-            "caption": "Winter Atmosphere on Lake Brienz - Serene Alpine Shoreline"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/5505_-_Iseltwald_-_Brienzersee.JPG/1280px-5505_-_Iseltwald_-_Brienzersee.JPG",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/5506_-_Iseltwald_-_Brienzersee.JPG/1280px-5506_-_Iseltwald_-_Brienzersee.JPG",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/5507_-_Iseltwald_-_Brienzersee.JPG/1280px-5507_-_Iseltwald_-_Brienzersee.JPG",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/5508_-_Iseltwald_-_Brienzersee.JPG/1280px-5508_-_Iseltwald_-_Brienzersee.JPG"
-        ]
-      },
-      {
-        "name": "Iseltwald Landing Stage (Lake Brienz CLOY Pier)",
-        "category": "🎬 Scenic Lake Landmark",
-        "time": "Morning (10:00 – 12:15)",
-        "location": "Am Strand 1, 3807 Iseltwald, Switzerland",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
-        "admission": "5 CHF (~A$9 AUD)",
-        "isPaid": true,
-        "hours": "Open 24/7 (Card turnstile access)",
-        "desc": "Iconic wooden jetty extending into the pristine, mirror-like turquoise waters of Lake Brienz made world-famous by the drama series Crash Landing on You.",
-        "mapsQuery": "Iseltwald Landing Stage Lake Brienz",
-        "coords": [
-          46.7118,
-          7.9628
-        ],
-        "aliases": [
-          "iseltwald",
-          "lake brienz",
-          "cloy",
-          "cloy pier",
-          "landing stage",
-          "pier",
-          "crash landing on you",
-          "crash landing",
-          "brienz",
-          "pier crash landing on you",
-          "dock",
-          "piano theme",
-          "piano pier",
-          "turnstile"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
-            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Featured Landmark View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/5505_-_Iseltwald_-_Brienzersee.JPG/1280px-5505_-_Iseltwald_-_Brienzersee.JPG",
-            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Wide-Angle Perspective"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/5506_-_Iseltwald_-_Brienzersee.JPG/1280px-5506_-_Iseltwald_-_Brienzersee.JPG",
-            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Architectural Detail"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/5507_-_Iseltwald_-_Brienzersee.JPG/1280px-5507_-_Iseltwald_-_Brienzersee.JPG",
-            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Atmospheric Angle"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/5508_-_Iseltwald_-_Brienzersee.JPG/1280px-5508_-_Iseltwald_-_Brienzersee.JPG",
-            "caption": "Iseltwald Landing Stage (Lake Brienz CLOY Pier) - Alternate Vantage Point"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/5505_-_Iseltwald_-_Brienzersee.JPG/1280px-5505_-_Iseltwald_-_Brienzersee.JPG",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/5506_-_Iseltwald_-_Brienzersee.JPG/1280px-5506_-_Iseltwald_-_Brienzersee.JPG",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/5507_-_Iseltwald_-_Brienzersee.JPG/1280px-5507_-_Iseltwald_-_Brienzersee.JPG",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/5508_-_Iseltwald_-_Brienzersee.JPG/1280px-5508_-_Iseltwald_-_Brienzersee.JPG"
-        ]
-      },
-      {
-        "name": "Traditional Swiss Cheese Fondue in Interlaken",
+        "name": "Traditional Swiss Cheese Fondue in Lauterbrunnen",
         "category": "🫕 Authentic Alpine Dining",
-        "time": "Evening (18:00 – 20:00)",
+        "time": "Final Swiss Alpine Evening (18:00 – 20:00)",
         "location": "Höheweg, 3800 Interlaken, Switzerland",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Interlaken_001.JPG/1280px-Interlaken_001.JPG",
         "admission": "Optional Dining / Meal",
@@ -2598,13 +2598,13 @@ window.galleryData = [
     "dayNum": 15,
     "day": "Day 15",
     "date": "29 Dec 2026",
-    "city": "Lauterbrunnen ➔ Bern ➔ Paris",
+    "city": "Lauterbrunnen ➔ Bern Temple ➔ Genève ➔ Paris",
     "country": "Transit",
     "countryFilter": "france",
     "badgeClass": "badge-transit",
-    "title": "Bern Switzerland Temple Session, UNESCO Old Town & High-Speed TGV Lyria to Paris",
+    "title": "Bern Temple, UNESCO Old Town & STRICT 16:04 IR 2526 + 18:23 TGV Lyria 9780",
     "stay": "Break & Home Paris Italie Porte de Choisy (Night 1 of 5 · Confirmed: 5135.300.413)",
-    "transit": "🚆 BOB / SBB IC + 🚆 S-Bahn S3/S4 + 🚄 High-Speed TGV Lyria + 🚇 Paris Metro Line 14",
+    "transit": "🚆 06:33 BOB+IC + 🎫 CHF 6 Libero Day Pass + 🚆 16:04 IR 2526 + 🚄 18:23 TGV 9780 (Ref LQWENR)",
     "coords": [
       47.0022,
       7.4582
@@ -2775,9 +2775,9 @@ window.galleryData = [
         ]
       },
       {
-        "name": "High-Speed TGV Lyria 9284 Bullet Train",
+        "name": "SBB IR 2526 (16:04) & TGV Lyria 9780 (18:23) to Paris",
         "category": "🚄 High-Speed International Rail",
-        "time": "Evening (17:34 – 22:08)",
+        "time": "STRICT 16:04 Bern ➔ 18:05 Genève ➔ 18:23 TGV 9780 ➔ 21:42 Paris",
         "location": "Basel SBB to Paris Gare de Lyon",
         "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/TGV_POS_4402_Gare_de_Lyon.jpg/1280px-TGV_POS_4402_Gare_de_Lyon.jpg",
         "admission": "Rail Transit (~€59 – €89)",

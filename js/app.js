@@ -207,162 +207,148 @@ const destinationData = [
   },
   {
     id: "lauterbrunnen-base",
-    name: "Zurich, Lucerne & Lauterbrunnen Base",
+    name: "Lucerne & Lauterbrunnen Base",
     country: "Switzerland",
     dates: "25 Dec 2026 (Day 11 · Valley Hostel Base)",
     coords: [46.5935, 7.9077],
     badgeClass: "badge-ch",
-    category: "CLOY Zurich Intro, Medieval Lucerne & Valley of 72 Waterfalls",
+    category: "Medieval Lucerne, Daylight Brünig Express & Valley of 72 Waterfalls",
     heroImage: "public/images/sights/staubbach-falls-lauterbrunnen.jpg",
-    description: "Christmas Day arrival in Switzerland: exploring Zurich's Lindenhof Hill (CLOY opening scene), medieval Lucerne's Chapel Bridge and Lion Monument, and riding the panoramic Luzern-Interlaken Express to our 4-night base at Valley Hostel in Lauterbrunnen.",
+    description: "Optimized Christmas Day arrival in Switzerland (No Zurich, only 1 luggage locker): calm morning across Lucerne's Chapel Bridge, Old Town squares & Lion Monument, followed by the 11:06 Luzern-Interlaken Express in full midday daylight past Lake Lungern (CLOY) to our 4-night base at Valley Hostel by 13:25 PM.",
     mustVisitSites: [
       {
-        name: "Lindenhof Hill & Münsterbrücke (Zurich)",
-        type: "CLOY Opening Title Sequence Viewpoint",
-        desc: "Elevated historic terrace above the Limmat River overlooking Grossmünster's twin towers and snow-dusted Alps.",
-        image: "public/images/sights/lindenhof-hill.jpg",
-        coords: [47.3728, 8.5414]
-      },
-      {
-        name: "Chapel Bridge (Kapellbrücke) & Lion Monument",
-        type: "Historic Medieval Lucerne",
-        desc: "14th-century covered wooden footbridge across the Reuss River and Lucerne's poignant sandstone Lion Monument.",
+        name: "Chapel Bridge (Kapellbrücke) & Old Town Lucerne",
+        type: "Historic Medieval Lucerne (08:00 – 11:00 AM)",
+        desc: "14th-century covered wooden footbridge across the Reuss River, painted Altstadt squares (Weinmarkt, Hirschenplatz, Kornmarkt), and Lion Monument.",
         image: "public/images/sights/kapellbruecke-lucerne.jpg",
         coords: [47.0516, 8.3075]
       },
       {
-        name: "Valley Hostel & Staubbach Falls Viewpoint",
-        type: "Confirmed 4-Night Swiss Alpine Base",
-        desc: "Cozy alpine base situated right on the Lauterbrunnen valley floor beneath the sheer 297m Staubbach Falls.",
+        name: "Lake Lungern (Midday Daylight Scenic Pass)",
+        type: "CLOY Finale Lakeside View from 11:06 Express",
+        desc: "Sit on the right side of the 11:06 Luzern–Interlaken Express over Brünig Pass to enjoy turquoise Lake Lungern and Lake Brienz in full daylight.",
+        image: "public/images/sights/lake-thun-spiez.jpg",
+        coords: [46.7870, 8.1570]
+      },
+      {
+        name: "Valley Hostel & Staubbach Falls",
+        type: "Confirmed 4-Night Alpine Base (Arr. 13:25 PM)",
+        desc: "Cozy alpine base on the Lauterbrunnen valley floor (Conf: 5275.904.352) — early arrival for afternoon rest, free digital Guest Card & flat stroll to 297m Staubbach Falls.",
         image: "public/images/sights/staubbach-falls-lauterbrunnen.jpg",
         coords: [46.5935, 7.9077]
       }
     ]
   },
   {
-    id: "muerren-schilthorn",
-    name: "Lauterbrunnen, Mürren & Schilthorn",
+    id: "jungfraujoch-grindelwald",
+    name: "Wengen & Jungfraujoch (Flex Day A)",
     country: "Switzerland",
-    dates: "26 Dec 2026 (Day 12 · 2,970m Summit)",
-    coords: [46.5594, 7.8927],
+    dates: "26 Dec 2026 (Day 12 · Clearest Sky #1 · Same Way Back)",
+    coords: [46.5483, 7.9806],
     badgeClass: "badge-ch",
-    category: "Car-Free Alpine Terrace & Schilthorn Piz Gloria",
-    heroImage: "public/images/sights/muerren-village.jpg",
-    description: "Ascending from Lauterbrunnen Valley past the 297m Staubbach Falls to car-free Mürren (1,638m), walking the cliffside Birg Thrill Walk (2,677m), and reaching the 2,970m Schilthorn Piz Gloria 360-degree summit.",
+    category: "3,454m Top of Europe & CLOY Paraglider Pass",
+    heroImage: "public/images/sights/schreckfeld-kleine-scheidegg.jpg",
+    description: "Flexible Day A (take on your clearest blue-sky morning): cogwheel ascent via car-free Wengen and Kleine Scheidegg (CLOY) to Jungfraujoch ('Top of Europe', 3,454m), returning the SAME WAY BACK (~1h 41m, only 1 transfer, zero Zweilütschinen confusion).",
     mustVisitSites: [
       {
-        name: "Staubbach Falls & Lauterbrunnen Valley",
-        type: "Iconic Glacial Waterfall",
-        desc: "Towering 297-meter waterfall cascading down vertical limestone cliffs right behind the traditional Swiss village church.",
-        image: "public/images/sights/staubbach-falls-lauterbrunnen.jpg",
-        coords: [46.5896, 7.9053]
+        name: "Wengen Village & Reformed Church Overlook",
+        type: "Car-Free Canyon Balcony (CHF 0 Extra)",
+        desc: "11-min Wengernalpbahn cogwheel ascent from Lauterbrunnen with an easy flat 300m stroll to the iconic Lauterbrunnen Valley canyon overlook.",
+        image: "public/images/sights/muerren-village.jpg",
+        coords: [46.6054, 7.9219]
       },
       {
-        name: "Mürren Alpine Village & BLM Mountain Rail",
-        type: "Car-Free Alpine Gem (1,638m)",
-        desc: "Perched on a high sunny cliff terrace directly facing the majestic trio of the Eiger, Mönch, and Jungfrau peaks.",
+        name: "Kleine Scheidegg (2,061m) & Jungfraujoch (3,454m)",
+        type: "CLOY Paraglider Pass & Top of Europe",
+        desc: "Real CLOY paraglider viewpoint right at Kleine Scheidegg station, followed by Europe's highest railway station with Sphinx Observatory, Aletsch Glacier & Ice Palace.",
+        image: "public/images/sights/schreckfeld-kleine-scheidegg.jpg",
+        coords: [46.5483, 7.9806]
+      }
+    ]
+  },
+  {
+    id: "iseltwald-sigriswil",
+    name: "Grindelwald First & Iseltwald (Flex Day C)",
+    country: "Switzerland",
+    dates: "27 Dec 2026 (Day 13 · Low-Fatigue Recovery Day)",
+    coords: [46.6608, 8.0536],
+    badgeClass: "badge-ch",
+    category: "09:00 Sleep-In · CLOY Reunion Slopes & Piano Pier",
+    heroImage: "public/images/destinations/grindelwald.jpg",
+    description: "Flexible Day C — Low-fatigue recovery day (ideal between two high-altitude summits): 09:00 AM start for your ONLY Grindelwald visit (First Cliff Walk & CLOY reunion slopes + 1-hr sit-down lunch), direct BOB to Interlaken Ost, and PostBus 103 to Captain Ri's Iseltwald Pier — back at Valley Hostel by 16:30 PM!",
+    mustVisitSites: [
+      {
+        name: "Grindelwald First (2,168m) & Cliff Walk by Tissot",
+        type: "CLOY Reunion Slopes · Zero Hiking",
+        desc: "Seated 25-min Firstbahn gondola ride up to the flat metal cliff walkway facing the Eiger North Face, followed by an unhurried 1-hr sit-down lunch in Grindelwald.",
+        image: "public/images/sights/grindelwald-first-cliff-walk.jpg",
+        coords: [46.6608, 8.0536]
+      },
+      {
+        name: "Iseltwald Landing Stage (Captain Ri's Piano Pier)",
+        type: "CLOY Signature Lake Brienz Scene",
+        desc: "Seated 20-min PostBus 103 ride along turquoise Lake Brienz to the famous wooden jetty (CHF 5 turnstile, Apple Pay accepted), returning early to Lauterbrunnen by 16:30 PM.",
+        image: "public/images/sights/iseltwald-landing-stage.jpg",
+        coords: [46.7114, 7.9626]
+      }
+    ]
+  },
+  {
+    id: "muerren-schilthorn",
+    name: "Mürren & Schilthorn (Flex Day B)",
+    country: "Switzerland",
+    dates: "28 Dec 2026 (Day 14 · Clearest Sky #2 · 2,970m)",
+    coords: [46.5594, 7.8927],
+    badgeClass: "badge-ch",
+    category: "Car-Free Alpine Terrace, Birg & 2,970m Piz Gloria",
+    heroImage: "public/images/sights/muerren-village.jpg",
+    description: "Flexible Day B (take on your 2nd clearest morning): Grütschalp cable car + cliffside BLM mountain rail to car-free Mürren (1,638m), Birg glass Thrill Walk & 2,970m Schilthorn Piz Gloria, descending via the NEW <4-min Direct Cable Car to Stechelberg + FREE PostBus 141.",
+    mustVisitSites: [
+      {
+        name: "Mürren Alpine Village & BLM Cliff Rail",
+        type: "Car-Free Alpine Terrace (1,638m)",
+        desc: "Scenic cliffside train (sit LEFT for Eiger, Mönch & Jungfrau views) and flat 10–15 min village walk through snowy Mürren to the Schilthornbahn.",
         image: "public/images/sights/muerren-village.jpg",
         coords: [46.5594, 7.8927]
       },
       {
         name: "Schilthorn / Piz Gloria (2,970m) & Birg Thrill Walk",
-        type: "360-Degree Summit & James Bond 007 Site",
-        desc: "High-alpine aerial cableway to Birg's glass-floor cliff walkway and the revolving Piz Gloria panorama terrace.",
+        type: "360° Summit & James Bond 007 Site",
+        desc: "Funifor cableway to Birg's cliffside glass walkway and Piz Gloria summit, plus the NEW steepest <4-min direct cable car down to Stechelberg & free PostBus 141.",
         image: "public/images/sights/grindelwald-valley.jpg",
         coords: [46.5575, 7.8353]
       }
     ]
   },
   {
-    id: "jungfraujoch-grindelwald",
-    name: "Jungfraujoch & Grindelwald First",
-    country: "Switzerland",
-    dates: "27 Dec 2026 (Day 13 · Top of Europe & CLOY)",
-    coords: [46.6242, 8.0414],
-    badgeClass: "badge-ch",
-    category: "3,454m Glacial Saddle & CLOY Reunion Slopes",
-    heroImage: "public/images/destinations/grindelwald.jpg",
-    description: "Cogwheel ascent via Wengen and Kleine Scheidegg to Jungfraujoch ('Top of Europe', 3,454m), descending on the Eiger Express 3S gondola to Grindelwald First (2,168m) for the Tissot Cliff Walk and CLOY paragliding reunion slopes.",
-    mustVisitSites: [
-      {
-        name: "Kleine Scheidegg & Jungfraujoch (3,454m)",
-        type: "Top of Europe & CLOY Paraglider Pass",
-        desc: "Europe's highest railway station with the Sphinx Observatory, Aletsch Glacier panorama, and sculpted Ice Palace.",
-        image: "public/images/sights/schreckfeld-kleine-scheidegg.jpg",
-        coords: [46.5483, 7.9806]
-      },
-      {
-        name: "Grindelwald First & Cliff Walk by Tissot",
-        type: "CLOY Paragliding & Reunion Vista",
-        desc: "Gondola ride up to 2,168 meters for the exhilarating metal walkway clinging to the mountain face facing the Eiger North Face.",
-        image: "public/images/sights/grindelwald-first-cliff-walk.jpg",
-        coords: [46.6608, 8.0536]
-      }
-    ]
-  },
-  {
-    id: "iseltwald-sigriswil",
-    name: "Iseltwald Pier, Sigriswil & Lake Thun",
-    country: "Switzerland",
-    dates: "28 Dec 2026 (Day 14 · CLOY Lakes Tour)",
-    coords: [46.7114, 7.9626],
-    badgeClass: "badge-ch",
-    category: "Captain Ri's Piano Pier & Sigriswil Suspension Bridge",
-    heroImage: "public/images/destinations/iseltwald.jpg",
-    description: "Ultimate Crash Landing on You lakes circuit: riding PostBus 103 along turquoise Lake Brienz to Captain Ri's wooden piano jetty at Iseltwald, crossing the 182m-high Panoramabrücke Sigriswil above Lake Thun, and strolling historic Thun Old Town.",
-    mustVisitSites: [
-      {
-        name: "Iseltwald Landing Stage (Captain Ri's Piano)",
-        type: "CLOY Signature Scene",
-        desc: "The famous wooden dock on Lake Brienz where Captain Ri played his piano song for his brother while Se-ri listened from the ferry.",
-        image: "public/images/sights/iseltwald-landing-stage.jpg",
-        coords: [46.7114, 7.9626]
-      },
-      {
-        name: "Panoramabrücke Sigriswil (CLOY Bridge Scene)",
-        type: "Suspension Bridge Landmark",
-        desc: "The 340-meter-long suspension bridge hanging 182 meters over Gummischlucht gorge with panoramic vistas of Lake Thun and Mount Niesen.",
-        image: "public/images/sights/panoramabruecke-sigriswil.jpg",
-        coords: [46.7180, 7.7079]
-      },
-      {
-        name: "Thun Old Town, Lock Bridges & Lake Thun",
-        type: "Medieval Castle & Alpine Lake",
-        desc: "Historic covered wooden sluice bridges over the Aare River and hilltop Thun Castle overlooking turquoise Lake Thun.",
-        image: "public/images/sights/lake-thun-spiez.jpg",
-        coords: [46.7594, 7.6288]
-      }
-    ]
-  },
-  {
     id: "bern-temple",
-    name: "Bern Temple, Old Town & TGV to Paris",
+    name: "Bern Temple, Old Town & TGV 9780",
     country: "Switzerland",
-    dates: "29 Dec 2026 (Day 15 · Temple & TGV 9284)",
+    dates: "29 Dec 2026 (Day 15 · STRICT 16:04 IR 2526 + TGV 9780)",
     coords: [47.0022, 7.4582],
     badgeClass: "badge-ch",
-    category: "Sacred Temple Worship, UNESCO Arcades & High-Speed Rail",
+    category: "Sacred Temple Worship, UNESCO Arcades & Confirmed Paris Rail",
     heroImage: "public/images/temples/bern-temple.jpg",
-    description: "A sacred 09:00 AM morning endowment session at the historic Bern Switzerland Temple in Zollikofen, unhurried afternoon in Bern's UNESCO medieval arcades and Rosengarten, and direct TGV Lyria 9284 bullet train to Paris Gare de Lyon.",
+    description: "06:33 train from Lauterbrunnen to Bern Hbf (CHF 6 Libero Day Pass Zones 100/101), confirmed 09:00 AM Bern Switzerland Temple endowment session, UNESCO arcades & Bus 10 Rosengarten, then STRICT 16:04 SBB IR 2526 to Genève & 18:23 TGV Lyria 9780 (Ref LQWENR) to Paris Gare de Lyon (21:42).",
     mustVisitSites: [
       {
         name: "Bern Switzerland LDS Temple",
         type: "Sacred Temple & Spiritual Sanctuary",
-        desc: "The historic first LDS temple in Europe (dedicated in 1955), nestled among tall alpine pine trees in Zollikofen with views of the snow-capped Alps.",
+        desc: "The historic first LDS temple in Europe (dedicated in 1955) in Zollikofen — 7–8 min S-Bahn + flat 4-min walk, covered by your CHF 6 Libero Day Pass.",
         image: "public/images/temples/bern-temple.jpg",
         coords: [47.0022, 7.4582]
       },
       {
         name: "Bern UNESCO Old Town & Rosengarten Panorama",
         type: "Medieval Sandstone Arcades & Aare River Loop",
-        desc: "15th-century covered shopping arcades, Zytglogge astronomical clock tower, and elevated Rose Garden viewpoint over the emerald Aare.",
+        desc: "15th-century covered arcades (Lauben), Zytglogge clock tower, Münster, Bear Park, Bus 10 Rosengarten & cheap Swiss chocolate shopping at Bern Hbf (leave Rosengarten by 15:15!).",
         image: "public/images/sights/bern-rosengarten.jpg",
         coords: [46.9472, 7.4595]
       },
       {
-        name: "High-Speed TGV Lyria 9284 to Paris Gare de Lyon",
-        type: "International High-Speed Rail",
-        desc: "Smooth evening high-speed rail connection (17:34–22:08) across the Franco-Swiss border directly into central Paris.",
+        name: "SBB IR 2526 (16:04) + TGV Lyria 9780 (18:23) to Paris",
+        type: "Confirmed Prepaid Rail (Ref LQWENR · CHF 175 Paid)",
+        desc: "STRICT 16:04 IR 2526 Bern Plat 7 ➔ Genève Plat 3 (18:05) · 18-min transfer ➔ 18:23 TGV Lyria 9780 (Coach 17, Seats 780/781) ➔ Paris Gare de Lyon (21:42).",
         image: "public/images/sights/tgv-lyria.jpg",
         coords: [46.9490, 7.4395]
       }
@@ -532,11 +518,11 @@ const itineraryOverview = [
   { id: "cologne-dusseldorf", flag: "🇩🇪", shortName: "Cologne & Düsseldorf", shortDates: "19–21 Dec" },
   { id: "frankfurt", flag: "🇩🇪", shortName: "Frankfurt & Temple", shortDates: "21–23 Dec" },
   { id: "strasbourg-colmar", flag: "🇫🇷", shortName: "Strasbourg & Colmar", shortDates: "23–25 Dec" },
-  { id: "lauterbrunnen-base", flag: "🇨🇭", shortName: "Zurich, Lucerne & Base", shortDates: "25 Dec" },
-  { id: "muerren-schilthorn", flag: "🇨🇭", shortName: "Mürren & Schilthorn", shortDates: "26 Dec" },
-  { id: "jungfraujoch-grindelwald", flag: "🇨🇭", shortName: "Jungfraujoch & First", shortDates: "27 Dec" },
-  { id: "iseltwald-sigriswil", flag: "🇨🇭", shortName: "Iseltwald & Sigriswil", shortDates: "28 Dec" },
-  { id: "bern-temple", flag: "🇨🇭", shortName: "Bern Temple & TGV", shortDates: "29 Dec" },
+  { id: "lauterbrunnen-base", flag: "🇨🇭", shortName: "Lucerne & Base", shortDates: "25 Dec" },
+  { id: "jungfraujoch-grindelwald", flag: "🇨🇭", shortName: "Jungfraujoch (Day A)", shortDates: "26 Dec" },
+  { id: "iseltwald-sigriswil", flag: "🇨🇭", shortName: "First & Iseltwald (Day C)", shortDates: "27 Dec" },
+  { id: "muerren-schilthorn", flag: "🇨🇭", shortName: "Schilthorn (Day B)", shortDates: "28 Dec" },
+  { id: "bern-temple", flag: "🇨🇭", shortName: "Bern Temple & TGV 9780", shortDates: "29 Dec" },
   { id: "paris", flag: "🇫🇷", shortName: "Paris & Versailles", shortDates: "29 Dec – 03 Jan" },
   { id: "london-return", flag: "🇬🇧", shortName: "London Return", shortDates: "04 Jan" }
 ];
@@ -823,9 +809,9 @@ const tripCalendarData = {
     country: 'Switzerland',
     countryClass: 'country-ch',
     flag: '🇨🇭',
-    city: 'Zurich & Lucerne ➔ Lauterbrunnen',
-    title: 'Zurich Morning & Lucerne Afternoon (Christmas Day)',
-    summary: 'FlixBus N846 (04:05 AM Strasbourg ➔ 07:10 AM Lucerne · Ref: 339 152 8020 · Seats 11C/11D), SBB lockers & 08:09 AM IR 70 train to Zurich (Lindenhof CLOY, Lake Zurich), afternoon in Lucerne (Chapel Bridge, Lion Monument), scenic Luzern-Interlaken Express via Lake Lungern to Valley Hostel (Night 1 of 4).',
+    city: 'Lucerne ➔ Lauterbrunnen (No Zurich)',
+    title: 'Lucerne Morning & Daylight Brünig Express to Lauterbrunnen',
+    summary: 'FlixBus N846 (04:05 AM Strasbourg ➔ 07:10 AM Lucerne · Ref: 339 152 8020 · Seats 11C/11D), ONLY 1 SBB locker (~CHF 9–12), calm Lucerne Old Town walk (08:00–11:00: Chapel Bridge, Altstadt squares, Lion Monument), 11:06 Luzern–Interlaken Express in midday daylight past Lake Lungern (CLOY), arrive Valley Hostel 13:25 PM + nap & Staubbach Falls (Night 1 of 4).',
     destIndex: 5,
     tableDayId: 'Day-11'
   },
@@ -838,9 +824,9 @@ const tripCalendarData = {
     country: 'Switzerland',
     countryClass: 'country-ch',
     flag: '🇨🇭',
-    city: 'Lauterbrunnen & Schilthorn Ridge',
-    title: 'Staubbach Falls, Mürren & 2,970m Schilthorn',
-    summary: 'Staubbach Falls ice cascades, Grütschalp mountain train to Mürren, Birg Thrill Walk, Schilthorn Piz Gloria summit (2,970m, 007 museum), valley return via Stechelberg to Valley Hostel (Night 2 of 4).',
+    city: 'Wengen & Jungfraujoch (Flex Day A)',
+    title: 'Flex Day A (Sky #1): Jungfraujoch & Wengen — Same Way Back',
+    summary: 'Weather-swappable Day A (check jungfrau.ch at 7:30 AM): 07:55 cogwheel to car-free Wengen (CHF 0 extra) & Kleine Scheidegg (CLOY), Jungfraujoch Top of Europe (3,454m) & Ice Palace, return SAME WAY BACK (~1h 41m, 1 transfer) to Valley Hostel (Night 2 of 4).',
     destIndex: 6,
     tableDayId: 'Day-12'
   },
@@ -853,9 +839,9 @@ const tripCalendarData = {
     country: 'Switzerland',
     countryClass: 'country-ch',
     flag: '🇨🇭',
-    city: 'Jungfraujoch & Grindelwald CLOY Sites',
-    title: 'Jungfraujoch Top of Europe & Grindelwald First',
-    summary: '07:55 AM cogwheel to Wengen & Kleine Scheidegg (CLOY pass), Jungfraujoch Top of Europe (3,454m) & Ice Palace, 13:30 PM Eiger Express to Grindelwald First & Tissot Cliff Walk (14:15 PM), return Valley Hostel (Night 3 of 4).',
+    city: 'Grindelwald First & Iseltwald (Flex Day C)',
+    title: 'Flex Day C (Low-Fatigue Recovery): 09:00 Start · First & Iseltwald',
+    summary: 'Sleep-in 09:00 AM recovery day (ONLY Grindelwald visit): Grindelwald First gondola & Tissot Cliff Walk (CLOY · 09:50–12:00), relaxed 1-hr sit-down lunch, direct 35m BOB to Interlaken Ost, PostBus 103 to Iseltwald Pier (CLOY), back at Valley Hostel by 16:30 PM! (Night 3 of 4).',
     destIndex: 7,
     tableDayId: 'Day-13'
   },
@@ -868,9 +854,9 @@ const tripCalendarData = {
     country: 'Switzerland',
     countryClass: 'country-ch',
     flag: '🇨🇭',
-    city: 'Iseltwald Pier, Sigriswil & Lake Thun',
-    title: 'The Ultimate CLOY & Lakes Exploration',
-    summary: 'PostBus 103 to Iseltwald Pier (Captain Ri piano jetty), Höhematte & Victoria-Jungfrau, Panoramabrücke Sigriswil (182m bridge), historic Thun lock bridges & Castle, return Valley Hostel (Night 4 of 4).',
+    city: 'Mürren & Schilthorn 2,970m (Flex Day B)',
+    title: 'Flex Day B (Sky #2): Schilthorn & Mürren Loop (Free PostBus 141)',
+    summary: 'Weather-swappable Day B (check schilthorn.ch at 7:30 AM): Grütschalp cable car + BLM cliff train (sit LEFT) to Mürren (1,638m), Birg Thrill Walk & Schilthorn Piz Gloria (2,970m), NEW steepest <4m Direct Cable Car to Stechelberg + FREE PostBus 141 to Valley Hostel (Night 4 of 4).',
     destIndex: 8,
     tableDayId: 'Day-14'
   },
@@ -883,9 +869,9 @@ const tripCalendarData = {
     country: 'France',
     countryClass: 'country-fr',
     flag: '🇫🇷',
-    city: 'Bern UNESCO Old Town ➔ Paris',
-    title: 'Bern Temple Session, UNESCO Old Town & TGV Lyria to Paris',
-    summary: '06:20 AM Valley Hostel checkout (06:33 AM train), Bern Hbf lockers, confirmed 09:00 AM Bern Switzerland Temple session (arrive 08:30 AM), UNESCO arcades & Rosengarten, 17:34 TGV Lyria 9284 to Paris Break & Home (Night 1 of 5).',
+    city: 'Bern Temple & Old Town ➔ Genève ➔ Paris',
+    title: 'Bern Temple, Old Town & STRICT 16:04 IR 2526 + 18:23 TGV 9780',
+    summary: '06:20 checkout (06:33 train), Bern Hbf lockers & CHF 6 Libero Day Pass, confirmed 09:00 AM Bern Temple session, UNESCO arcades & Bus 10 Rosengarten (leave by 15:15!), STRICT 16:04 IR 2526 ➔ Genève (18:05) ➔ 18:23 TGV Lyria 9780 (Ref LQWENR, Coach 17 Seats 780/781) ➔ Paris (21:42) ➔ Apple Wallet Navigo Metro 14/7 (Night 1 of 5).',
     destIndex: 9,
     tableDayId: 'Day-15'
   },
@@ -2896,7 +2882,7 @@ const itineraryData = [
   {
     "day": "Day 11",
     "date": "25 Dec 2026 (Fri)",
-    "city": "Zurich & Lucerne ➔ Lauterbrunnen",
+    "city": "Lucerne ➔ Lauterbrunnen (No Zurich)",
     "country": "Switzerland",
     "weather": {
       "icon": "⛅",
@@ -2905,240 +2891,83 @@ const itineraryData = [
       "cond": "Partly sunny, freezing night",
       "note": "Sub-zero Alps arrival · thermals",
       "tone": "snow",
-      "city": "Lucerne / Zurich",
+      "city": "Lucerne / Lauterbrunnen",
       "url": "https://www.accuweather.com/en/ch/lucerne/313524/december-weather/313524"
     },
     "badgeClass": "badge-ch",
     "cardHighlight": "highlight-ch",
-    "title": "Zurich Morning & Lucerne Afternoon (Christmas Day) ➔ Lauterbrunnen",
+    "title": "Optimized Christmas Day: Lucerne Morning (1 Locker) & Midday Daylight Express ➔ Lauterbrunnen",
     "locations": [
       {
         "name": "FlixBus Route N846 (Strasbourg ➔ Lucerne)",
-        "coords": [
-          47.81,
-          7.91
-        ]
+        "coords": [47.81, 7.91]
       },
       {
-        "name": "Bahnhof Luzern (SBB Luggage Lockers)",
-        "coords": [
-          47.0502,
-          8.3103
-        ]
-      },
-      {
-        "name": "Zürich HB",
-        "coords": [
-          47.3782,
-          8.5402
-        ]
-      },
-      {
-        "name": "Lindenhof Hill (Zurich)",
-        "badge": "🎬 CLOY: Opening Title Sequence Viewpoint",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          47.3728,
-          8.5414
-        ]
-      },
-      {
-        "name": "Münsterbrücke (Zurich)",
-        "badge": "🎬 CLOY: River Bridge & Grossmünster",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          47.3699,
-          8.5432
-        ]
-      },
-      {
-        "name": "Lake Zurich Promenade (Bürkliplatz & Bellevue)",
-        "coords": [
-          47.3663,
-          8.5413
-        ]
+        "name": "Bahnhof Luzern (SBB Luggage Lockers · ONLY 1 Locker)",
+        "coords": [47.0502, 8.3103]
       },
       {
         "name": "Chapel Bridge (Kapellbrücke & Water Tower, Lucerne)",
-        "coords": [
-          47.0516,
-          8.3075
-        ]
+        "coords": [47.0516, 8.3075]
       },
       {
-        "name": "Old Town Lucerne (Altstadt Painted Squares)",
-        "coords": [
-          47.0526,
-          8.3045
-        ]
+        "name": "Old Town Lucerne (Weinmarkt, Hirschenplatz, Kornmarkt & Kapellplatz)",
+        "coords": [47.0526, 8.3045]
       },
       {
         "name": "Lion Monument (Löwendenkmal, Lucerne)",
-        "coords": [
-          47.0583,
-          8.3108
-        ]
+        "coords": [47.0583, 8.3108]
       },
       {
-        "name": "Luzern-Interlaken Express (Brünig Pass & Lake Lungern)",
+        "name": "Luzern-Interlaken Express (11:06 Midday Daylight · Lake Lungern)",
         "badge": "🎬 CLOY: Finale Lakeside Cottage Scene",
         "badgeClass": "badge-cloy",
-        "coords": [
-          46.7865,
-          8.156
-        ]
+        "coords": [46.7865, 8.156]
       },
       {
-        "name": "Valley Hostel (Fuhren 423, Lauterbrunnen)",
-        "coords": [
-          46.5956,
-          7.9079
-        ]
+        "name": "Interlaken Ost (13:05 BOB Lauterbrunnen Carriage)",
+        "coords": [46.69043, 7.86905]
+      },
+      {
+        "name": "Valley Hostel (Fuhren 423, Lauterbrunnen) & Staubbach Falls",
+        "coords": [46.5956, 7.9079]
       }
     ],
     "activities": [
-      "• <u>FlixBus Route N846</u> departs <u>Strasbourg Place de l'Étoile</u> (04:05 AM) &amp; arrives at <u>Luzern (Landenberg)</u> at 07:10 AM (Booking Ref: <b>339 152 8020</b> · Seats <b>11C &amp; 11D</b>); short hop to <u>Bahnhof Luzern</u> to lock bags in <u>SBB lockers</u>.",
-      "• Direct <u>SBB IR 70 Train</u> to <u>Zürich HB</u> (08:09 AM – 08:55 AM) right at winter sunrise.",
-      "• Flat stroll to <u>Lindenhof Hill</u> (<i>Crash Landing on You</i> opening title viewpoint) & <u>Münsterbrücke</u>, then <u>VBZ Tram 4/11</u> along <u>Lake Zurich (Zürichsee)</u> promenade (<u>Bürkliplatz</u> & <u>Bellevue</u>) and back to <u>Zürich HB</u>.",
-      "• Return train to <u>Bahnhof Luzern</u> (arr 13:25); walk across <u>Chapel Bridge (Kapellbrücke)</u> & <u>Old Town Lucerne (Altstadt)</u> painted squares.",
-      "• Ride <u>VBL Bus 1/19</u> (4 min from <u>Schwanenplatz</u> to <u>Löwenplatz</u>) to <u>Lion Monument (Löwendenkmal)</u> and back to <u>Bahnhof Luzern</u>, avoiding hilly cobblestone round-trip.",
-      "• <u>Luzern-Interlaken Express</u> (18:06 PM) over <u>Brünig Pass</u> along <u>Lake Lungern</u> (CLOY finale) + <u>BOB Mountain Train</u> to <u>Lauterbrunnen</u> & <u>Valley Hostel</u> (20:30 PM; Conf: 5275.904.352)."
+      "• <u>FlixBus Route N846</u> departs <u>Strasbourg Place de l'Étoile</u> (04:05 AM) &amp; arrives <u>Luzern (Landenberg)</u> at <b>07:10 AM</b> (Booking Ref: <b>339 152 8020</b> · Seats <b>11C &amp; 11D</b>); short walk/hop to <u>Bahnhof Luzern</u> and lock bags <b>ONCE</b> (~CHF 9–12, Apple Pay) — <i>Zurich dropped to save CHF 54, double lockers &amp; 4+ hours!</i>",
+      "• Calm flat Christmas morning stroll (<b>08:00 – 11:00 AM</b>): <u>Chapel Bridge (Kapellbrücke)</u>, <u>Weinmarkt</u>, <u>Hirschenplatz</u>, <u>Kornmarkt</u>, <u>Kapellplatz</u> &amp; <u>Lion Monument</u> (optionally ride VBL Bus 1/19, 4 min).",
+      "• Retrieve bags &amp; board the <b>11:06 AM</b> <u>Luzern–Interlaken Express</u> (Track 4, 1h 48m direct) over <u>Brünig Pass</u> in <b>FULL MIDDAY DAYLIGHT</b> — sit on the <b>RIGHT side</b> for <u>Lake Lungern (CLOY)</u> &amp; <u>Lake Brienz</u> views!",
+      "• Quick transfer at <u>Interlaken Ost</u> (12:54 → <b>13:05 BOB</b> — board the front carriage clearly labeled <b>\"Lauterbrunnen\"</b>!) arriving <u>Lauterbrunnen</u> at <b>13:25 PM</b>.",
+      "• Drop bags FREE at <u>Valley Hostel</u> (Conf: <b>5275.904.352</b>), grab your free digital <b>Lauterbrunnen Guest Card</b> (makes PostBus 141 FREE!), nap after your 3 AM wake-up &amp; enjoy an unhurried flat walk to <u>Staubbach Falls</u>."
     ],
     "stayTitle": "Valley Hostel, Lauterbrunnen (Confirmed: 5275.904.352)",
-    "stayDesc": "Fuhren 423, 3822 Lauterbrunnen · Check-in 20:30 PM · Night 1 of 4",
-    "transitInfo": "🚌 FlixBus N846 (AUD $76.96 Paid) + 🚆 SBB Lucerne-Zurich Return + 🚊 VBZ Tram 4/11 + 🚌 VBL Bus 1/19 + 🚆 Luzern-Interlaken Express",
-    "walkInfo": "~5.2 km · Moderate (VBZ Tram 4/11 in Zurich + VBL Bus 1/19 to Lion Monument)",
-    "keyTip": "SBB lockers accept cards/coins (CHF 7–9). Spending the pre-dawn dark hour on the warm Zurich train ensures both Zurich and Lucerne are explored in peak daylight!",
+    "stayDesc": "Fuhren 423, 3822 Lauterbrunnen · Early 13:25 PM Arrival & Rest · Night 1 of 4",
+    "transitInfo": "🚌 FlixBus N846 (Paid) + 🚆 11:06 Luzern–Interlaken Express + 🚆 13:05 BOB Mountain Train (Half Fare 1/2)",
+    "walkInfo": "~3.5 km · Easy & Flat (No Zurich sprint; full afternoon recovery at Valley Hostel)",
+    "keyTip": "Skipping Zurich saves CHF 54 for 2 people, avoids paying for 2 lockers, and lets you ride the panoramic Luzern–Interlaken Express past Lake Lungern (CLOY) in midday sunlight instead of pitch darkness!",
     "costs": {
-      "sightseeing": "Lindenhof, Chapel Bridge, Lion Monument: Free ($0 AUD)",
-      "transit": "AUD $76.96 (FlixBus Paid) + SBB Pass / Half Fare Rail",
+      "sightseeing": "Chapel Bridge, Old Town, Lion Monument, Staubbach Falls: Free ($0)",
+      "transit": "~CHF 51–54 TOTAL for 2 (CHF 42 Half-Fare trains + CHF 9–12 single locker) · FlixBus Paid",
       "stay": "CHF 48.00 – CHF 55.00 / night (Night 1 of 4)",
       "transitPay": {
-        "mode": "app",
-        "badge": "📱 No Gate Tap · SBB App (Apple Pay)",
-        "apps": "SBB Mobile (live tracks + EasyRide) + FlixBus App",
-        "note": "FlixBus N846 is prepaid. Switzerland has NO bank-card tap gates (CHF 100+ fines). Use SBB Mobile app EasyRide (Apple Pay/card; swipe ON before boarding, OFF after) or buy a Saver Day Pass in SBB app for IR 70, Zurich VBZ trams, Lucerne VBL buses, Interlaken Express & BOB. SBB lockers take contactless cards."
+        "mode": "card",
+        "badge": "💳 No App Needed · Station Machine + Apple Pay",
+        "apps": "No app required · Show Half Fare Card PDF (Valid 25 Dec – 24 Jan)",
+        "note": "At Bahnhof Luzern red SBB ticket machine (or staffed counter): enter Lauterbrunnen → select Half Fare (1/2) → 2 tickets (~CHF 21 × 2 = CHF 42) & pay via Apple Pay! Lockers also accept Apple Pay (~CHF 9–12)."
       },
-      "totalHighlight": "Free Sightseeing ($0 AUD)"
+      "totalHighlight": "~CHF 51–54 Total (2 Travelers · Half Fare)"
     }
   },
   {
     "day": "Day 12",
     "date": "26 Dec 2026 (Sat)",
-    "city": "Lauterbrunnen, Mürren & Schilthorn",
+    "city": "Wengen, Kleine Scheidegg & Jungfraujoch (Flex Day A)",
     "country": "Switzerland",
     "weather": {
       "icon": "❄️",
       "high": "1°",
       "low": "-6°C",
-      "cond": "Cloudy · Mürren -1 to -7°C",
-      "note": "Schilthorn 2,970m: -5 to -12°C",
-      "tone": "alpine",
-      "city": "Lauterbrunnen",
-      "url": "https://www.accuweather.com/en/ch/lauterbrunnen/313468/december-weather/313468"
-    },
-    "badgeClass": "badge-ch",
-    "cardHighlight": "highlight-ch",
-    "title": "Lauterbrunnen Valley & The Schilthorn / Mürren Ridge",
-    "locations": [
-      {
-        "name": "Valley Hostel",
-        "coords": [
-          46.5956,
-          7.9079
-        ]
-      },
-      {
-        "name": "Staubbach Falls",
-        "badge": "🎬 CLOY: Signature Swiss Valley Backdrop",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          46.58963,
-          7.90529
-        ]
-      },
-      {
-        "name": "Grütschalp Cable Car & Mountain Rail",
-        "coords": [
-          46.59652,
-          7.89087
-        ]
-      },
-      {
-        "name": "Mürren Car-Free Alpine Village (1,638m)",
-        "badge": "🎬 CLOY: Snowy Mountain Village",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          46.55944,
-          7.89267
-        ]
-      },
-      {
-        "name": "Birg (2,677m) & Thrill Walk",
-        "coords": [
-          46.5583,
-          7.8608
-        ]
-      },
-      {
-        "name": "Schilthorn / Piz Gloria (2,970m)",
-        "badge": "🎬 James Bond 007 Site & CLOY Massif",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          46.55748,
-          7.83528
-        ]
-      },
-      {
-        "name": "Gimmelwald & Stechelberg",
-        "coords": [
-          46.545,
-          7.901
-        ]
-      },
-      {
-        "name": "PostBus 141 (Valley Floor)",
-        "coords": [
-          46.57,
-          7.905
-        ]
-      }
-    ],
-    "activities": [
-      "• Flat 900m valley walk to <u>Staubbach Falls</u> 297m vertical cliff cascades, then hop on <u>PostBus 141</u> (1 stop back to <u>Lauterbrunnen</u> station; skips 900m return walk).",
-      "• <u>Grütschalp Cable Car</u> + cliffside rail to car-free <u>Mürren (1,638m)</u> (gentle 800m village walk to Schilthornbahn station).",
-      "• <u>Birg (2,677m)</u> suspended glass-floor <u>Thrill Walk</u> (optional 200m catwalk) & <u>Schilthorn / Piz Gloria (2,970m)</u> 360° summit terrace & 007 <u>Spy World</u>.",
-      "• Aerial cable car descent via <u>Gimmelwald</u> to <u>Stechelberg</u>.",
-      "• <u>PostBus 141</u> along canyon floor directly back to <u>Valley Hostel</u> for Swiss cheese fondue."
-    ],
-    "stayTitle": "Valley Hostel, Lauterbrunnen (Night 2 of 4)",
-    "stayDesc": "Fuhren 423, Lauterbrunnen (Steps to station)",
-    "transitInfo": "🚠 Grütschalp Cable Car + 🚂 BLM Mountain Rail + 🚠 Schilthorn Aerial Cableway + 🚌 PostBus 141",
-    "walkInfo": "~4.5 km · Easy-Moderate (Mostly cable cars & mountain rail + PostBus 141 valley floor)",
-    "keyTip": "Check live webcams at schilthorn.ch before ascending. Schilthorn cableway is 50% off with Swiss Half Fare Card or Swiss Travel Pass.",
-    "costs": {
-      "sightseeing": "Mürren & Gimmelwald: Free · Schilthorn Cableway: CHF 42.80 (with Half Fare)",
-      "transit": "CHF 8.40 (Local cable car) + PostBus 141",
-      "stay": "CHF 48.00 – CHF 55.00 / night (Night 2 of 4)",
-      "transitPay": {
-        "mode": "app",
-        "badge": "⚠️ EasyRide Valley Only · Buy Summit Ticket",
-        "apps": "SBB Mobile (valley + summit tickets) + schilthorn.ch",
-        "note": "SBB EasyRide (Apple Pay) covers PostBus 141 & Grütschalp–Mürren ONLY. NOT valid on Birg/Schilthorn cableways! Buy Schilthorn tickets that morning (after webcam check) in SBB app (Apple Pay), schilthorn.ch, or station counters (Apple Pay/card)."
-      },
-      "totalHighlight": "Alpine Summit Day"
-    }
-  },
-  {
-    "day": "Day 13",
-    "date": "27 Dec 2026 (Sun)",
-    "city": "Wengen, Jungfraujoch & Grindelwald",
-    "country": "Switzerland",
-    "weather": {
-      "icon": "🌨️",
-      "high": "1°",
-      "low": "-6°C",
-      "cond": "Clouds & AM snow flurries",
+      "cond": "Flex Day A · Target Clearest Sky #1",
       "note": "Jungfraujoch 3,454m: -9 to -16°C",
       "tone": "alpine",
       "city": "Lauterbrunnen",
@@ -3146,216 +2975,223 @@ const itineraryData = [
     },
     "badgeClass": "badge-ch",
     "cardHighlight": "highlight-ch",
-    "title": "Jungfraujoch 'Top of Europe' & Grindelwald CLOY Reunion Sites",
+    "title": "Flexible Day A (Clearest Sky #1): Jungfraujoch 'Top of Europe' & Wengen — Same Way Back",
     "locations": [
       {
+        "name": "Valley Hostel / Lauterbrunnen Station",
+        "coords": [46.5956, 7.9079]
+      },
+      {
         "name": "Wengen Village & Reformed Church Overlook",
-        "badge": "🎬 CLOY: Valley Canyon Vista",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          46.60543,
-          7.92154
-        ]
+        "coords": [46.60543, 7.92154]
       },
       {
         "name": "Kleine Scheidegg (2,061m)",
         "badge": "🎬 CLOY: Where Ri & Se-ri Watched Paragliders!",
         "badgeClass": "badge-cloy",
-        "coords": [
-          46.58502,
-          7.96123
-        ]
+        "coords": [46.58502, 7.96123]
       },
       {
         "name": "Jungfraujoch ('Top of Europe', 3,454m)",
-        "badge": "🎬 High Alpine Glacial Station",
+        "badge": "🏔️ High Alpine Glacial Station",
         "badgeClass": "badge-cloy",
-        "coords": [
-          46.54828,
-          7.98064
-        ]
+        "coords": [46.54828, 7.98064]
       },
       {
         "name": "Aletsch Glacier & Sphinx Observatory",
-        "coords": [
-          46.5475,
-          7.985
-        ]
+        "coords": [46.5475, 7.985]
       },
       {
         "name": "Ice Palace (Eispalast)",
-        "coords": [
-          46.548,
-          7.981
-        ]
+        "coords": [46.548, 7.981]
       },
       {
-        "name": "Eiger Express 3S Cable Car (Eigergletscher ➔ Grindelwald Terminal)",
-        "coords": [
-          46.61,
-          8.0
-        ]
+        "name": "Valley Hostel (Lauterbrunnen — Same Way Back)",
+        "coords": [46.5956, 7.9079]
+      }
+    ],
+    "activities": [
+      "• <b>Weather-Swappable (Days 12–14):</b> Check live webcams at <u>jungfrau.ch</u> at 07:30 AM — take Day A on your <b>clearest blue-sky morning</b>! (Grindelwald First moved to Day C so today is relaxed &amp; zero-rush.)",
+      "• <b>07:55 AM</b> <u>Wengernalpbahn</u> cogwheel train (11 min) to car-free <u>Wengen</u> (included CHF 0 extra!) — flat 300m stroll to <u>Wengen Reformed Church</u> valley overlook (visit on the way UP or save for the way DOWN).",
+      "• Cogwheel up to <u>Kleine Scheidegg (2,061m)</u> beneath the Eiger North Face — real <i>CLOY</i> paraglider viewpoint right at the station (zero hiking!).",
+      "• Red <u>Jungfraubahn</u> tunnel train to <u>Jungfraujoch ('Top of Europe', 3,454m)</u>: indoor elevators to <u>Sphinx Observatory</u>, <u>Aletsch Glacier</u> &amp; <u>Ice Palace</u> — walk slowly at altitude!",
+      "• <b>Return SAME WAY BACK (④ → ③ → ② → ①):</b> <u>Jungfraujoch → Kleine Scheidegg → Wengen → Lauterbrunnen</u> (~1h 41m, <b>ONLY 1 transfer</b>, exact same ticket price as Eiger Express loop, zero Zweilütschinen confusion!)."
+    ],
+    "stayTitle": "Valley Hostel, Lauterbrunnen (Night 2 of 4)",
+    "stayDesc": "Fuhren 423, Lauterbrunnen (Steps to station)",
+    "transitInfo": "🚂 Wengernalpbahn (Lauterbrunnen ⇄ Wengen ⇄ Kleine Scheidegg) + 🚂 Jungfraubahn (Half Fare 1/2)",
+    "walkInfo": "~2.0 km · Easy / Zero Hiking (All cogwheel trains & indoor elevators; slow pace at 3,454m)",
+    "keyTip": "Buy at the staffed Lauterbrunnen counter that morning AFTER checking jungfrau.ch webcams: ask for '2× Half-Fare Jungfraujoch round-trip via Wengen & Kleine Scheidegg' (Apple Pay). Returning the same way takes ~1h 41m with only 1 transfer!",
+    "costs": {
+      "sightseeing": "Wengen, Kleine Scheidegg, Sphinx & Ice Palace: Included with ticket",
+      "transit": "~CHF 212–226 TOTAL for 2 (~CHF 106–113 each w/ Half Fare Card)",
+      "stay": "CHF 48.00 – CHF 55.00 / night (Night 2 of 4)",
+      "transitPay": {
+        "mode": "card",
+        "badge": "💳 Staffed Counter · Apple Pay + Half Fare PDF",
+        "apps": "No app needed · Check jungfrau.ch webcams at 07:30 AM first!",
+        "note": "Walk to Lauterbrunnen station counter, show both Swiss Half Fare Card PDFs, and buy 2× Half-Fare Jungfraujoch round-trips via Wengen & Kleine Scheidegg using Apple Pay. Never buy before checking summit visibility!"
+      },
+      "totalHighlight": "~CHF 212–226 Total (2 Travelers · Half Fare)"
+    }
+  },
+  {
+    "day": "Day 13",
+    "date": "27 Dec 2026 (Sun)",
+    "city": "Grindelwald First & Iseltwald Pier (Flex Day C)",
+    "country": "Switzerland",
+    "weather": {
+      "icon": "🌨️",
+      "high": "1°",
+      "low": "-6°C",
+      "cond": "Flex Day C · Sleep-In Recovery Day",
+      "note": "09:00 AM start · Home by 16:30 PM",
+      "tone": "snow",
+      "city": "Lauterbrunnen / Interlaken",
+      "url": "https://www.accuweather.com/en/ch/interlaken/313271/december-weather/313271"
+    },
+    "badgeClass": "badge-ch",
+    "cardHighlight": "highlight-ch",
+    "title": "Flexible Day C (Low-Fatigue Recovery): 09:00 Start · Grindelwald First & Iseltwald Pier (CLOY)",
+    "locations": [
+      {
+        "name": "Valley Hostel / Lauterbrunnen (09:00 AM Start)",
+        "coords": [46.5956, 7.9079]
+      },
+      {
+        "name": "Zweilütschinen Station (Quick Cross-Platform Fork)",
+        "coords": [46.6331, 7.9016]
+      },
+      {
+        "name": "Grindelwald Village (ONLY Grindelwald Visit)",
+        "coords": [46.6242, 8.0414]
       },
       {
         "name": "Grindelwald First (2,168m) & First Cliff Walk by Tissot",
         "badge": "🎬 CLOY: Se-ri & Ri Reunion Slopes",
         "badgeClass": "badge-cloy",
-        "coords": [
-          46.6608,
-          8.0536
-        ]
+        "coords": [46.6608, 8.0536]
       },
       {
-        "name": "Valley Hostel (Lauterbrunnen)",
-        "coords": [
-          46.5956,
-          7.9079
-        ]
+        "name": "Interlaken Ost (Direct 35m BOB Train)",
+        "coords": [46.69043, 7.86905]
+      },
+      {
+        "name": "Iseltwald Pier / Landing Stage (PostBus 103)",
+        "badge": "🎬 CLOY: Captain Ri's Iconic Piano Jetty!",
+        "badgeClass": "badge-cloy",
+        "coords": [46.71142, 7.9626]
+      },
+      {
+        "name": "Valley Hostel (Home Early by 16:30 PM!)",
+        "coords": [46.5956, 7.9079]
       }
     ],
     "activities": [
-      "• <u>Wengernalpbahn</u> cogwheel train (07:55 AM) to <u>Wengen</u> & flat 300m stroll to <u>Wengen Reformed Church</u> canyon overlook.",
-      "• <u>Kleine Scheidegg (2,061m)</u> beneath Eiger North Face (09:30 AM; station-level CLOY paraglider viewpoint).",
-      "• <u>Jungfraujoch ('Top of Europe', 3,454m)</u> (10:45 AM – 13:15 PM): elevator to <u>Sphinx Observatory</u>, <u>Aletsch Glacier</u> & <u>Ice Palace</u> (unhurried indoor pace at altitude).",
-      "• <u>Eiger Express 3S Cable Car</u> (13:30 PM) to <u>Grindelwald Terminal</u> (15 min) + <u>Grindelwald Bus 121/122</u> (5 min) to <u>Firstbahn</u> valley station.",
-      "• <u>Grindelwald First (2,168m)</u> & <u>First Cliff Walk by Tissot</u> (14:15 PM, well before 16:00 last winter ascent; skip winter Bachalpsee hike).",
-      "• Gondola descent past <u>Bort</u> CLOY reunion slopes + <u>BOB Mountain Train</u> back to <u>Lauterbrunnen</u> & <u>Valley Hostel</u> (17:14 PM)."
+      "• <b>Low-Fatigue Recovery Day (ideal on Dec 27 between your two high peaks!):</b> Sleep in and depart <u>Lauterbrunnen</u> at <b>09:00 AM</b> → 10m BOB to <u>Zweilütschinen</u> → quick step across to 25m BOB EAST into <u>Grindelwald</u> (~09:40 AM) — <i>your ONLY Grindelwald visit!</i>",
+      "• <b>09:50 – 12:00 PM:</b> Seated 25-min <u>Firstbahn</u> gondola up to <u>Grindelwald First (2,168m)</u> for the flat <u>First Cliff Walk by Tissot</u> &amp; <i>CLOY</i> reunion slopes (zero hiking — skip winter Bachalpsee! Fogged out? Skip &amp; save CHF 76).",
+      "• <b>12:00 – 13:15 PM:</b> Unhurried <b>1-hour sit-down lunch</b> in <u>Grindelwald</u> to rest your legs before heading down.",
+      "• <b>13:19 / 13:49 PM:</b> Direct seated 35-min <u>BOB train</u> (zero transfers!) straight to <u>Interlaken Ost</u> → hop on seated 20-min <u>PostBus 103</u> along turquoise <u>Lake Brienz</u> to <u>Iseltwald Pier</u> (flat 3-min walk to Captain Ri's piano jetty, ~14:05–15:25).",
+      "• <u>PostBus 103</u> back to <u>Interlaken Ost</u> → <b>16:05 BOB</b> (board carriage labeled <b>\"Lauterbrunnen\"</b>!) arriving back at <u>Valley Hostel</u> by <b>16:30 PM</b>! <i>(Skips Interlaken walking, Sigriswil &amp; Thun to prevent travel fatigue.)</i>"
     ],
     "stayTitle": "Valley Hostel, Lauterbrunnen (Night 3 of 4)",
-    "stayDesc": "Fuhren 423, Lauterbrunnen (Near station)",
-    "transitInfo": "🚂 Wengernalpbahn + 🚂 Jungfraubahn + 🚠 Eiger Express 3S + 🚌 Bus 121/122 + 🚠 Firstbahn + 🚆 BOB Train",
-    "walkInfo": "~3.8 km · Easy (Cogwheel trains, Eiger Express 3S & Firstbahn gondolas; slow pace at 3,454m)",
-    "keyTip": "Depart by 07:55 AM so you board Firstbahn gondola before 14:15 PM (winter last ascent ~16:00, sunset 16:38). First Cliff Walk is free with gondola ticket.",
+    "stayDesc": "Fuhren 423, Lauterbrunnen · Early 16:30 PM Return & Cozy Rest",
+    "transitInfo": "🚆 BOB Mountain Trains + 🚠 Firstbahn Gondola + 🚌 PostBus 103 (Half Fare 1/2)",
+    "walkInfo": "~2.2 km · Ultra-Easy & Flat (Almost 100% seated trains, gondola & bus; 1-hr sit-down lunch)",
+    "keyTip": "Putting Day C on Dec 27 breaks up altitude fatigue between Jungfraujoch and Schilthorn! At Interlaken Ost always check the carriage label says 'Lauterbrunnen'. Carry backup CHF 5 coins for the Iseltwald pier turnstile (Apple Pay works too).",
     "costs": {
-      "sightseeing": "Kleine Scheidegg & First Cliff Walk: Free with transit pass",
-      "transit": "Jungfraujoch Round-Trip: CHF 95.00 – CHF 190.00 (Pass dependent)",
+      "sightseeing": "First Cliff Walk: Free w/ gondola (CHF 76 for 2) · Iseltwald Pier: CHF 5 × 2 = CHF 10",
+      "transit": "~CHF 25–30 TOTAL for 2 (BOB trains + PostBus 103 w/ Half Fare Card)",
       "stay": "CHF 48.00 – CHF 55.00 / night (Night 3 of 4)",
       "transitPay": {
-        "mode": "app",
-        "badge": "⚠️ No EasyRide on Summits · Buy Ticket",
-        "apps": "SBB Mobile + jungfrau.ch (webcams & tickets)",
-        "note": "NO bank-card tap & SBB EasyRide is NOT valid for Jungfraujoch or Grindelwald First! Check webcams first, then buy mountain tickets via SBB app / jungfrau.ch (Apple Pay) or station counters (Apple Pay/card). Grindelwald Bus 121/122 & BOB work on SBB app."
+        "mode": "card",
+        "badge": "💳 Red Machines, Counter & Bus Driver (Apple Pay)",
+        "apps": "No app needed · Show Half Fare Card PDF for every ticket",
+        "note": "Buy BOB Half-Fare (1/2) tickets at red station machines (Apple Pay). Buy Firstbahn gondola (CHF 38 × 2 = CHF 76) at Grindelwald counter (Apple Pay). Pay PostBus 103 driver & CHF 5 Iseltwald pier turnstile with Apple Pay (keep backup CHF 5 coins)."
       },
-      "totalHighlight": "High Alpine Summit Day"
+      "totalHighlight": "~CHF 105–115 Total (2 Travelers · Half Fare)"
     }
   },
   {
     "day": "Day 14",
     "date": "28 Dec 2026 (Mon)",
-    "city": "Lake Brienz, Iseltwald, Sigriswil & Thun",
+    "city": "Lauterbrunnen, Mürren & Schilthorn (Flex Day B)",
     "country": "Switzerland",
     "weather": {
-      "icon": "🌨️",
+      "icon": "⛅",
       "high": "0°",
       "low": "-5°C",
-      "cond": "Sun/clouds, slight AM snow",
-      "note": "Interlaken lakes milder (5–7°C)",
-      "tone": "snow",
-      "city": "Interlaken / Valley",
-      "url": "https://www.accuweather.com/en/ch/interlaken/313271/december-weather/313271"
+      "cond": "Flex Day B · Target Clearest Sky #2",
+      "note": "Schilthorn 2,970m: -5 to -12°C",
+      "tone": "alpine",
+      "city": "Lauterbrunnen",
+      "url": "https://www.accuweather.com/en/ch/lauterbrunnen/313468/december-weather/313468"
     },
     "badgeClass": "badge-ch",
     "cardHighlight": "highlight-ch",
-    "title": "The Ultimate CLOY & Lakes Day: Iseltwald Pier, Sigriswil Bridge & Lake Thun",
+    "title": "Flexible Day B (Clearest Sky #2): Schilthorn (2,970m) & Mürren Loop — Free PostBus 141",
     "locations": [
       {
-        "name": "Interlaken Ost",
-        "badge": "🎬 CLOY: Central Alpine Hub",
+        "name": "Valley Hostel ➔ Grütschalp Cable Car Station (5m walk)",
+        "coords": [46.5956, 7.9079]
+      },
+      {
+        "name": "Grütschalp Cable Car & BLM Cliff Train",
+        "coords": [46.5916, 7.9001]
+      },
+      {
+        "name": "Mürren Car-Free Alpine Village (1,638m)",
+        "coords": [46.55944, 7.89267]
+      },
+      {
+        "name": "Birg (2,677m) & Cliffside Glass Thrill Walk",
+        "coords": [46.5583, 7.8608]
+      },
+      {
+        "name": "Schilthorn / Piz Gloria (2,970m · 007 Summit)",
+        "badge": "🎬 James Bond 007 & 360° Alps Summit",
         "badgeClass": "badge-cloy",
-        "coords": [
-          46.69043,
-          7.86905
-        ]
+        "coords": [46.55748, 7.83528]
       },
       {
-        "name": "PostBus 103 (Lake Brienz Shoreline)",
-        "badge": "🎬 CLOY: Turquoise Glacial Lake",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          46.72674,
-          7.96747
-        ]
+        "name": "Stechelberg Direct Cable Car (<4 min · Least Tiring!)",
+        "coords": [46.5535, 7.9022]
       },
       {
-        "name": "Iseltwald Pier / Landing Stage",
-        "badge": "🎬 CLOY: Captain Ri's Iconic Piano Jetty!",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          46.71142,
-          7.9626
-        ]
-      },
-      {
-        "name": "Höhematte Park & Victoria-Jungfrau Grand Hotel",
-        "badge": "🎬 CLOY: Paraglider Meadow",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          46.6863,
-          7.8632
-        ]
-      },
-      {
-        "name": "Panoramabrücke Sigriswil",
-        "badge": "🎬 CLOY: Bridge Where Ri Saves Se-ri's Life!",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          46.71797,
-          7.70789
-        ]
-      },
-      {
-        "name": "Thun Old Town, Lock Bridges & Thun Castle",
-        "coords": [
-          46.7594,
-          7.6288
-        ]
-      },
-      {
-        "name": "Lake Thun (Thunersee)",
-        "badge": "🎬 CLOY: Opening Montage Lake",
-        "badgeClass": "badge-cloy",
-        "coords": [
-          46.69584,
-          7.72122
-        ]
-      },
-      {
-        "name": "Valley Hostel (Lauterbrunnen)",
-        "coords": [
-          46.5956,
-          7.9079
-        ]
+        "name": "PostBus 141 (FREE w/ Guest Card · past Staubbach Falls)",
+        "coords": [46.58963, 7.90529]
       }
     ],
     "activities": [
-      "• Train to <u>Interlaken Ost</u> + <u>PostBus 103</u> along turquoise shores of <u>Lake Brienz</u> to <u>Iseltwald Pier (Landing Stage)</u> (Captain Ri's piano jetty; 250m from bus stop).",
-      "• <u>PostBus 103</u> back to <u>Interlaken Ost</u> + local bus/short flat walk to <u>Höhematte Park</u> & <u>Victoria-Jungfrau Grand Hotel</u> facade.",
-      "• <u>STI Bus 21/25</u> to <u>Panoramabrücke Sigriswil</u> 340m suspension bridge over Gummischlucht gorge (where Ri saves Se-ri).",
-      "• <u>STI Bus 25</u> down to <u>Thun</u> along <u>Lake Thun (Thunersee)</u>; cross <u>Scherzligschleuse</u> wooden lock bridges & take the free <u>Schlossberg Lift</u> elevator inside the cliff up to <u>Thun Castle (Schloss Thun)</u> (avoids steep cobblestone stairs).",
-      "• Fast train to <u>Interlaken Ost</u> + <u>BOB Mountain Train</u> (front carriage) back to <u>Lauterbrunnen</u> (19:00 PM)."
+      "• <b>Weather-Swappable (Days 12–14):</b> Check live webcams at <u>schilthorn.ch</u> at 07:30 AM — take Day B on your <b>2nd clearest morning</b>! Walk 5 min north from <u>Valley Hostel</u> straight to the <u>Grütschalp</u> cable car (zero morning backtrack to Staubbach Falls).",
+      "• 4-min cable car up to <u>Grütschalp</u> + 14-min cliffside <u>BLM mountain train</u> (sit on the <b>LEFT side</b> for Eiger, Mönch &amp; Jungfrau views!) to car-free snowy <u>Mürren (1,638m)</u> <i>(scenic alpine village — note: not a CLOY site)</i>.",
+      "• Mostly flat 10–15 min walk south through <u>Mürren</u> to the <u>Schilthornbahn</u> (if summit is fogged in, stop here to save money!).",
+      "• Ride Funifor cableway to <u>Birg (2,677m)</u> (optional flat glass <u>Thrill Walk</u>, weather permitting) &amp; <u>Schilthorn / Piz Gloria (2,970m)</u> 360° summit terrace &amp; 007 exhibition, then return to Mürren Fork.",
+      "• <b>2 Cable Car Options Down from Mürren:</b> Take the <b>NEW steepest Direct Cable Car (&lt;4 min)</b> straight to <u>Stechelberg</u> (least tiring — saves 45–60 min waiting in the cold vs. older hourly Gimmelwald line!).",
+      "• Hop on <u>PostBus 141</u> (12 min straight north past <u>Staubbach Falls</u> directly to <u>Valley Hostel</u>) — <b>100% FREE in winter</b> with your digital Valley Hostel <b>Lauterbrunnen Guest Card</b>!"
     ],
     "stayTitle": "Valley Hostel, Lauterbrunnen (Night 4 of 4)",
-    "stayDesc": "Fuhren 423, Lauterbrunnen (Final night in Swiss Alps)",
-    "transitInfo": "🚆 SBB / BOB Trains + 🚌 PostBus 103 + 🚌 STI Bus 21/25 + 🛗 Free Schlossberg Lift",
-    "walkInfo": "~4.6 km · Easy-Moderate (PostBus 103, STI Bus 25 & free Schlossberg Lift to Thun Castle)",
-    "keyTip": "Carry CHF 5 coin or contactless card for Iseltwald pier and CHF 8 for Sigriswil bridge. Always verify you board the front carriage marked Lauterbrunnen at Interlaken Ost Platform 2!",
+    "stayDesc": "Fuhren 423, Lauterbrunnen (Final night in Swiss Alps · pack for 06:20 AM checkout)",
+    "transitInfo": "🚠 Grütschalp Cable Car + 🚂 BLM Cliff Train + 🚠 Schilthornbahn Direct (<4m) + 🚌 FREE PostBus 141",
+    "walkInfo": "~2.4 km · Easy & Flat (No morning backtrack; <4-min direct descent saves cold waiting time)",
+    "keyTip": "Show your digital Valley Hostel Lauterbrunnen Guest Card to the PostBus 141 driver for a FREE ride back! Schilthornbahn 20XX direct cable car (<4 min) from Mürren to Stechelberg is open daily and avoids waiting an hour in Gimmelwald.",
     "costs": {
-      "sightseeing": "Iseltwald Pier: CHF 5.00 · Sigriswil Bridge: CHF 8.00",
-      "transit": "CHF 11.80 (Local trains & PostBus)",
+      "sightseeing": "Mürren, Birg Thrill Walk & 007 Spy World: Included w/ Schilthorn ticket",
+      "transit": "CHF 115 TOTAL for 2 (CHF 57.50 × 2 Half-Fare loop) · PostBus 141 FREE!",
       "stay": "CHF 48.00 – CHF 55.00 / night (Night 4 of 4)",
       "transitPay": {
-        "mode": "app",
-        "badge": "📱 No Gate Tap · SBB EasyRide (Apple Pay)",
-        "apps": "SBB Mobile (BOB, PostBus 103 & STI Bus 21/25)",
-        "note": "No direct bank-card tap on Swiss trains or buses. Swipe ON/OFF with SBB Mobile EasyRide (Apple Pay/card) or buy a Saver Day Pass in SBB app for BOB/SBB trains, PostBus 103 & STI Bus 21/25. Iseltwald pier (CHF 5) & Sigriswil bridge (CHF 8) accept contactless cards/Apple Pay (carry backup CHF coins)."
+        "mode": "card",
+        "badge": "💳 Grütschalp Counter (Apple Pay) + FREE Guest Card",
+        "apps": "No app needed · Check schilthorn.ch webcams at 07:30 AM first!",
+        "note": "At the Lauterbrunnen Grütschalp/BLM counter, show both Half Fare Card PDFs & ask for '2× Half-Fare Schilthorn round-trip via Grütschalp & Stechelberg' (CHF 115 total via Apple Pay). Show digital Guest Card for FREE PostBus 141!"
       },
-      "totalHighlight": "Paid Sightseeing: ~A$23 AUD (13 CHF)"
+      "totalHighlight": "CHF 115 Total (2 Travelers · Half Fare)"
     }
   },
   {
     "day": "Day 15",
     "date": "29 Dec 2026 (Tue)",
-    "city": "Lauterbrunnen ➔ Bern ➔ Paris",
+    "city": "Lauterbrunnen ➔ Bern Temple ➔ Genève ➔ Paris",
     "country": "France",
     "weather": {
       "icon": "🌦️",
@@ -3369,98 +3205,71 @@ const itineraryData = [
     },
     "badgeClass": "badge-fr",
     "cardHighlight": "highlight-fr",
-    "title": "Bern UNESCO Old Town, Zytglogge, Rosengarten & Journey to Paris",
+    "title": "Bern Temple, UNESCO Old Town & STRICT 16:04 IR 2526 + 18:23 TGV Lyria 9780 ➔ Paris",
     "locations": [
       {
-        "name": "Valley Hostel (Check-out)",
-        "coords": [
-          46.5956,
-          7.9079
-        ]
+        "name": "Valley Hostel (06:20 AM Checkout)",
+        "coords": [46.5956, 7.9079]
       },
       {
-        "name": "Bern Hauptbahnhof (Electronic Lockers)",
-        "coords": [
-          46.949,
-          7.4395
-        ]
+        "name": "Bern Hauptbahnhof (Lockers & CHF 6 Libero Day Pass)",
+        "coords": [46.949, 7.4395]
       },
       {
         "name": "Bern Switzerland Temple (Zollikofen)",
-        "badge": "✨ Sacred LDS Temple Appointment",
+        "badge": "✨ Confirmed 09:00–11:00 AM Endowment",
         "badgeClass": "badge-temple",
-        "coords": [
-          46.9881,
-          7.4619
-        ]
+        "coords": [46.9881, 7.4619]
       },
       {
-        "name": "Altstadt Bern UNESCO-Weltkulturerbe",
-        "coords": [
-          46.94811,
-          7.44753
-        ]
+        "name": "Altstadt Bern UNESCO-Weltkulturerbe & Zytglogge",
+        "coords": [46.94811, 7.44753]
       },
       {
-        "name": "Zytglogge (Astronomical Clock Tower)",
-        "coords": [
-          46.94792,
-          7.44778
-        ]
+        "name": "Berner Münster, Bear Park & Rosengarten (Bus 10)",
+        "coords": [46.94719, 7.45951]
       },
       {
-        "name": "Berner Münster (Cathedral)",
-        "coords": [
-          46.94722,
-          7.45111
-        ]
+        "name": "SBB IR 2526 (STRICT 16:04 Bern Plat 7 ➔ Genève 18:05)",
+        "badge": "🎟️ Prepaid · Strictly Train-Bound!",
+        "badgeClass": "badge-cloy",
+        "coords": [46.2102, 6.1424]
       },
       {
-        "name": "Rosengarten (Aare River Loop Panorama)",
-        "coords": [
-          46.94719,
-          7.45951
-        ]
+        "name": "TGV Lyria 9780 (18:23 Genève Plat 7 ➔ Paris 21:42)",
+        "badge": "🚄 Ref LQWENR · Coach 17 · Seats 780/781",
+        "badgeClass": "badge-cloy",
+        "coords": [48.8443, 2.3744]
       },
       {
-        "name": "TGV Lyria 9284 (Bern Hbf ➔ Paris Gare de Lyon)",
-        "coords": [
-          48.8443,
-          2.3744
-        ]
-      },
-      {
-        "name": "Break & Home Paris Italie",
-        "coords": [
-          48.8207,
-          2.3615
-        ]
+        "name": "Break & Home Paris Italie (~22:15 PM Arrival)",
+        "coords": [48.8207, 2.3615]
       }
     ],
     "activities": [
-      "• <u>BOB Train</u> + <u>SBB Train</u> from <u>Lauterbrunnen</u> (06:33 AM) to <u>Bern Hbf</u> (07:52 AM); store bags in <u>SBB electronic lockers</u>.",
-      "• Take SBB/BLS <u>S-Bahn S3, S31, S4, or S44</u> (7–8 min, every 10–15 min) directly to <u>Zollikofen</u> station + flat 4-min walk (340m) to <u>Bern Switzerland Temple</u> (arrive 08:30 AM for confirmed <b>09:00 AM – 11:00 AM Endowment Session</b>).",
-      "• Flat covered walk through <u>Altstadt Bern (UNESCO Old Town)</u> sandstone arcades (<i>Lauben</i>), <u>Zytglogge</u> clock tower & <u>Berner Münster</u> cathedral.",
-      "• <u>Bear Park (Bärengraben)</u> on the Aare River, then hop on <u>Bernmobil Bus 10</u> (3 min uphill; replaces steep 12% hill climb) up to <u>Rosengarten (Rose Garden Viewpoint)</u> for Aare loop vistas.",
-      "• Ride <u>Bernmobil Bus 10</u> directly back to <u>Bern Hbf</u> (10 min; saves 2.0 km return walk), retrieve bags & board <u>TGV Lyria 9284</u> (17:34) direct to <u>Paris Gare de Lyon</u> (22:08).",
-      "• Step-free <u>Paris Metro Line 14</u> direct to <u>Break & Home Paris Italie</u> check-in (Conf: 5135.300.413)."
+      "• <b>06:20 AM</b> checkout <u>Valley Hostel</u> → <b>06:33 AM</b> <u>BOB + SBB IC train</u> to <u>Bern Hbf</u> (arr. <b>07:52 AM</b>). Lock bags (~CHF 9–20, Apple Pay) &amp; buy <b>Libero Day Pass Zones 100/101</b> (enter destination <i>Zollikofen</i> → Day Pass → 1/2 = <b>CHF 6 × 2 = CHF 12</b> w/ Apple Pay — covers BOTH Temple S-Bahn AND afternoon Bus 10!).",
+      "• Take SBB/BLS <u>S-Bahn S3/S31/S4/S44</u> (7–8 min) to <u>Zollikofen</u> + flat 4-min walk to <u>Bern Switzerland Temple</u> (arrive 08:30 AM for confirmed <b>09:00 – 11:00 AM Endowment Session</b>; return ~11:30 AM).",
+      "• Covered stroll through <u>Bern UNESCO Old Town</u> arcades, <u>Zytglogge</u>, <u>Berner Münster</u> &amp; <u>Bear Park</u>, ride <u>Bernmobil Bus 10</u> up to <u>Rosengarten</u> &amp; back to <u>Bern Hbf</u> — <b>LEAVE Rosengarten by 15:15–15:25 PM!</b> (Great time to stock up on cheap Swiss chocolate at Denner/Aldi/Migros/Coop in Bern Hbf.)",
+      "• <b>⚠️ STRICT 16:04 PM Departure (DO NOT MISS!):</b> Retrieve bags &amp; board <u>SBB IR 2526</u> (Bern <b>Plat 7</b> → <u>Genève</u> <b>Plat 3</b>, 18:05; non-refundable/train-bound — show <b>bern-paris.pdf + Half Fare PDF + passports</b>).",
+      "• 18-min transfer at <u>Genève</u> (Plat 3 → <b>Plat 7</b>; label suitcases!) → board <b>18:23 PM</b> <u>TGV Lyria 9780</u> (Ref: <b>LQWENR</b> · Coach <b>17</b> · Seats <b>780 &amp; 781</b> Upper Deck) arriving <u>Paris Gare de Lyon</u> at <b>21:42 PM</b>.",
+      "• On each iPhone, open built-in <b>Apple Wallet → + → Transit Card → Navigo</b> (€2.55 × 2 = €5.10, saves €4 card fee!) → <u>Metro Line 14</u> → <u>Maison Blanche</u> → free <u>Line 7</u> transfer → <u>Porte de Choisy</u> → <u>Break &amp; Home Paris Italie</u> (~22:15 PM; Conf: 5135.300.413)."
     ],
     "stayTitle": "Break & Home Paris Italie (Confirmed: 5135.300.413)",
-    "stayDesc": "Porte d'Italie, Paris (Metro Line 14 direct from Gare de Lyon / Bercy) · Night 1 of 5",
-    "transitInfo": "🚆 SBB Rail (S3/S31/S4/S44 ➔ Zollikofen) + 🚌 Bernmobil Bus 10 + 🚄 TGV Lyria 9284 (Booked) + 🚇 Paris Metro 14",
-    "walkInfo": "~4.5 km · Easy-Moderate (4-min walk from Zollikofen + Bernmobil Bus 10 uphill to Rosengarten & back to Bern Hbf)",
-    "keyTip": "Use SBB Mobile for exact Bern Hbf platforms & EasyRide tickets (aim for SBB/BLS Zollikofen, 4-min walk, closer than RBS Oberzollikofen; use Google Maps for the 4-min walk). Bern station lockers take contactless cards (CHF 7–9). Ride Bernmobil Bus 10 uphill to Rosengarten & straight back to Bern Hbf before TGV Lyria 9284.",
+    "stayDesc": "Porte d'Italie, Paris (Metro Line 14 → Maison Blanche → Line 7 Porte de Choisy) · Night 1 of 5",
+    "transitInfo": "🚆 06:33 BOB+IC + 🎫 CHF 6 Libero Day Pass + 🚆 16:04 IR 2526 + 🚄 18:23 TGV Lyria 9780 (Paid) + 🚇 Paris Metro 14/7",
+    "walkInfo": "~4.0 km · Easy & Covered (4-min walk from Zollikofen + Bus 10 Rosengarten; 18m Genève transfer)",
+    "keyTip": "CRITICAL TIME CHECK: Your confirmed Bern→Paris ticket (Order 151548761853, CHF 175 paid) departs Bern at STRICT 16:04 on IR 2526 (NOT 17:34)! Leave Rosengarten by 15:15–15:25 PM, label suitcases before TGV 9780 (Coach 17, Seats 780/781), and keep both Half Fare Card PDFs + passports ready.",
     "costs": {
-      "sightseeing": "Temple, Bern Old Town, Rosengarten: Free ($0 AUD)",
-      "transit": "TGV Lyria: Booked · SBB: CHF 19.80 · Locker: CHF 8.00 · Metro 14: €2.55",
+      "sightseeing": "Bern Temple, Old Town & Rosengarten: Free ($0)",
+      "transit": "Bern→Paris PAID (CHF 175) · Remaining: ~CHF 55–70 (Lauterbrunnen→Bern + CHF 12 Libero + locker) + €5.10 Paris Metro",
       "stay": "€83.06 / night (€415.30 total 5N)",
       "transitPay": {
-        "mode": "hybrid",
-        "badge": "🔀 SBB App (CH) + Apple Wallet Navigo (Paris)",
-        "apps": "SBB Mobile (CH) + Citymapper / Bonjour RATP (Paris)",
-        "note": "Bern (BOB, SBB S3/S4, Bus 10): use SBB EasyRide/app (Apple Pay; no gate tap). TGV Lyria 9284: prepaid. Paris Metro 14 arrival: NO raw credit card tap at Metro gates! Add free virtual Navigo in Apple Wallet & load €2.55 Metro-RER ticket with Apple Pay."
+        "mode": "card",
+        "badge": "💳 Station Machine Apple Pay (CH) + Apple Wallet Navigo (Paris)",
+        "apps": "No app needed · Show bern-paris.pdf + Half Fare Card PDF + Passports",
+        "note": "Buy Lauterbrunnen→Bern Half-Fare (~CHF 34–38 for 2) & Bern Libero Day Pass Zones 100/101 (enter 'Zollikofen' → Day Pass → 1/2 = CHF 6 × 2) at red SBB machines w/ Apple Pay. Bern→Genève→Paris ALREADY PAID! In Paris: built-in iPhone Apple Wallet Navigo (€2.55 × 2)."
       },
-      "totalHighlight": "Free Sightseeing ($0 AUD)"
+      "totalHighlight": "~CHF 55–70 + €5.10 Remaining (TGV Paid)"
     }
   },
   {
@@ -4023,11 +3832,11 @@ function focusDayOnMap(item) {
       else if (dayNum >= 5 && dayNum <= 6) destIndex = 2; // Cologne & Düsseldorf
       else if (dayNum >= 7 && dayNum <= 8) destIndex = 3; // Frankfurt am Main & Temple
       else if (dayNum >= 9 && dayNum <= 10) destIndex = 4; // Strasbourg & Colmar (Kehl Base)
-      else if (dayNum === 11) destIndex = 5; // Zurich, Lucerne & Lauterbrunnen Base
-      else if (dayNum === 12) destIndex = 6; // Lauterbrunnen, Mürren & Schilthorn
-      else if (dayNum === 13) destIndex = 7; // Jungfraujoch & Grindelwald First
-      else if (dayNum === 14) destIndex = 8; // Iseltwald Pier, Sigriswil & Lake Thun
-      else if (dayNum === 15) destIndex = 9; // Bern Temple & TGV to Paris
+      else if (dayNum === 11) destIndex = 5; // Lucerne & Lauterbrunnen Base (No Zurich)
+      else if (dayNum === 12) destIndex = 6; // Wengen & Jungfraujoch (Flex Day A)
+      else if (dayNum === 13) destIndex = 7; // Grindelwald First & Iseltwald (Flex Day C)
+      else if (dayNum === 14) destIndex = 8; // Mürren & Schilthorn (Flex Day B)
+      else if (dayNum === 15) destIndex = 9; // Bern Temple, Old Town & TGV 9780 to Paris
       else if (dayNum >= 16 && dayNum <= 19) destIndex = 10; // Paris & Versailles
       else if (dayNum >= 20 && dayNum <= 21) destIndex = 11; // London & Southampton Return
     }
@@ -4119,39 +3928,39 @@ const dayMapConfigs = {
     badge: '🗺️ Route Map (1★ ➔ 9★)'
   },
   'Day 11': {
-    url: 'public/maps/day11_zurich_lucerne_lauterbrunnen_map.html',
-    title: 'Day 11 · Zurich, Lucerne &amp; Alpine Express Route Map',
+    url: 'public/maps/switzerland_optimized_map.html?day=dec25',
+    title: 'Day 11 (Dec 25) · Lucerne &amp; Midday Brünig Express Swisstopo Map',
     key: 'day11',
-    img: 'public/img/day11_zurich_lucerne_lauterbrunnen_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 11★)'
+    img: 'public/img/swiss_dec25_map.png',
+    badge: '🗺️ Swisstopo Step Map (① ➔ ④)'
   },
   'Day 12': {
-    url: 'public/maps/day12_lauterbrunnen_schilthorn_muerren_map.html',
-    title: 'Day 12 · Lauterbrunnen Valley &amp; Schilthorn Route Map',
+    url: 'public/maps/switzerland_optimized_map.html?day=dayA',
+    title: 'Day 12 (Flex Day A) · Wengen &amp; Jungfraujoch Same-Way-Back Map',
     key: 'day12',
-    img: 'public/img/day12_lauterbrunnen_schilthorn_muerren_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 8★)'
+    img: 'public/img/swiss_dayA_map.png',
+    badge: '🗺️ Swisstopo Step Map (① ➔ ④)'
   },
   'Day 13': {
-    url: 'public/maps/day13_jungfraujoch_grindelwald_cloy_map.html',
-    title: 'Day 13 · Jungfraujoch &amp; Grindelwald CLOY Route Map',
+    url: 'public/maps/switzerland_optimized_map.html?day=dayC',
+    title: 'Day 13 (Flex Day C) · Grindelwald First &amp; Iseltwald Pier CLOY Map',
     key: 'day13',
-    img: 'public/img/day13_jungfraujoch_grindelwald_cloy_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    img: 'public/img/swiss_dayC_map.png',
+    badge: '🗺️ Swisstopo Step Map (① ➔ ⑥)'
   },
   'Day 14': {
-    url: 'public/maps/day14_lake_brienz_iseltwald_sigriswil_thun_map.html',
-    title: 'Day 14 · Lake Brienz, Iseltwald Pier &amp; Sigriswil Route Map',
+    url: 'public/maps/switzerland_optimized_map.html?day=dayB',
+    title: 'Day 14 (Flex Day B) · Mürren &amp; Schilthorn 2,970m Loop Map',
     key: 'day14',
-    img: 'public/img/day14_lake_brienz_iseltwald_sigriswil_thun_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    img: 'public/img/swiss_dayB_map.png',
+    badge: '🗺️ Swisstopo Step Map (① ➔ ⑦)'
   },
   'Day 15': {
-    url: 'public/maps/day15_bern_temple_paris_map.html',
-    title: 'Day 15 · Bern Old Town, Temple &amp; TGV to Paris Route Map',
+    url: 'public/maps/switzerland_optimized_map.html?day=dec29',
+    title: 'Day 15 (Dec 29) · Bern Temple, Genève IR 2526 &amp; TGV 9780 Map',
     key: 'day15',
-    img: 'public/img/day15_bern_temple_paris_map.png',
-    badge: '🗺️ Route Map (1★ ➔ 9★)'
+    img: 'public/img/swiss_dec29_map.png',
+    badge: '🗺️ Swisstopo Step Map (① ➔ ④)'
   },
   'Day 16': {
     url: 'public/maps/day16_paris_temple_city_map.html',
@@ -4241,43 +4050,42 @@ const locationMapsOverrides = {
   'Christkindelsmärik (Place Broglie)': 'Place Broglie, Strasbourg, France',
   'SNCF TER Train (Strasbourg ➔ Colmar)': 'Gare de Colmar, France',
   'FlixBus Route N846 (Strasbourg ➔ Lucerne)': 'Luzern Landenberg, Lucerne, Switzerland',
-  'Bahnhof Luzern (SBB Luggage Lockers)': 'Bahnhof Luzern, Lucerne, Switzerland',
-  'Lake Zurich Promenade (Bürkliplatz & Bellevue)': 'Bürkliplatz, Zurich, Switzerland',
+  'Bahnhof Luzern (SBB Luggage Lockers · ONLY 1 Locker)': 'Bahnhof Luzern, Lucerne, Switzerland',
   'Chapel Bridge (Kapellbrücke & Water Tower, Lucerne)': 'Kapellbrücke, Lucerne, Switzerland',
-  'Old Town Lucerne (Altstadt Painted Squares)': 'Altstadt, Lucerne, Switzerland',
+  'Old Town Lucerne (Weinmarkt, Hirschenplatz, Kornmarkt & Kapellplatz)': 'Weinmarkt, Lucerne, Switzerland',
   'Lion Monument (Löwendenkmal, Lucerne)': 'Lion Monument, Lucerne, Switzerland',
-  'Luzern-Interlaken Express (Brünig Pass & Lake Lungern)': 'Lungerersee, Lungern, Switzerland',
-  'Valley Hostel (Fuhren 423, Lauterbrunnen)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
-  'Valley Hostel': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
-  'Valley Hostel (Lauterbrunnen)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
-  'Valley Hostel (Check-out)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
-  'Staubbach Falls': 'Staubbach Falls, Lauterbrunnen, Switzerland',
-  'Grütschalp Cable Car & Mountain Rail': 'Bergbahn Lauterbrunnen-Mürren, Lauterbrunnen, Switzerland',
+  'Luzern-Interlaken Express (11:06 Midday Daylight · Lake Lungern)': 'Lungerersee, Lungern, Switzerland',
+  'Interlaken Ost (13:05 BOB Lauterbrunnen Carriage)': 'Interlaken Ost, Switzerland',
+  'Valley Hostel (Fuhren 423, Lauterbrunnen) & Staubbach Falls': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Valley Hostel / Lauterbrunnen Station': 'Lauterbrunnen Bahnhof, Switzerland',
+  'Valley Hostel (Lauterbrunnen — Same Way Back)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Valley Hostel / Lauterbrunnen (09:00 AM Start)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Zweilütschinen Station (Quick Cross-Platform Fork)': 'Zweilütschinen Bahnhof, Switzerland',
+  'Grindelwald Village (ONLY Grindelwald Visit)': 'Grindelwald, Switzerland',
+  'Interlaken Ost (Direct 35m BOB Train)': 'Interlaken Ost, Switzerland',
+  'Iseltwald Pier / Landing Stage (PostBus 103)': 'Iseltwald Landing Stage, Switzerland',
+  'Valley Hostel (Home Early by 16:30 PM!)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Valley Hostel ➔ Grütschalp Cable Car Station (5m walk)': 'Bergbahn Lauterbrunnen-Mürren, Lauterbrunnen, Switzerland',
+  'Grütschalp Cable Car & BLM Cliff Train': 'Grütschalp, Switzerland',
   'Mürren Car-Free Alpine Village (1,638m)': 'Mürren, Switzerland',
-  'Birg (2,677m) & Thrill Walk': 'Thrill Walk Birg, Mürren, Switzerland',
-  'Schilthorn / Piz Gloria (2,970m)': 'Schilthorn Piz Gloria, Switzerland',
-  'Gimmelwald & Stechelberg': 'Stechelberg Schilthornbahn, Switzerland',
-  'PostBus 141 (Valley Floor)': 'Lauterbrunnen Bahnhof, Switzerland',
+  'Birg (2,677m) & Cliffside Glass Thrill Walk': 'Thrill Walk Birg, Mürren, Switzerland',
+  'Schilthorn / Piz Gloria (2,970m · 007 Summit)': 'Schilthorn Piz Gloria, Switzerland',
+  'Stechelberg Direct Cable Car (<4 min · Least Tiring!)': 'Stechelberg Schilthornbahn, Switzerland',
+  'PostBus 141 (FREE w/ Guest Card · past Staubbach Falls)': 'Staubbach Falls, Lauterbrunnen, Switzerland',
   'Wengen Village & Reformed Church Overlook': 'Reformierte Kirche Wengen, Switzerland',
   'Kleine Scheidegg (2,061m)': 'Kleine Scheidegg, Switzerland',
   'Jungfraujoch (\'Top of Europe\', 3,454m)': 'Jungfraujoch, Switzerland',
   'Aletsch Glacier & Sphinx Observatory': 'Sphinx Observatory, Jungfraujoch, Switzerland',
   'Ice Palace (Eispalast)': 'Ice Palace Jungfraujoch, Switzerland',
-  'Eiger Express 3S Cable Car (Eigergletscher ➔ Grindelwald Terminal)': 'Grindelwald Terminal, Switzerland',
   'Grindelwald First (2,168m) & First Cliff Walk by Tissot': 'First Cliff Walk by Tissot, Grindelwald, Switzerland',
-  'Interlaken Ost': 'Interlaken Ost, Switzerland',
-  'PostBus 103 (Lake Brienz Shoreline)': 'Lake Brienz, Switzerland',
-  'Iseltwald Pier / Landing Stage': 'Iseltwald Landing Stage, Switzerland',
-  'Höhematte Park & Victoria-Jungfrau Grand Hotel': 'Höhematte, Interlaken, Switzerland',
-  'Panoramabrücke Sigriswil': 'Panoramabrücke Sigriswil, Switzerland',
-  'Thun Old Town, Lock Bridges & Thun Castle': 'Schloss Thun, Thun, Switzerland',
-  'Lake Thun (Thunersee)': 'Lake Thun, Switzerland',
-  'Bern Hauptbahnhof (Electronic Lockers)': 'Bern Hauptbahnhof, Switzerland',
+  'Valley Hostel (06:20 AM Checkout)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Bern Hauptbahnhof (Lockers & CHF 6 Libero Day Pass)': 'Bern Hauptbahnhof, Switzerland',
   'Bern Switzerland Temple (Zollikofen)': 'Bern Switzerland Temple, Tempelstrasse 2, 3052 Zollikofen, Switzerland',
-  'Zytglogge (Astronomical Clock Tower)': 'Zytglogge, Bern, Switzerland',
-  'Rosengarten (Aare River Loop Panorama)': 'Rosengarten, Bern, Switzerland',
-  'TGV Lyria 9284 (Bern Hbf ➔ Paris Gare de Lyon)': 'Paris Gare de Lyon, France',
-  'Break & Home Paris Italie': 'Break & Home Paris Italie, Porte de Choisy, Paris, France',
+  'Altstadt Bern UNESCO-Weltkulturerbe & Zytglogge': 'Zytglogge, Bern, Switzerland',
+  'Berner Münster, Bear Park & Rosengarten (Bus 10)': 'Rosengarten, Bern, Switzerland',
+  'SBB IR 2526 (STRICT 16:04 Bern Plat 7 ➔ Genève 18:05)': 'Genève Cornavin, Switzerland',
+  'TGV Lyria 9780 (18:23 Genève Plat 7 ➔ Paris 21:42)': 'Paris Gare de Lyon, France',
+  'Break & Home Paris Italie (~22:15 PM Arrival)': 'Break & Home Paris Italie, Porte de Choisy, Paris, France',
   'Break & Home Paris Italie (08:00 AM Departure)': 'Break & Home Paris Italie, Porte de Choisy, Paris, France',
   'Break & Home Paris Italie (Afternoon Rest & Prep)': 'Break & Home Paris Italie, Porte de Choisy, Paris, France',
   'Break & Home Paris Italie (Check-out & Bag Storage)': 'Break & Home Paris Italie, Porte de Choisy, Paris, France',
@@ -4906,9 +4714,12 @@ function openRouteMapModal(mapUrl, title, dayKey) {
 
   if (titleEl) titleEl.textContent = title || 'Itinerary Route Map';
   if (subtitleEl) {
-    subtitleEl.textContent = dayKey === 'day2'
-      ? 'Interactive Amsterdam Canal Ring & Transit Navigation'
-      : (dayKey === 'day3' ? 'Interactive Zaanse Schans & Museumplein Navigation' : 'Interactive Day Route Map');
+    const isSwissStepMap = ['day11', 'day12', 'day13', 'day14', 'day15'].includes(dayKey);
+    subtitleEl.textContent = isSwissStepMap
+      ? 'Official Swisstopo Interactive Step-by-Step Map (Use ◀ / ▶ / Play or Switch All 5 Swiss Days)'
+      : (dayKey === 'day2'
+        ? 'Interactive Amsterdam Canal Ring & Transit Navigation'
+        : (dayKey === 'day3' ? 'Interactive Zaanse Schans & Museumplein Navigation' : 'Interactive Day Route Map'));
   }
   if (newTabBtn) newTabBtn.href = mapUrl;
 
@@ -5581,6 +5392,7 @@ function initParisFreeOptions() {
 function initPageOutline() {
   const sectionTargets = [
     { id: 'interactiveMap', name: 'Route & Map', icon: '🗺️' },
+    { id: 'switzerlandInteractiveMap', name: 'Swiss Swisstopo Map', icon: '🇨🇭' },
     { id: 'itinerarySection', name: '21-Day Itinerary', icon: '📅' },
     { id: 'parisFreeOptionsSection', name: 'Free Paris Options', icon: '🗼' },
     { id: 'nationalExpressDossier', name: 'Coach Bookings', icon: '🚌' },
