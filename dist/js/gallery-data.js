@@ -2094,13 +2094,13 @@ window.galleryData = [
     "dayNum": 12,
     "day": "Day 12",
     "date": "26 Dec 2026",
-    "city": "Wengen, Kleine Scheidegg & Jungfraujoch (Flex Day A)",
+    "city": "Wengen, Jungfraujoch & Grindelwald First (Flex Day A)",
     "country": "Switzerland",
     "countryFilter": "switzerland",
     "badgeClass": "badge-ch",
-    "title": "Flex Day A (Sky #1): Wengen, Kleine Scheidegg & Jungfraujoch — Same Way Back",
+    "title": "Flex Day A (Sky #1): Jungfraujoch + Eiger Express + Grindelwald First Loop",
     "stay": "Valley Hostel, Lauterbrunnen (Night 2 of 4 · Confirmed: 5275.904.352)",
-    "transit": "🚂 Wengernalpbahn + 🚂 Jungfraubahn (Same Way Back · ~1h 41m · Half Fare 1/2)",
+    "transit": "🚂 Wengernalpbahn + 🚂 Jungfraubahn + 🚠 Eiger Express 3S + 🚌 Bus 121/122 (Front Door Apple Pay) + 🚠 Firstbahn + 🚆 BOB",
     "coords": [
       46.5483,
       7.9806
@@ -2162,29 +2162,65 @@ window.galleryData = [
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/HPS_Kleine_Scheidegg_03.JPG/1280px-HPS_Kleine_Scheidegg_03.JPG",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20060704.Kleine_Scheidegg.-024.jpg/1280px-20060704.Kleine_Scheidegg.-024.jpg"
         ]
-      }
-    ]
-  },
-  {
-    "dayNum": 13,
-    "day": "Day 13",
-    "date": "27 Dec 2026",
-    "city": "Grindelwald First & Iseltwald Pier (Flex Day C)",
-    "country": "Switzerland",
-    "countryFilter": "switzerland",
-    "badgeClass": "badge-ch",
-    "title": "Flex Day C (Low-Fatigue Recovery): 09:00 Start · Grindelwald First & Iseltwald Pier (CLOY)",
-    "stay": "Valley Hostel, Lauterbrunnen (Night 3 of 4 · Confirmed: 5275.904.352)",
-    "transit": "🚆 BOB Trains + 🚠 Firstbahn Gondola + 🚌 PostBus 103 · Home by 16:30 PM",
-    "coords": [
-      46.6608,
-      8.0536
-    ],
-    "sights": [
+      },
+      {
+        "name": "Grindelwald Alpine Valley & Eiger North Face",
+        "category": "🏡 Swiss Alpine Village & Peaks",
+        "time": "Afternoon (13:30 – 14:15 · Eiger Express Descent)",
+        "location": "Dorfstrasse, 3818 Grindelwald, Switzerland",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
+        "admission": "Free ($0 AUD)",
+        "isPaid": false,
+        "hours": "Open 24/7",
+        "desc": "Fairytale glacier village nestled beneath the sheer 1,800m north face of the Eiger, dotted with traditional timber chalets and scenic snowy slopes.",
+        "mapsQuery": "Grindelwald Switzerland",
+        "coords": [
+          46.6242,
+          8.0414
+        ],
+        "aliases": [
+          "grindelwald",
+          "eiger",
+          "eiger north face",
+          "grindelwald village",
+          "alpine valley",
+          "chalets",
+          "swiss chalets"
+        ],
+        "photos": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Featured Landmark View"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg/1280px-Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Wide-Angle Perspective"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg/1280px-Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Architectural Detail"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg/1280px-Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Atmospheric Angle"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swisstopo_Eiger_-_Grindelwald.jpg/1280px-Swisstopo_Eiger_-_Grindelwald.jpg",
+            "caption": "Grindelwald Alpine Valley & Eiger North Face - Alternate Vantage Point"
+          }
+        ],
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg/1280px-Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg/1280px-Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg/1280px-Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swisstopo_Eiger_-_Grindelwald.jpg/1280px-Swisstopo_Eiger_-_Grindelwald.jpg"
+        ]
+      },
       {
         "name": "First Cliff Walk by Tissot (Mount First, 2,168m)",
         "category": "🏔️ Alpine Suspension Walkway",
-        "time": "Morning (09:50 – 12:00 · Zero Hiking)",
+        "time": "Afternoon (~14:15 – 15:45 · Before ~15:30–16:00 Last Winter Ascent)",
         "location": "First 2168m, 3818 Grindelwald, Switzerland",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/First_Cliff_Walk_Felsen.jpg/1280px-First_Cliff_Walk_Felsen.jpg",
         "admission": "Free walkway (Gondola ticket required)",
@@ -2237,65 +2273,29 @@ window.galleryData = [
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/First_Cliff_Walk_Br%C3%BCcke.jpg/1280px-First_Cliff_Walk_Br%C3%BCcke.jpg",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg/1280px-Cliff-Walk_First_Grindelwald._Sicht_auf_den_Eiger.jpg"
         ]
-      },
-      {
-        "name": "Grindelwald Alpine Valley & Eiger North Face",
-        "category": "🏡 Swiss Alpine Village & Peaks",
-        "time": "Morning & 1-Hr Sit-Down Lunch (09:40 – 13:15)",
-        "location": "Dorfstrasse, 3818 Grindelwald, Switzerland",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
-        "admission": "Free ($0 AUD)",
-        "isPaid": false,
-        "hours": "Open 24/7",
-        "desc": "Fairytale glacier village nestled beneath the sheer 1,800m north face of the Eiger, dotted with traditional timber chalets and scenic snowy slopes.",
-        "mapsQuery": "Grindelwald Switzerland",
-        "coords": [
-          46.6242,
-          8.0414
-        ],
-        "aliases": [
-          "grindelwald",
-          "eiger",
-          "eiger north face",
-          "grindelwald village",
-          "alpine valley",
-          "chalets",
-          "swiss chalets"
-        ],
-        "photos": [
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Featured Landmark View"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg/1280px-Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Wide-Angle Perspective"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg/1280px-Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Architectural Detail"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg/1280px-Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Atmospheric Angle"
-          },
-          {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swisstopo_Eiger_-_Grindelwald.jpg/1280px-Swisstopo_Eiger_-_Grindelwald.jpg",
-            "caption": "Grindelwald Alpine Valley & Eiger North Face - Alternate Vantage Point"
-          }
-        ],
-        "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eiger_met_Grindelwald%2C_Zwitserland.jpg/1280px-Eiger_met_Grindelwald%2C_Zwitserland.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg/1280px-Grindelwald%2C_with_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701161.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg/1280px-Grindelwald%2C_Hotel_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701169.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg/1280px-Grindelwald%2C_church_and_Eiger%2C_Bernese_Oberland%2C_Switzerland-LCCN2001701172.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swisstopo_Eiger_-_Grindelwald.jpg/1280px-Swisstopo_Eiger_-_Grindelwald.jpg"
-        ]
-      },
+      }
+    ]
+  },
+  {
+    "dayNum": 13,
+    "day": "Day 13",
+    "date": "27 Dec 2026",
+    "city": "CLOY Lakes, Interlaken, Sigriswil Bridge & Thun (Flex Day C)",
+    "country": "Switzerland",
+    "countryFilter": "switzerland",
+    "badgeClass": "badge-ch",
+    "title": "Flex Day C: Iseltwald Pier, Victoria-Jungfrau, Lake Thun, Panoramabrücke Sigriswil & Thun",
+    "stay": "Valley Hostel, Lauterbrunnen (Night 3 of 4 · Confirmed: 5275.904.352)",
+    "transit": "🚆 BOB + 🚌 PostBus 103 + 🚌 STI Bus 21/25 (Front Door Apple Pay) + 🚆 Fast SBB Train",
+    "coords": [
+      46.7114,
+      7.9626
+    ],
+    "sights": [
       {
         "name": "Lake Brienz Turquoise Shoreline & Mountain Reflections",
         "category": "🌊 Glacial Alpine Lake",
-        "time": "Afternoon (13:55 – 15:45 · PostBus 103)",
+        "time": "Morning (09:15 – 11:00 · PostBus 103 Shoreline)",
         "location": "Lake Brienz, 3807 Iseltwald, Switzerland",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
         "admission": "Free ($0 AUD)",
@@ -2349,7 +2349,7 @@ window.galleryData = [
       {
         "name": "Iseltwald Landing Stage (Lake Brienz CLOY Pier)",
         "category": "🎬 Scenic Lake Landmark",
-        "time": "Afternoon (14:05 – 15:25 · Captain Ri Piano Jetty)",
+        "time": "Morning (09:30 – 10:45 · Beats Tour Groups!)",
         "location": "Am Strand 1, 3807 Iseltwald, Switzerland",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg/1280px-5501-5504_-_Iseltwald%2C_Ringgenberg%2C_Niederried%2C_and_Oberried_on_the_Brienzersee.jpg",
         "admission": "5 CHF (~A$9 AUD)",

@@ -241,55 +241,55 @@ const destinationData = [
   },
   {
     id: "jungfraujoch-grindelwald",
-    name: "Wengen & Jungfraujoch (Flex Day A)",
+    name: "Jungfraujoch & Grindelwald First (Flex Day A)",
     country: "Switzerland",
-    dates: "26 Dec 2026 (Day 12 · Clearest Sky #1 · Same Way Back)",
+    dates: "26 Dec 2026 (Day 12 · Clearest Sky #1 · Mountain Loop)",
     coords: [46.5483, 7.9806],
     badgeClass: "badge-ch",
-    category: "3,454m Top of Europe & CLOY Paraglider Pass",
+    category: "3,454m Top of Europe, Eiger Express 3S & First Cliff Walk",
     heroImage: "public/images/sights/schreckfeld-kleine-scheidegg.jpg",
-    description: "Flexible Day A (take on your clearest blue-sky morning): cogwheel ascent via car-free Wengen and Kleine Scheidegg (CLOY) to Jungfraujoch ('Top of Europe', 3,454m), returning the SAME WAY BACK (~1h 41m, only 1 transfer, zero Zweilütschinen confusion).",
+    description: "Flexible Day A (take on your clearest blue-sky morning): 07:55 AM mountain-peaks loop via Wengen & Kleine Scheidegg (CLOY) to Jungfraujoch (3,454m), descending on the 15-min Eiger Express 3S to Grindelwald for Grindelwald First (2,168m) & Tissot Cliff Walk (CLOY reunion slopes), returning via Zweilütschinen.",
     mustVisitSites: [
       {
-        name: "Wengen Village & Reformed Church Overlook",
-        type: "Car-Free Canyon Balcony (CHF 0 Extra)",
-        desc: "11-min Wengernalpbahn cogwheel ascent from Lauterbrunnen with an easy flat 300m stroll to the iconic Lauterbrunnen Valley canyon overlook.",
-        image: "public/images/sights/muerren-village.jpg",
-        coords: [46.6054, 7.9219]
-      },
-      {
-        name: "Kleine Scheidegg (2,061m) & Jungfraujoch (3,454m)",
+        name: "Wengen, Kleine Scheidegg (2,061m) & Jungfraujoch (3,454m)",
         type: "CLOY Paraglider Pass & Top of Europe",
-        desc: "Real CLOY paraglider viewpoint right at Kleine Scheidegg station, followed by Europe's highest railway station with Sphinx Observatory, Aletsch Glacier & Ice Palace.",
+        desc: "07:55 AM cogwheel via car-free Wengen (300m overlook) & Kleine Scheidegg (CLOY) up to Sphinx Observatory, Aletsch Glacier & Ice Palace.",
         image: "public/images/sights/schreckfeld-kleine-scheidegg.jpg",
         coords: [46.5483, 7.9806]
+      },
+      {
+        name: "Eiger Express 3S & Grindelwald First (2,168m · CLOY)",
+        type: "Tissot Cliff Walk & Ep. 16 Reunion Slopes",
+        desc: "15-min Eiger Express down to Grindelwald Terminal + Bus 121/122 (front door Apple Pay) + Firstbahn gondola (~14:15 PM, before ~15:30–16:00 last winter ascent).",
+        image: "public/images/sights/grindelwald-first-cliff-walk.jpg",
+        coords: [46.6608, 8.0536]
       }
     ]
   },
   {
     id: "iseltwald-sigriswil",
-    name: "Grindelwald First & Iseltwald (Flex Day C)",
+    name: "CLOY Lakes & Sigriswil Bridge (Flex Day C)",
     country: "Switzerland",
-    dates: "27 Dec 2026 (Day 13 · Low-Fatigue Recovery Day)",
-    coords: [46.6608, 8.0536],
+    dates: "27 Dec 2026 (Day 13 · Zero-Backtracking East ➔ West Loop)",
+    coords: [46.7114, 7.9626],
     badgeClass: "badge-ch",
-    category: "09:00 Sleep-In · CLOY Reunion Slopes & Piano Pier",
-    heroImage: "public/images/destinations/grindelwald.jpg",
-    description: "Flexible Day C — Low-fatigue recovery day (ideal between two high-altitude summits): 09:00 AM start for your ONLY Grindelwald visit (First Cliff Walk & CLOY reunion slopes + 1-hr sit-down lunch), direct BOB to Interlaken Ost, and PostBus 103 to Captain Ri's Iseltwald Pier — back at Valley Hostel by 16:30 PM!",
+    category: "Iseltwald Pier, Victoria-Jungfrau, Lake Thun & Sigriswil Bridge",
+    heroImage: "public/images/destinations/iseltwald.jpg",
+    description: "Flexible Day C — Dedicated CLOY Lakes & Suspension Bridge Day (zero backtracking!): morning PostBus 103 to Iseltwald Pier (CLOY #1), Interlaken lunch at Victoria-Jungfrau & Höhematte (CLOY #2), STI Bus 21 along Lake Thun (CLOY #3) + Bus 25 to Panoramabrücke Sigriswil (CLOY #4), continuing west to Thun & fast SBB train home!",
     mustVisitSites: [
       {
-        name: "Grindelwald First (2,168m) & Cliff Walk by Tissot",
-        type: "CLOY Reunion Slopes · Zero Hiking",
-        desc: "Seated 25-min Firstbahn gondola ride up to the flat metal cliff walkway facing the Eiger North Face, followed by an unhurried 1-hr sit-down lunch in Grindelwald.",
-        image: "public/images/sights/grindelwald-first-cliff-walk.jpg",
-        coords: [46.6608, 8.0536]
-      },
-      {
-        name: "Iseltwald Landing Stage (Captain Ri's Piano Pier)",
-        type: "CLOY Signature Lake Brienz Scene",
-        desc: "Seated 20-min PostBus 103 ride along turquoise Lake Brienz to the famous wooden jetty (CHF 5 turnstile, Apple Pay accepted), returning early to Lauterbrunnen by 16:30 PM.",
+        name: "Iseltwald Pier & Interlaken Victoria-Jungfrau (CLOY #1 & #2)",
+        type: "Captain Ri's Piano Jetty & Ep. 16 Hotel Backdrop",
+        desc: "Morning PostBus 103 to Iseltwald Pier (CHF 5 turnstile, beats tour groups), then Interlaken Höhematte paraglider meadow & warm sit-down lunch.",
         image: "public/images/sights/iseltwald-landing-stage.jpg",
         coords: [46.7114, 7.9626]
+      },
+      {
+        name: "Panoramabrücke Sigriswil (CLOY #4) & Thun Old Town",
+        type: "340m Suspension Bridge & Lake Thun Shoreline",
+        desc: "STI Bus 21 along Lake Thun + Bus 25 uphill to Sigriswil's 182m-high CLOY bridge (CHF 8), then Bus 25 past Oberhofen Castle to Thun lock bridges & fast SBB train home.",
+        image: "public/images/sights/panoramabruecke-sigriswil.jpg",
+        coords: [46.7180, 7.7079]
       }
     ]
   },
@@ -519,8 +519,8 @@ const itineraryOverview = [
   { id: "frankfurt", flag: "🇩🇪", shortName: "Frankfurt & Temple", shortDates: "21–23 Dec" },
   { id: "strasbourg-colmar", flag: "🇫🇷", shortName: "Strasbourg & Colmar", shortDates: "23–25 Dec" },
   { id: "lauterbrunnen-base", flag: "🇨🇭", shortName: "Lucerne & Base", shortDates: "25 Dec" },
-  { id: "jungfraujoch-grindelwald", flag: "🇨🇭", shortName: "Jungfraujoch (Day A)", shortDates: "26 Dec" },
-  { id: "iseltwald-sigriswil", flag: "🇨🇭", shortName: "First & Iseltwald (Day C)", shortDates: "27 Dec" },
+  { id: "jungfraujoch-grindelwald", flag: "🇨🇭", shortName: "Jungfraujoch & First (Day A)", shortDates: "26 Dec" },
+  { id: "iseltwald-sigriswil", flag: "🇨🇭", shortName: "CLOY Lakes & Sigriswil (Day C)", shortDates: "27 Dec" },
   { id: "muerren-schilthorn", flag: "🇨🇭", shortName: "Schilthorn (Day B)", shortDates: "28 Dec" },
   { id: "bern-temple", flag: "🇨🇭", shortName: "Bern Temple & TGV 9780", shortDates: "29 Dec" },
   { id: "paris", flag: "🇫🇷", shortName: "Paris & Versailles", shortDates: "29 Dec – 03 Jan" },
@@ -824,9 +824,9 @@ const tripCalendarData = {
     country: 'Switzerland',
     countryClass: 'country-ch',
     flag: '🇨🇭',
-    city: 'Wengen & Jungfraujoch (Flex Day A)',
-    title: 'Flex Day A (Sky #1): Jungfraujoch & Wengen — Same Way Back',
-    summary: 'Weather-swappable Day A (check jungfrau.ch at 7:30 AM): 07:55 cogwheel to car-free Wengen (CHF 0 extra) & Kleine Scheidegg (CLOY), Jungfraujoch Top of Europe (3,454m) & Ice Palace, return SAME WAY BACK (~1h 41m, 1 transfer) to Valley Hostel (Night 2 of 4).',
+    city: 'Jungfraujoch & Grindelwald First (Flex Day A)',
+    title: 'Flex Day A (Sky #1): Jungfraujoch + Eiger Express + Grindelwald First Loop',
+    summary: 'Weather-swappable Day A (07:55 AM start essential!): Wengen & Kleine Scheidegg (CLOY) ➔ Jungfraujoch (3,454m) ➔ 13:00–13:30 Eiger Express 3S to Grindelwald Terminal ➔ Bus 121/122 (front door Apple Pay) ➔ ~14:15 Grindelwald First & Cliff Walk (CLOY) ➔ BOB via Zweilütschinen to Valley Hostel (Night 2 of 4).',
     destIndex: 6,
     tableDayId: 'Day-12'
   },
@@ -839,9 +839,9 @@ const tripCalendarData = {
     country: 'Switzerland',
     countryClass: 'country-ch',
     flag: '🇨🇭',
-    city: 'Grindelwald First & Iseltwald (Flex Day C)',
-    title: 'Flex Day C (Low-Fatigue Recovery): 09:00 Start · First & Iseltwald',
-    summary: 'Sleep-in 09:00 AM recovery day (ONLY Grindelwald visit): Grindelwald First gondola & Tissot Cliff Walk (CLOY · 09:50–12:00), relaxed 1-hr sit-down lunch, direct 35m BOB to Interlaken Ost, PostBus 103 to Iseltwald Pier (CLOY), back at Valley Hostel by 16:30 PM! (Night 3 of 4).',
+    city: 'CLOY Lakes & Sigriswil Bridge (Flex Day C)',
+    title: 'Flex Day C: Iseltwald Pier, Interlaken, Lake Thun, Sigriswil Bridge & Thun',
+    summary: 'Zero-backtracking East ➔ West CLOY loop: 08:33/09:03 BOB + PostBus 103 to Iseltwald Pier (CLOY #1) ➔ Interlaken Victoria-Jungfrau & Höhematte lunch (CLOY #2) ➔ STI Bus 21 Lake Thun (CLOY #3) + Bus 25 to Panoramabrücke Sigriswil (CLOY #4, CHF 8) ➔ Bus 25 via Oberhofen to Thun ➔ Fast SBB+BOB home (~17:30–18:00, Night 3 of 4).',
     destIndex: 7,
     tableDayId: 'Day-13'
   },
@@ -2961,24 +2961,24 @@ const itineraryData = [
   {
     "day": "Day 12",
     "date": "26 Dec 2026 (Sat)",
-    "city": "Wengen, Kleine Scheidegg & Jungfraujoch (Flex Day A)",
+    "city": "Wengen, Jungfraujoch & Grindelwald First (Flex Day A)",
     "country": "Switzerland",
     "weather": {
       "icon": "❄️",
       "high": "1°",
       "low": "-6°C",
       "cond": "Flex Day A · Target Clearest Sky #1",
-      "note": "Jungfraujoch 3,454m: -9 to -16°C",
+      "note": "Jungfraujoch 3,454m: -9 to -16°C · Sunset 16:38",
       "tone": "alpine",
       "city": "Lauterbrunnen",
       "url": "https://www.accuweather.com/en/ch/lauterbrunnen/313468/december-weather/313468"
     },
     "badgeClass": "badge-ch",
     "cardHighlight": "highlight-ch",
-    "title": "Flexible Day A (Clearest Sky #1): Jungfraujoch 'Top of Europe' & Wengen — Same Way Back",
+    "title": "Flexible Day A (Clearest Sky #1): Jungfraujoch 'Top of Europe' + Eiger Express + Grindelwald First Loop",
     "locations": [
       {
-        "name": "Valley Hostel / Lauterbrunnen Station",
+        "name": "Valley Hostel / Lauterbrunnen Station (07:55 AM Start)",
         "coords": [46.5956, 7.9079]
       },
       {
@@ -2992,124 +2992,131 @@ const itineraryData = [
         "coords": [46.58502, 7.96123]
       },
       {
-        "name": "Jungfraujoch ('Top of Europe', 3,454m)",
+        "name": "Jungfraujoch ('Top of Europe', 3,454m) & Ice Palace",
         "badge": "🏔️ High Alpine Glacial Station",
         "badgeClass": "badge-cloy",
         "coords": [46.54828, 7.98064]
       },
       {
-        "name": "Aletsch Glacier & Sphinx Observatory",
-        "coords": [46.5475, 7.985]
+        "name": "Eiger Express 3S Cable Car ➔ Grindelwald Terminal",
+        "coords": [46.6203, 8.0218]
       },
       {
-        "name": "Ice Palace (Eispalast)",
-        "coords": [46.548, 7.981]
+        "name": "Grindelwald First (2,168m) & First Cliff Walk by Tissot",
+        "badge": "🎬 CLOY: Bort Ep. 16 Reunion Slopes",
+        "badgeClass": "badge-cloy",
+        "coords": [46.6608, 8.0536]
       },
       {
-        "name": "Valley Hostel (Lauterbrunnen — Same Way Back)",
-        "coords": [46.5956, 7.9079]
+        "name": "Zweilütschinen Station (BOB Return ➔ Valley Hostel)",
+        "coords": [46.6331, 7.9016]
       }
     ],
     "activities": [
-      "• <b>Weather-Swappable (Days 12–14):</b> Check live webcams at <u>jungfrau.ch</u> at 07:30 AM — take Day A on your <b>clearest blue-sky morning</b>! (Grindelwald First moved to Day C so today is relaxed &amp; zero-rush.)",
-      "• <b>07:55 AM</b> <u>Wengernalpbahn</u> cogwheel train (11 min) to car-free <u>Wengen</u> (included CHF 0 extra!) — flat 300m stroll to <u>Wengen Reformed Church</u> valley overlook (visit on the way UP or save for the way DOWN).",
-      "• Cogwheel up to <u>Kleine Scheidegg (2,061m)</u> beneath the Eiger North Face — real <i>CLOY</i> paraglider viewpoint right at the station (zero hiking!).",
-      "• Red <u>Jungfraubahn</u> tunnel train to <u>Jungfraujoch ('Top of Europe', 3,454m)</u>: indoor elevators to <u>Sphinx Observatory</u>, <u>Aletsch Glacier</u> &amp; <u>Ice Palace</u> — walk slowly at altitude!",
-      "• <b>Return SAME WAY BACK (④ → ③ → ② → ①):</b> <u>Jungfraujoch → Kleine Scheidegg → Wengen → Lauterbrunnen</u> (~1h 41m, <b>ONLY 1 transfer</b>, exact same ticket price as Eiger Express loop, zero Zweilütschinen confusion!)."
+      "• <b>Weather-Swappable Mountain Peaks Loop (Days 12–14):</b> Check live webcams at <u>jungfrau.ch</u> at 07:30 AM — take Day A on your <b>clearest blue-sky morning</b>! Depart <u>Lauterbrunnen</u> by <b>07:55 AM</b> (or 07:25 AM) on <u>Wengernalpbahn</u> cogwheel via car-free <u>Wengen</u> (optional flat 300m overlook stroll, CHF 0 extra) &amp; <u>Kleine Scheidegg (2,061m)</u> (real <i>CLOY</i> paraglider viewpoint right at the station!).",
+      "• Red <u>Jungfraubahn</u> tunnel train up to <u>Jungfraujoch ('Top of Europe', 3,454m)</u>: indoor elevators to <u>Sphinx Observatory</u>, <u>Aletsch Glacier</u> &amp; <u>Ice Palace</u> — walk slowly at altitude and <b>begin descending by 13:00–13:30 PM</b>!",
+      "• Ride down to <u>Eigergletscher (2,320m)</u> → board the <b>15-min Eiger Express 3S cable car</b> directly to <u>Grindelwald Terminal</u> (same loop ticket price as going back via Wengen!).",
+      "• Hop on <u>Grindelwald Bus 121/122</u> (5 min — <b>pay driver at front door w/ Apple Pay ~CHF 1.50–2 each Half Fare</b>; Lauterbrunnen Guest Card does NOT cover Grindelwald buses! Alt: 1-stop BOB + 8-min flat walk) to <u>Firstbahn</u> valley station.",
+      "• <b>~14:15 PM:</b> Ride <u>Firstbahn</u> gondola over the <u>Bort</u> <i>CLOY</i> Ep. 16 reunion slopes up to <u>Grindelwald First (2,168m)</u> for the flat <u>First Cliff Walk by Tissot</u> <i>(skip snowy winter Bachalpsee hike; verify exact ~15:30–16:00 last winter ascent sign — sunset ~16:38!)</i>.",
+      "• Return via <u>BOB train</u> from <u>Grindelwald</u> → quick cross-platform transfer at <u>Zweilütschinen</u> → <u>Lauterbrunnen</u> &amp; <u>Valley Hostel</u>."
     ],
     "stayTitle": "Valley Hostel, Lauterbrunnen (Night 2 of 4)",
     "stayDesc": "Fuhren 423, Lauterbrunnen (Steps to station)",
-    "transitInfo": "🚂 Wengernalpbahn (Lauterbrunnen ⇄ Wengen ⇄ Kleine Scheidegg) + 🚂 Jungfraubahn (Half Fare 1/2)",
-    "walkInfo": "~2.0 km · Easy / Zero Hiking (All cogwheel trains & indoor elevators; slow pace at 3,454m)",
-    "keyTip": "Buy at the staffed Lauterbrunnen counter that morning AFTER checking jungfrau.ch webcams: ask for '2× Half-Fare Jungfraujoch round-trip via Wengen & Kleine Scheidegg' (Apple Pay). Returning the same way takes ~1h 41m with only 1 transfer!",
+    "transitInfo": "🚂 Wengernalpbahn + 🚂 Jungfraubahn + 🚠 Eiger Express 3S + 🚌 Bus 121/122 + 🚠 Firstbahn + 🚆 BOB (Half Fare 1/2)",
+    "walkInfo": "~2.6 km · Easy / Zero Hiking (Cogwheel trains, Eiger Express 3S & Firstbahn gondolas; slow pace at 3,454m)",
+    "keyTip": "CRITICAL WINTER TIMING: Depart Lauterbrunnen by 07:55 AM so you descend Eigergletscher by 13:00–13:30 and board Firstbahn by ~14:15 (last ascent ~15:30–16:00, sunset ~16:38). Buy the Half-Fare Jungfraujoch ONE-WAY LOOP at Lauterbrunnen counter (same price as same-way-back!), then buy Grindelwald First separately only if skies stay clear!",
     "costs": {
-      "sightseeing": "Wengen, Kleine Scheidegg, Sphinx & Ice Palace: Included with ticket",
-      "transit": "~CHF 212–226 TOTAL for 2 (~CHF 106–113 each w/ Half Fare Card)",
+      "sightseeing": "Kleine Scheidegg, Sphinx, Ice Palace & First Cliff Walk: Included with tickets",
+      "transit": "~CHF 290–308 TOTAL for 2 (Jungfraujoch loop ~CHF 212–226 + First CHF 76 + Bus 121/122 & BOB ~CHF 12–16 w/ Half Fare)",
       "stay": "CHF 48.00 – CHF 55.00 / night (Night 2 of 4)",
       "transitPay": {
         "mode": "card",
-        "badge": "💳 Staffed Counter · Apple Pay + Half Fare PDF",
-        "apps": "No app needed · Check jungfrau.ch webcams at 07:30 AM first!",
-        "note": "Walk to Lauterbrunnen station counter, show both Swiss Half Fare Card PDFs, and buy 2× Half-Fare Jungfraujoch round-trips via Wengen & Kleine Scheidegg using Apple Pay. Never buy before checking summit visibility!"
+        "badge": "💳 NO Tap-In Gates · Counter, Machine & Bus Front Door (Apple Pay)",
+        "apps": "No app needed · Check jungfrau.ch webcams at 07:30 AM · Show Half Fare PDFs",
+        "note": "Lauterbrunnen counter: buy 2× Half-Fare Jungfraujoch loop (up via Wengen, down via Eiger Express to Grindelwald) w/ Apple Pay. Grindelwald Bus 121/122 (NOT covered by Guest Card): board front door & pay driver w/ Apple Pay ('Two Half-Fare to Firstbahn', ~CHF 1.50–2 each). Buy Firstbahn (CHF 38×2 = CHF 76) at Firstbahn counter only if clear + BOB return at Grindelwald red machine."
       },
-      "totalHighlight": "~CHF 212–226 Total (2 Travelers · Half Fare)"
+      "totalHighlight": "~CHF 290–308 Total (2 Travelers · Both Peaks · Half Fare)"
     }
   },
   {
     "day": "Day 13",
     "date": "27 Dec 2026 (Sun)",
-    "city": "Grindelwald First & Iseltwald Pier (Flex Day C)",
+    "city": "CLOY Lakes, Interlaken, Sigriswil Bridge & Thun (Flex Day C)",
     "country": "Switzerland",
     "weather": {
       "icon": "🌨️",
       "high": "1°",
-      "low": "-6°C",
-      "cond": "Flex Day C · Sleep-In Recovery Day",
-      "note": "09:00 AM start · Home by 16:30 PM",
+      "low": "-5°C",
+      "cond": "Flex Day C · Dedicated CLOY Lakes & Bridge Day",
+      "note": "Interlaken / Lake Thun milder (5–7°C)",
       "tone": "snow",
-      "city": "Lauterbrunnen / Interlaken",
+      "city": "Interlaken / Lake Thun",
       "url": "https://www.accuweather.com/en/ch/interlaken/313271/december-weather/313271"
     },
     "badgeClass": "badge-ch",
     "cardHighlight": "highlight-ch",
-    "title": "Flexible Day C (Low-Fatigue Recovery): 09:00 Start · Grindelwald First & Iseltwald Pier (CLOY)",
+    "title": "Flexible Day C: Ultimate CLOY Lakes & Panoramabrücke Sigriswil — East ➔ West Loop (Zero Backtracking)",
     "locations": [
       {
-        "name": "Valley Hostel / Lauterbrunnen (09:00 AM Start)",
+        "name": "Valley Hostel / Lauterbrunnen (08:33 / 09:03 AM)",
         "coords": [46.5956, 7.9079]
       },
       {
-        "name": "Zweilütschinen Station (Quick Cross-Platform Fork)",
-        "coords": [46.6331, 7.9016]
-      },
-      {
-        "name": "Grindelwald Village (ONLY Grindelwald Visit)",
-        "coords": [46.6242, 8.0414]
-      },
-      {
-        "name": "Grindelwald First (2,168m) & First Cliff Walk by Tissot",
-        "badge": "🎬 CLOY: Se-ri & Ri Reunion Slopes",
-        "badgeClass": "badge-cloy",
-        "coords": [46.6608, 8.0536]
-      },
-      {
-        "name": "Interlaken Ost (Direct 35m BOB Train)",
-        "coords": [46.69043, 7.86905]
-      },
-      {
         "name": "Iseltwald Pier / Landing Stage (PostBus 103)",
-        "badge": "🎬 CLOY: Captain Ri's Iconic Piano Jetty!",
+        "badge": "🎬 CLOY #1: Captain Ri's Piano Jetty!",
         "badgeClass": "badge-cloy",
         "coords": [46.71142, 7.9626]
       },
       {
-        "name": "Valley Hostel (Home Early by 16:30 PM!)",
+        "name": "Victoria-Jungfrau Grand Hotel & Höhematte Park (Interlaken)",
+        "badge": "🎬 CLOY #2: Ep. 16 Hotel & Paraglider Meadow",
+        "badgeClass": "badge-cloy",
+        "coords": [46.6863, 7.8632]
+      },
+      {
+        "name": "Lake Thun North Shore (STI Bus 21 Interlaken West ➔ Gunten)",
+        "badge": "🎬 CLOY #3: Lake Thun Montage Shoreline",
+        "badgeClass": "badge-cloy",
+        "coords": [46.7130, 7.7025]
+      },
+      {
+        "name": "Panoramabrücke Sigriswil (340m Suspension Bridge)",
+        "badge": "🎬 CLOY #4: Bridge Where Ri Saves Se-ri!",
+        "badgeClass": "badge-cloy",
+        "coords": [46.71797, 7.70789]
+      },
+      {
+        "name": "Oberhofen Castle & Thun Old Town / Castle (STI Bus 25)",
+        "coords": [46.7594, 7.6288]
+      },
+      {
+        "name": "Valley Hostel (Fast SBB + BOB Return ~17:30–18:00)",
         "coords": [46.5956, 7.9079]
       }
     ],
     "activities": [
-      "• <b>Low-Fatigue Recovery Day (ideal on Dec 27 between your two high peaks!):</b> Sleep in and depart <u>Lauterbrunnen</u> at <b>09:00 AM</b> → 10m BOB to <u>Zweilütschinen</u> → quick step across to 25m BOB EAST into <u>Grindelwald</u> (~09:40 AM) — <i>your ONLY Grindelwald visit!</i>",
-      "• <b>09:50 – 12:00 PM:</b> Seated 25-min <u>Firstbahn</u> gondola up to <u>Grindelwald First (2,168m)</u> for the flat <u>First Cliff Walk by Tissot</u> &amp; <i>CLOY</i> reunion slopes (zero hiking — skip winter Bachalpsee! Fogged out? Skip &amp; save CHF 76).",
-      "• <b>12:00 – 13:15 PM:</b> Unhurried <b>1-hour sit-down lunch</b> in <u>Grindelwald</u> to rest your legs before heading down.",
-      "• <b>13:19 / 13:49 PM:</b> Direct seated 35-min <u>BOB train</u> (zero transfers!) straight to <u>Interlaken Ost</u> → hop on seated 20-min <u>PostBus 103</u> along turquoise <u>Lake Brienz</u> to <u>Iseltwald Pier</u> (flat 3-min walk to Captain Ri's piano jetty, ~14:05–15:25).",
-      "• <u>PostBus 103</u> back to <u>Interlaken Ost</u> → <b>16:05 BOB</b> (board carriage labeled <b>\"Lauterbrunnen\"</b>!) arriving back at <u>Valley Hostel</u> by <b>16:30 PM</b>! <i>(Skips Interlaken walking, Sigriswil &amp; Thun to prevent travel fatigue.)</i>"
+      "• <b>08:33 / 09:03 AM — CLOY #1 Iseltwald Pier (beats morning tour buses!):</b> BOB train <u>Lauterbrunnen → Interlaken Ost</u> + 20m <u>PostBus 103</u> along turquoise <u>Lake Brienz</u> to <u>Iseltwald Pier</u> (Captain Ri's piano jetty; CHF 5 turnstile via Apple Pay/card or coin).",
+      "• <b>~10:45–11:15 AM — CLOY #2 Interlaken + Warm Sit-Down Lunch:</b> <u>PostBus 103</u> back to <u>Interlaken Ost</u> → quick bus / 12-min flat walk to <u>Victoria-Jungfrau Grand Hotel</u> (Ep. 16 concert/hotel scene) &amp; <u>Höhematte Park</u> paraglider meadow + relaxed sit-down lunch.",
+      "• <b>~12:45–13:15 PM — CLOY #3 Lake Thun Shore &amp; CLOY #4 Panoramabrücke Sigriswil:</b> From <u>Interlaken West</u> (or Kursaal), ride <u>STI Bus 21</u> hugging the <u>Lake Thun</u> north shore (~35m; optional limited BLS winter ferry if timing aligns) to <u>Gunten, Dorf</u> → connect onto <u>STI Bus 25</u> (~10m uphill) → <u>Sigriswil, Dorf</u> (3-min walk) to the 340m / 182m-high <u>Panoramabrücke Sigriswil</u> (where Ri saves Se-ri; CHF 8 entry via Apple Pay/card or coin; ~14:00 golden afternoon light!).",
+      "• <b>~15:15 PM — Zero-Backtracking Exit via Oberhofen &amp; Thun:</b> Continue west downhill on <u>STI Bus 25</u> (~25m past fairytale <u>Oberhofen Castle</u> on the water) to <u>Thun</u> → stroll wooden <u>Scherzligschleuse</u> lock bridges &amp; free <u>Schlossberg Lift</u> inside the cliff to <u>Thun Castle</u> (optional if daylight/energy allows).",
+      "• <b>Return Home (~17:30–18:00 PM):</b> Fast direct <u>SBB train</u> <u>Thun → Interlaken Ost</u> (~30m) + 20m <u>BOB train</u> (always board front carriage labeled <b>\"Lauterbrunnen\"</b>!) back to <u>Valley Hostel</u>."
     ],
     "stayTitle": "Valley Hostel, Lauterbrunnen (Night 3 of 4)",
-    "stayDesc": "Fuhren 423, Lauterbrunnen · Early 16:30 PM Return & Cozy Rest",
-    "transitInfo": "🚆 BOB Mountain Trains + 🚠 Firstbahn Gondola + 🚌 PostBus 103 (Half Fare 1/2)",
-    "walkInfo": "~2.2 km · Ultra-Easy & Flat (Almost 100% seated trains, gondola & bus; 1-hr sit-down lunch)",
-    "keyTip": "Putting Day C on Dec 27 breaks up altitude fatigue between Jungfraujoch and Schilthorn! At Interlaken Ost always check the carriage label says 'Lauterbrunnen'. Carry backup CHF 5 coins for the Iseltwald pier turnstile (Apple Pay works too).",
+    "stayDesc": "Fuhren 423, Lauterbrunnen · Zero-Backtracking Lakes & Bridge Loop",
+    "transitInfo": "🚆 BOB + 🚌 PostBus 103 + 🚌 STI Bus 21/25 + 🛗 Free Schlossberg Lift + 🚆 Fast SBB Train (Half Fare 1/2)",
+    "walkInfo": "~3.8 km · Easy & Flat (All seated buses/trains + free Schlossberg cliff lift in Thun)",
+    "keyTip": "SWISS BUS PRO TIPS: Always board PostBus/STI at the FRONT DOOR when buying from the driver with Apple Pay + Half Fare PDFs, and carry CHF 10–20 small cash backup in case of mountain terminal dropouts! (Optional CLOY note: Grandhotel Giessbach — Swiss Music School — is ~6 km east of Iseltwald, but Lake Brienz boats & Giessbachbahn are closed in Dec, requiring train to Brienz + ~10m taxi.)",
     "costs": {
-      "sightseeing": "First Cliff Walk: Free w/ gondola (CHF 76 for 2) · Iseltwald Pier: CHF 5 × 2 = CHF 10",
-      "transit": "~CHF 25–30 TOTAL for 2 (BOB trains + PostBus 103 w/ Half Fare Card)",
+      "sightseeing": "Iseltwald Pier: CHF 5 × 2 = CHF 10 · Sigriswil Bridge: CHF 8 × 2 = CHF 16 (CHF 26 total)",
+      "transit": "~CHF 48–56 TOTAL for 2 (BOB, PostBus 103, STI Bus 21/25 & Thun→Lauterbrunnen SBB w/ Half Fare)",
       "stay": "CHF 48.00 – CHF 55.00 / night (Night 3 of 4)",
       "transitPay": {
         "mode": "card",
-        "badge": "💳 Red Machines, Counter & Bus Driver (Apple Pay)",
-        "apps": "No app needed · Show Half Fare Card PDF for every ticket",
-        "note": "Buy BOB Half-Fare (1/2) tickets at red station machines (Apple Pay). Buy Firstbahn gondola (CHF 38 × 2 = CHF 76) at Grindelwald counter (Apple Pay). Pay PostBus 103 driver & CHF 5 Iseltwald pier turnstile with Apple Pay (keep backup CHF 5 coins)."
+        "badge": "💳 NO Tap-In Gates · Red Machine + Bus Front Door (Apple Pay)",
+        "apps": "No app needed (or optional SBB Mobile EasyRide per person w/ 1/2 toggled on!)",
+        "note": "1) Lauterbrunnen red machine: enter 'Iseltwald, Dorfplatz' → Half Fare (1/2) → 2 adults w/ Apple Pay (1 ticket covers BOTH BOB + PostBus 103!). 2) Iseltwald → Interlaken: PostBus 103 front door driver w/ Apple Pay. 3) Interlaken → Sigriswil: Interlaken West machine or Bus 21 front door for 'Sigriswil, Dorf' (1 ticket covers BOTH Bus 21 + Bus 25 at Gunten!). 4) Sigriswil → Thun: Bus 25 front door w/ Apple Pay; Thun → Lauterbrunnen at Thun red SBB machine. Carry CHF 10–20 cash backup!"
       },
-      "totalHighlight": "~CHF 105–115 Total (2 Travelers · Half Fare)"
+      "totalHighlight": "~CHF 74–82 Total (2 Travelers · 4 CLOY Sites · Half Fare)"
     }
   },
   {
@@ -3267,7 +3274,7 @@ const itineraryData = [
         "mode": "card",
         "badge": "💳 Station Machine Apple Pay (CH) + Apple Wallet Navigo (Paris)",
         "apps": "No app needed · Show bern-paris.pdf + Half Fare Card PDF + Passports",
-        "note": "Buy Lauterbrunnen→Bern Half-Fare (~CHF 34–38 for 2) & Bern Libero Day Pass Zones 100/101 (enter 'Zollikofen' → Day Pass → 1/2 = CHF 6 × 2) at red SBB machines w/ Apple Pay. Bern→Genève→Paris ALREADY PAID! In Paris: built-in iPhone Apple Wallet Navigo (€2.55 × 2)."
+        "note": "Buy Lauterbrunnen→Bern Half-Fare (~CHF 34–38 for 2) & Bern Libero Day Pass Zones 100/101 (enter 'Zollikofen' → Day Pass → 1/2 = CHF 6 × 2) at red SBB machines w/ Apple Pay — covers BOTH Temple S-Bahn AND afternoon Bus 10 (Bern city buses do NOT sell tickets onboard!). Bern→Genève→Paris ALREADY PAID! In Paris: built-in iPhone Apple Wallet Navigo (€2.55 × 2)."
       },
       "totalHighlight": "~CHF 55–70 + €5.10 Remaining (TGV Paid)"
     }
@@ -3943,17 +3950,17 @@ const dayMapConfigs = {
   },
   'Day 12': {
     url: 'public/maps/trip_interactive_map.html?day=day12',
-    title: 'Day 12 (Flex Day A) · Wengen &amp; Jungfraujoch Same-Way-Back Swisstopo Map',
+    title: 'Day 12 (Flex Day A) · Jungfraujoch &amp; Grindelwald First Loop Swisstopo Map',
     key: 'day12',
     img: 'public/img/step_day12_map.png',
-    badge: '🗺️ Swisstopo Step Map (① ➔ ④)'
+    badge: '🗺️ Swisstopo Step Map (① ➔ ⑦)'
   },
   'Day 13': {
     url: 'public/maps/trip_interactive_map.html?day=day13',
-    title: 'Day 13 (Flex Day C) · Grindelwald First &amp; Iseltwald Pier CLOY Swisstopo Map',
+    title: 'Day 13 (Flex Day C) · CLOY Lakes, Iseltwald &amp; Sigriswil Bridge Swisstopo Map',
     key: 'day13',
     img: 'public/img/step_day13_map.png',
-    badge: '🗺️ Swisstopo Step Map (① ➔ ⑥)'
+    badge: '🗺️ Swisstopo Step Map (① ➔ ⑤)'
   },
   'Day 14': {
     url: 'public/maps/trip_interactive_map.html?day=day14',
@@ -4071,14 +4078,17 @@ const locationMapsOverrides = {
   'Luzern-Interlaken Express (11:06 Midday Daylight · Lake Lungern)': 'Lungerersee, Lungern, Switzerland',
   'Interlaken Ost (13:05 BOB Lauterbrunnen Carriage)': 'Interlaken Ost, Switzerland',
   'Valley Hostel (Fuhren 423, Lauterbrunnen) & Staubbach Falls': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
-  'Valley Hostel / Lauterbrunnen Station': 'Lauterbrunnen Bahnhof, Switzerland',
-  'Valley Hostel (Lauterbrunnen — Same Way Back)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
-  'Valley Hostel / Lauterbrunnen (09:00 AM Start)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
-  'Zweilütschinen Station (Quick Cross-Platform Fork)': 'Zweilütschinen Bahnhof, Switzerland',
-  'Grindelwald Village (ONLY Grindelwald Visit)': 'Grindelwald, Switzerland',
-  'Interlaken Ost (Direct 35m BOB Train)': 'Interlaken Ost, Switzerland',
+  'Valley Hostel / Lauterbrunnen Station (07:55 AM Start)': 'Lauterbrunnen Bahnhof, Switzerland',
+  'Jungfraujoch (\'Top of Europe\', 3,454m) & Ice Palace': 'Jungfraujoch, Switzerland',
+  'Eiger Express 3S Cable Car ➔ Grindelwald Terminal': 'Grindelwald Terminal, Switzerland',
+  'Zweilütschinen Station (BOB Return ➔ Valley Hostel)': 'Zweilütschinen Bahnhof, Switzerland',
+  'Valley Hostel / Lauterbrunnen (08:33 / 09:03 AM)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
   'Iseltwald Pier / Landing Stage (PostBus 103)': 'Iseltwald Landing Stage, Switzerland',
-  'Valley Hostel (Home Early by 16:30 PM!)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
+  'Victoria-Jungfrau Grand Hotel & Höhematte Park (Interlaken)': 'Victoria-Jungfrau Grand Hotel, Höheweg 41, Interlaken, Switzerland',
+  'Lake Thun North Shore (STI Bus 21 Interlaken West ➔ Gunten)': 'Gunten, Switzerland',
+  'Panoramabrücke Sigriswil (340m Suspension Bridge)': 'Panoramabrücke Sigriswil, Switzerland',
+  'Oberhofen Castle & Thun Old Town / Castle (STI Bus 25)': 'Schloss Thun, Thun, Switzerland',
+  'Valley Hostel (Fast SBB + BOB Return ~17:30–18:00)': 'Valley Hostel, Fuhren 423, 3822 Lauterbrunnen, Switzerland',
   'Valley Hostel ➔ Grütschalp Cable Car Station (5m walk)': 'Bergbahn Lauterbrunnen-Mürren, Lauterbrunnen, Switzerland',
   'Grütschalp Cable Car & BLM Cliff Train': 'Grütschalp, Switzerland',
   'Mürren Car-Free Alpine Village (1,638m)': 'Mürren, Switzerland',
