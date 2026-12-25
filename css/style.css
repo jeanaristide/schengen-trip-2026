@@ -2597,6 +2597,106 @@ footer {
   color: #0f172a;
 }
 
+.table-activity-item code,
+.plan-overview-note code {
+  background: #f1f5f9;
+  color: #0f172a;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.plan-overview-note {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #475569;
+  background: #f8fafc;
+  border-left: 3px solid #3b82f6;
+  padding: 6px 10px;
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 8px;
+}
+
+.plan-subhead {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #1e3a8a;
+  background: #eff6ff;
+  border-left: 3px solid #2563eb;
+  padding: 3px 8px;
+  border-radius: 0 5px 5px 0;
+  margin: 8px 0 3px;
+  display: inline-block;
+  align-self: flex-start;
+}
+
+.plan-subhead:first-child {
+  margin-top: 2px;
+}
+
+.plan-subhead.sub-transit {
+  color: #065f46;
+  background: #ecfdf5;
+  border-left-color: #10b981;
+}
+
+.plan-subhead.sub-pay {
+  color: #92400e;
+  background: #fffbeb;
+  border-left-color: #f59e0b;
+}
+
+.plan-subhead.sub-nye {
+  color: #6b21a8;
+  background: #faf5ff;
+  border-left-color: #9333ea;
+}
+
+.plan-cluster-box {
+  margin: 6px 0 10px;
+  background: #f8fafc;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.plan-cluster-box summary {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1e40af;
+  cursor: pointer;
+  user-select: none;
+}
+
+.plan-cluster-desc {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #475569;
+  margin: 6px 0 8px;
+}
+
+.plan-cluster-imgs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.plan-cluster-imgs a {
+  display: block;
+  text-decoration: none;
+}
+
+.plan-cluster-imgs img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  display: block;
+}
+
 .col-table-stay {
   width: 240px;
   font-size: 12px;
